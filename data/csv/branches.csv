@@ -1,0 +1,1221 @@
+branch_id,branch_code,branch_name,region,city,state,country,postal_code,timezone,opened_date,manager_employee_id,branch_type,status,updated_at,source_system
+BR000001,MA00001,Boston Market Branch,Northeast,Boston,MA,US,10682,America/New_York,2014-07-31,EMP15194,FULL_SERVICE,ACTIVE,2025-02-03 13:06:31,branch_master
+BR000002,WA00002,Everett Washington Branch,West,Everett,WA,US,61005,America/Los_Angeles,2008-10-17,EMP11153,ATM_KIOSK,ACTIVE,2025-05-22 15:24:47,branch_master
+BR000003,AZ00003,Chandler Lake Branch,Southwest,Chandler,AZ,US,60892,America/Phoenix,1986-08-15,EMP74152,FULL_SERVICE,ACTIVE,2026-04-11 04:37:00,branch_master
+BR000004,WA00004,Everett Cedar Branch,West,Everett,WA,US,77438,America/Los_Angeles,1999-05-26,EMP37505,FULL_SERVICE,ACTIVE,2025-04-15 13:01:24,branch_master
+BR000005,NY00005,White Plains Lake Branch,Northeast,White Plains,NY,US,93172,America/New_York,2016-04-29,EMP82525,ATM_KIOSK,ACTIVE,2026-02-06 18:29:49,branch_master
+BR000006,GA00006,Columbus Lincoln Branch,Southeast,Columbus,GA,US,47578,America/New_York,1986-01-14,EMP53340,FULL_SERVICE,ACTIVE,2025-06-29 21:08:02,branch_master
+BR000007,WA00007,Everett Hill Branch,West,Everett,WA,US,29140,America/Los_Angeles,1995-07-09,EMP91244,FULL_SERVICE,ACTIVE,2025-01-06 15:34:06,branch_master
+BR000008,MA00008,Cambridge Franklin Branch,Northeast,Cambridge,MA,US,16533,America/New_York,2022-07-12,EMP42051,FULL_SERVICE,ACTIVE,2026-05-10 13:34:13,branch_master
+BR000009,MA00009,Cambridge Park Branch,Northeast,Cambridge,MA,US,30155,America/New_York,2009-01-16,EMP77520,PRIVATE_BANKING,ACTIVE,2025-06-09 08:17:13,branch_master
+BR000010,FL00010,Fort Lauderdale Hill Branch,Southeast,Fort Lauderdale,FL,US,56838,America/New_York,2011-09-17,EMP16870,FULL_SERVICE,ACTIVE,2025-11-28 15:19:30,branch_master
+BR000011,IL00011,Evanston Pine Branch,Midwest,Evanston,IL,US,45024,America/Chicago,1995-10-07,EMP68945,FULL_SERVICE,ACTIVE,2025-06-06 08:08:51,branch_master
+BR000012,IL00012,Evanston Washington Branch,Midwest,Evanston,IL,US,39027,America/Chicago,2018-03-22,EMP97184,FULL_SERVICE,ACTIVE,2026-01-14 11:28:49,branch_master
+BR000013,TX00013,Arlington Mission Branch,South,Arlington,TX,US,24113,America/Chicago,2016-03-16,EMP42258,FULL_SERVICE,ACTIVE,2025-01-07 02:22:03,branch_master
+BR000014,CA00014,Sacramento Broadway Branch,West,Sacramento,CA,US,69323,America/Los_Angeles,2019-01-18,EMP66686,ATM_KIOSK,ACTIVE,2025-08-13 05:35:55,branch_master
+BR000015,WA00015,Olympia Park Branch,West,Olympia,WA,US,19046,America/Los_Angeles,2017-12-20,EMP20501,FULL_SERVICE,ACTIVE,2025-10-11 05:27:03,branch_master
+BR000016,CO00016,Colorado Springs Madison Branch,Mountain,Colorado Springs,CO,US,60173,America/Denver,1993-10-18,EMP51039,ATM_KIOSK,ACTIVE,2026-03-09 08:28:40,branch_master
+BR000017,WA00017,Redmond Franklin Branch,West,Redmond,WA,US,19153,America/Los_Angeles,2005-12-29,EMP89972,FULL_SERVICE,ACTIVE,2025-04-26 16:55:23,branch_master
+BR000018,FL00018,Tallahassee Franklin Branch,Southeast,Tallahassee,FL,US,14841,America/New_York,1998-05-12,EMP96816,FULL_SERVICE,ACTIVE,2025-11-08 02:56:55,branch_master
+BR000019,MA00019,Salem Park Branch,Northeast,Salem,MA,US,39714,America/New_York,2004-02-06,EMP25334,FULL_SERVICE,ACTIVE,2025-12-26 05:29:03,branch_master
+BR000020,NC00020,Cary Franklin Branch,Southeast,Cary,NC,US,19535,America/New_York,2002-11-08,EMP53758,ATM_KIOSK,ACTIVE,2025-05-15 12:56:36,branch_master
+BR000021,NY00021,Buffalo Madison Branch,Northeast,Buffalo,NY,US,84518,America/New_York,2019-06-02,EMP65013,FULL_SERVICE,ACTIVE,2026-03-07 20:01:38,branch_master
+BR000022,FL00022,Jacksonville Broadway Branch,Southeast,Jacksonville,FL,US,85934,America/New_York,2024-05-28,EMP94925,FULL_SERVICE,ACTIVE,2025-04-16 11:17:33,branch_master
+BR000023,AZ00023,Flagstaff Park Branch,Southwest,Flagstaff,AZ,US,17056,America/Phoenix,2013-04-15,EMP97583,ATM_KIOSK,ACTIVE,2026-05-10 17:55:29,branch_master
+BR000024,MA00024,Cambridge Highland Branch,Northeast,Cambridge,MA,US,12791,America/New_York,2009-04-02,EMP79701,FULL_SERVICE,CLOSED,2025-08-07 07:48:53,branch_master
+BR000025,OR00025,Beaverton Hill Branch,West,Beaverton,OR,US,71083,America/Los_Angeles,2011-07-04,EMP87390,FULL_SERVICE,ACTIVE,2026-04-11 16:39:59,branch_master
+BR000026,TX00026,San Antonio Oak Branch,South,San Antonio,TX,US,90476,America/Chicago,2002-10-24,EMP22079,PRIVATE_BANKING,ACTIVE,2026-02-06 07:28:23,branch_master
+BR000027,NC00027,Cary Hill Branch,Southeast,Cary,NC,US,14031,America/New_York,1996-09-23,EMP67259,ATM_KIOSK,ACTIVE,2025-12-15 12:21:25,branch_master
+BR000028,GA00028,Savannah Broadway Branch,Southeast,Savannah,GA,US,71138,America/New_York,2016-06-12,EMP46604,FULL_SERVICE,ACTIVE,2026-04-04 15:39:52,branch_master
+BR000029,CO00029,Vail Pine Branch,Mountain,Vail,CO,US,55502,America/Denver,2013-03-27,EMP33745,ATM_KIOSK,ACTIVE,2026-05-13 03:32:33,branch_master
+BR000030,NY00030,Ithaca Broadway Branch,Northeast,Ithaca,NY,US,58876,America/New_York,2004-10-07,EMP17543,ATM_KIOSK,ACTIVE,2025-08-01 02:59:13,branch_master
+BR000031,CO00031,Denver Mission Branch,Mountain,Denver,CO,US,75967,America/Denver,2013-07-22,EMP76971,ATM_KIOSK,ACTIVE,2026-01-25 12:00:34,branch_master
+BR000032,MA00032,Worcester Maple Branch,Northeast,Worcester,MA,US,17986,America/New_York,2003-05-25,EMP42643,FULL_SERVICE,ACTIVE,2025-07-13 13:12:28,branch_master
+BR000033,MA00033,Salem Maple Branch,Northeast,Salem,MA,US,60822,America/New_York,1994-10-19,EMP26109,FULL_SERVICE,CLOSED,2025-06-23 07:59:51,branch_master
+BR000034,WA00034,Tacoma Main Branch,West,Tacoma,WA,US,71134,America/Los_Angeles,2016-12-01,EMP46633,PRIVATE_BANKING,ACTIVE,2025-03-09 20:07:42,branch_master
+BR000035,GA00035,Alpharetta Pine Branch,Southeast,Alpharetta,GA,US,61291,America/New_York,2001-09-23,EMP24094,FULL_SERVICE,ACTIVE,2026-02-05 18:10:44,branch_master
+BR000036,TX00036,Fort Worth Highland Branch,South,Fort Worth,TX,US,49299,America/Chicago,2023-06-17,EMP46970,FULL_SERVICE,ACTIVE,2025-05-17 00:47:32,branch_master
+BR000037,TX00037,Fort Worth Lake Branch,South,Fort Worth,TX,US,13865,America/Chicago,1996-02-20,EMP38512,FULL_SERVICE,ACTIVE,2025-09-17 16:00:57,branch_master
+BR000038,NY00038,Ithaca Highland Branch,Northeast,Ithaca,NY,US,19773,America/New_York,2024-08-30,EMP95546,FULL_SERVICE,CLOSED,2025-03-15 17:28:52,branch_master
+BR000039,NC00039,Durham Hill Branch,Southeast,Durham,NC,US,18359,America/New_York,1987-08-14,EMP93823,FULL_SERVICE,CLOSED,2025-02-18 00:22:27,branch_master
+BR000040,OR00040,Beaverton Maple Branch,West,Beaverton,OR,US,91895,America/Los_Angeles,2001-12-24,EMP32689,FULL_SERVICE,ACTIVE,2025-04-16 13:46:32,branch_master
+BR000041,OR00041,Portland Park Branch,West,Portland,OR,US,44718,America/Los_Angeles,1993-03-21,EMP56089,FULL_SERVICE,ACTIVE,2025-02-24 22:31:29,branch_master
+BR000042,IL00042,Chicago Maple Branch,Midwest,Chicago,IL,US,59381,America/Chicago,1999-06-06,EMP68193,FULL_SERVICE,ACTIVE,2026-02-25 17:36:13,branch_master
+BR000043,TX00043,Plano Oak Branch,South,Plano,TX,US,75465,America/Chicago,2025-03-26,EMP73302,PRIVATE_BANKING,ACTIVE,2025-03-13 21:51:17,branch_master
+BR000044,GA00044,Athens Lake Branch,Southeast,Athens,GA,US,79613,America/New_York,2025-10-28,EMP34654,OPERATIONS_CENTER,ACTIVE,2026-03-29 00:11:32,branch_master
+BR000045,CO00045,Aurora Lake Branch,Mountain,,CO,US,86375,America/Denver,1999-11-09,EMP68268,PRIVATE_BANKING,ACTIVE,2025-03-20 08:40:46,branch_master
+BR000046,CO00046,Pueblo Center Branch,Mountain,Pueblo,CO,US,80373,America/Denver,2019-11-02,EMP43441,ATM_KIOSK,ACTIVE,2026-04-15 06:12:34,branch_master
+BR000047,TX00047,El Paso Lake Branch,South,El Paso,TX,US,18727,America/Chicago,2017-09-16,EMP61623,ATM_KIOSK,ACTIVE,2026-04-20 21:36:09,branch_master
+BR000048,WA00048,Spokane Madison Branch,West,Spokane,WA,US,69702,America/Los_Angeles,2005-11-13,EMP47127,FULL_SERVICE,ACTIVE,2025-01-03 12:29:06,branch_master
+BR000049,WA00049,Everett Madison Branch,West,Everett,WA,US,74806,America/Los_Angeles,1987-11-18,EMP15380,FULL_SERVICE,ACTIVE,2026-03-23 18:57:42,branch_master
+BR000050,NY00050,Buffalo Elm Branch,Northeast,Buffalo,NY,US,65080,America/New_York,2016-08-26,EMP94838,PRIVATE_BANKING,ACTIVE,2025-01-28 05:28:54,branch_master
+BR000051,IL00051,Champaign Washington Branch,Midwest,Champaign,IL,US,68104,America/Chicago,2025-04-25,EMP96430,FULL_SERVICE,TEMP_CLOSED,2025-01-30 13:06:20,branch_master
+BR000052,MA00052,Quincy Washington Branch,Northeast,Quincy,MA,US,59833,America/New_York,2014-02-20,EMP42031,FULL_SERVICE,ACTIVE,2026-04-30 23:41:38,branch_master
+BR000053,GA00053,Marietta Sunset Branch,Southeast,Marietta,GA,US,26028,America/New_York,2005-06-01,EMP70417,FULL_SERVICE,ACTIVE,2025-09-12 08:55:13,branch_master
+BR000054,NY00054,Ithaca Sunset Branch,Northeast,Ithaca,NY,US,75299,America/New_York,2006-07-12,EMP44332,FULL_SERVICE,ACTIVE,2025-08-24 06:03:46,branch_master
+BR000055,OR00055,Beaverton Main Branch,West,Beaverton,OR,US,36597,America/Los_Angeles,2014-11-23,EMP78609,OPERATIONS_CENTER,ACTIVE,2025-02-16 08:34:52,branch_master
+BR000056,NY00056,Rochester Madison Branch,Northeast,Rochester,NY,US,91585,America/New_York,2000-09-08,EMP21579,FULL_SERVICE,ACTIVE,2025-04-21 09:48:26,branch_master
+BR000057,AZ00057,Phoenix Madison Branch,Southwest,Phoenix,AZ,US,57238,America/Phoenix,1988-02-11,EMP60143,FULL_SERVICE,ACTIVE,2025-02-10 13:13:57,branch_master
+BR000058,AZ00058,Tucson Pine Branch,Southwest,Tucson,AZ,US,76370,America/Phoenix,2000-09-14,EMP35472,FULL_SERVICE,CLOSED,2025-10-23 09:12:25,branch_master
+BR000059,MA00059,Salem Center Branch,Northeast,Salem,MA,US,40854,America/New_York,2025-10-17,EMP34042,FULL_SERVICE,ACTIVE,2025-09-16 14:53:35,branch_master
+BR000060,FL00060,Miami Lake Branch,Southeast,Miami,FL,US,46557,America/New_York,2011-09-28,EMP18048,FULL_SERVICE,ACTIVE,2025-04-09 14:17:08,branch_master
+BR000061,AZ00061,Tempe Park Branch,Southwest,Tempe,AZ,US,26119,America/Phoenix,2017-11-22,EMP24449,ATM_KIOSK,ACTIVE,2025-02-16 09:43:57,branch_master
+BR000062,GA00062,Alpharetta Market Branch,Southeast,Alpharetta,GA,US,29130,America/New_York,2007-12-06,EMP82301,FULL_SERVICE,ACTIVE,2025-01-07 07:15:02,branch_master
+BR000063,CO00063,Aurora Market Branch,Mountain,Aurora,CO,US,50836,America/Denver,2000-10-14,EMP22269,FULL_SERVICE,ACTIVE,2025-12-07 19:44:02,branch_master
+BR000064,OR00064,Medford Riverside Branch,West,Medford,OR,US,66548,America/Los_Angeles,2009-01-20,EMP99146,FULL_SERVICE,ACTIVE,2025-06-13 12:44:43,branch_master
+BR000065,FL00065,Tallahassee Madison Branch,Southeast,Tallahassee,FL,US,85200,America/New_York,1995-09-29,EMP76824,PRIVATE_BANKING,TEMP_CLOSED,2025-03-22 20:53:11,branch_master
+BR000066,NY00066,Ithaca Maple Branch,Northeast,Ithaca,NY,US,79621,America/New_York,1989-12-08,EMP18825,PRIVATE_BANKING,ACTIVE,2025-09-08 13:42:31,branch_master
+BR000067,NC00067,Asheville Center Branch,Southeast,Asheville,NC,US,64570,America/New_York,1989-02-06,EMP40642,FULL_SERVICE,ACTIVE,2025-01-26 14:21:34,branch_master
+BR000068,AZ00068,Phoenix Lincoln Branch,Southwest,Phoenix,AZ,US,15851,America/Phoenix,1990-05-02,EMP45850,FULL_SERVICE,ACTIVE,2025-05-12 17:33:00,branch_master
+BR000069,AZ00069,Flagstaff Cedar Branch,Southwest,Flagstaff,AZ,US,75529,America/Phoenix,1996-12-12,EMP60720,FULL_SERVICE,ACTIVE,2025-03-25 04:32:46,branch_master
+BR000070,IL00070,Springfield Maple Branch,Midwest,Springfield,IL,US,57037,America/Chicago,1990-04-16,EMP73554,OPERATIONS_CENTER,ACTIVE,2025-01-03 17:32:12,branch_master
+BR000071,NC00071,Raleigh Sunset Branch,Southeast,Raleigh,NC,US,57807,America/New_York,1987-01-12,EMP61622,FULL_SERVICE,ACTIVE,2025-08-14 08:39:18,branch_master
+BR000072,NC00072,Charlotte Oak Branch,Southeast,Charlotte,NC,US,96262,America/New_York,1986-11-21,EMP69362,PRIVATE_BANKING,ACTIVE,2026-01-03 00:15:36,branch_master
+BR000073,GA00073,Athens Washington Branch,Southeast,Athens,GA,US,60984,America/New_York,1995-05-05,EMP19006,FULL_SERVICE,ACTIVE,2025-01-17 23:11:37,branch_master
+BR000074,MA00074,Somerville Pine Branch,Northeast,Somerville,MA,US,10460,America/New_York,2001-05-14,EMP11784,FULL_SERVICE,ACTIVE,2025-08-11 19:47:06,branch_master
+BR000075,AZ00075,Scottsdale Center Branch,Southwest,Scottsdale,AZ,US,87168,America/Phoenix,2024-03-17,EMP42557,PRIVATE_BANKING,ACTIVE,2025-11-04 12:23:42,branch_master
+BR000076,AZ00076,Scottsdale Lincoln Branch,Southwest,Scottsdale,AZ,US,96111,America/Phoenix,1989-10-27,EMP87425,FULL_SERVICE,ACTIVE,2025-11-28 03:55:04,branch_master
+BR000077,NY00077,Syracuse Market Branch,Northeast,Syracuse,NY,US,53789,America/New_York,2009-12-20,EMP12167,FULL_SERVICE,ACTIVE,2025-12-03 20:30:31,branch_master
+BR000078,TX00078,Dallas Highland Branch,South,Dallas,TX,US,52715,America/Chicago,2018-10-08,EMP93279,FULL_SERVICE,CLOSED,2026-01-05 21:26:23,branch_master
+BR000079,OR00079,Hillsboro Center Branch,West,Hillsboro,OR,US,11901,America/Los_Angeles,2016-10-08,EMP96936,FULL_SERVICE,ACTIVE,2025-08-11 21:17:35,branch_master
+BR000080,IL00080,Peoria Broadway Branch,Midwest,Peoria,IL,US,54298,America/Chicago,2024-07-19,EMP51446,FULL_SERVICE,ACTIVE,2026-02-10 09:38:39,branch_master
+BR000081,IL00081,Rockford Franklin Branch,Midwest,Rockford,IL,US,49452,America/Chicago,2024-01-07,EMP36049,FULL_SERVICE,ACTIVE,2025-12-02 00:17:31,branch_master
+BR000082,AZ00082,Scottsdale Elm Branch,Southwest,Scottsdale,AZ,US,94027,America/Phoenix,1987-05-06,EMP42817,ATM_KIOSK,ACTIVE,2025-06-29 02:13:09,branch_master
+BR000083,CA00083,Irvine Center Branch,West,Irvine,CA,US,28287,America/Los_Angeles,1987-04-16,EMP62853,FULL_SERVICE,ACTIVE,2026-01-30 02:02:34,branch_master
+BR000084,GA00084,Columbus Madison Branch,Southeast,Columbus,GA,US,17729,America/New_York,1994-07-21,EMP22329,FULL_SERVICE,CLOSED,2025-01-12 15:45:32,branch_master
+BR000085,NY00085,Yonkers Sunset Branch,Northeast,Yonkers,NY,US,56324,America/New_York,1988-08-21,EMP35696,FULL_SERVICE,active,2026-01-04 14:34:05,branch_master
+BR000086,NC00086,Greensboro Maple Branch,Southeast,Greensboro,NC,US,96235,America/New_York,2004-03-28,EMP31571,FULL_SERVICE,ACTIVE,2026-01-19 09:15:59,branch_master
+BR000087,CO00087,Aurora Market Branch,Mountain,Aurora,CO,US,15414,America/Denver,2015-01-26,EMP70373,FULL_SERVICE,ACTIVE,2025-01-17 10:29:59,branch_master
+BR000088,NY00088,New York Franklin Branch,Northeast,New York,NY,US,45949,America/New_York,2025-12-22,EMP75299,PRIVATE_BANKING,ACTIVE,2025-11-23 07:39:29,branch_master
+BR000089,IL00089,Champaign Sunset Branch,Midwest,Champaign,IL,US,14446,America/Chicago,2004-11-20,EMP54034,ATM_KIOSK,ACTIVE,2026-03-12 01:08:54,branch_master
+BR000090,IL00090,Naperville Center Branch,Midwest,Naperville,IL,US,69160,America/Chicago,1999-01-05,EMP91555,FULL_SERVICE,ACTIVE,2025-06-23 02:39:35,branch_master
+BR000091,FL00091,Miami Riverside Branch,Southeast,Miami,FL,US,76300,America/New_York,2007-10-17,EMP68747,FULL_SERVICE,ACTIVE,2026-01-25 19:43:49,branch_master
+BR000092,CA00092,Fresno Broadway Branch,West,Fresno,CA,US,77454,America/Los_Angeles,2006-12-07,EMP77966,FULL_SERVICE,ACTIVE,2025-07-19 18:49:41,branch_master
+BR000093,CO00093,Pueblo Lincoln Branch,Mountain,Pueblo,CO,US,39991,America/Denver,2024-08-04,EMP55857,FULL_SERVICE,ACTIVE,2025-05-03 09:40:56,branch_master
+BR000094,NY00094,Buffalo Elm Branch,Northeast,Buffalo,NY,US,27794,America/New_York,1986-07-04,EMP70296,FULL_SERVICE,ACTIVE,2025-11-10 13:18:08,branch_master
+BR000095,CA00095,San Jose Oak Branch,West,San Jose,CA,US,66281,America/Los_Angeles,1991-08-14,EMP94099,FULL_SERVICE,CLOSED,2025-03-18 09:24:31,branch_master
+BR000096,OR00096,Bend Broadway Branch,West,Bend,OR,US,87799,America/Los_Angeles,2006-04-25,EMP10057,FULL_SERVICE,ACTIVE,2025-06-23 19:55:19,branch_master
+BR000097,OR00097,Beaverton Washington Branch,West,Beaverton,OR,US,86642,America/Los_Angeles,2007-05-02,EMP85872,FULL_SERVICE,ACTIVE,2025-07-31 23:41:22,branch_master
+BR000098,NC00098,Wilmington Lincoln Branch,Southeast,Wilmington,NC,US,63055,America/New_York,1985-06-13,EMP72448,FULL_SERVICE,CLOSED,2025-02-05 20:15:38,branch_master
+BR000099,IL00099,Champaign Maple Branch,Midwest,Champaign,IL,US,34527,America/Chicago,2017-01-14,EMP21860,OPERATIONS_CENTER,ACTIVE,2026-04-12 14:15:38,branch_master
+BR000100,FL00100,Tallahassee Madison Branch,Southeast,Tallahassee,FL,US,66034,America/New_York,1997-04-10,EMP36400,FULL_SERVICE,CLOSED,2025-04-13 21:17:24,branch_master
+BR000101,FL00101,Orlando Highland Branch,Southeast,Orlando,FL,US,57456,America/New_York,2018-08-24,EMP89237,PRIVATE_BANKING,ACTIVE,2026-04-09 11:16:54,branch_master
+BR000102,MA00102,Boston Madison Branch,Northeast,Boston,MA,US,70212,America/New_York,1988-09-05,EMP45990,FULL_SERVICE,ACTIVE,2025-06-20 05:32:14,branch_master
+BR000103,NC00103,Wilmington Elm Branch,Southeast,Wilmington,NC,US,39688,America/New_York,2022-11-26,EMP93938,FULL_SERVICE,ACTIVE,2025-05-10 00:53:48,branch_master
+BR000104,CO00104,Boulder Center Branch,Mountain,Boulder,CO,US,67143,America/Denver,1988-10-03,EMP83118,FULL_SERVICE,ACTIVE,2025-11-28 00:50:54,branch_master
+BR000105,CA00105,Fresno Hill Branch,West,Fresno,CA,US,23021,America/Los_Angeles,2009-08-10,EMP28686,FULL_SERVICE,ACTIVE,2025-01-14 09:19:04,branch_master
+BR000106,IL00106,Peoria Washington Branch,Midwest,Peoria,IL,US,56362,America/Chicago,2009-04-21,EMP80692,ATM_KIOSK,ACTIVE,2025-02-24 12:26:07,branch_master
+BR000107,IL00107,Evanston Oak Branch,Midwest,Evanston,IL,US,30973,America/Chicago,2017-04-09,EMP79659,FULL_SERVICE,ACTIVE,2025-08-21 07:34:56,branch_master
+BR000108,GA00108,Atlanta Lake Branch,Southeast,Atlanta,GA,US,72009,America/New_York,2003-02-24,EMP32491,FULL_SERVICE,ACTIVE,2026-03-31 07:29:05,branch_master
+BR000109,MA00109,Worcester Elm Branch,Northeast,Worcester,MA,US,79549,America/New_York,1994-12-14,EMP79637,FULL_SERVICE,ACTIVE,2025-05-24 11:50:30,branch_master
+BR000110,CA00110,San Jose Oak Branch,West,San Jose,CA,US,48679,America/Los_Angeles,1991-01-22,EMP63596,FULL_SERVICE,ACTIVE,2025-08-28 20:49:00,branch_master
+BR000111,TX00111,Arlington Riverside Branch,South,,TX,US,79382,America/Chicago,2000-08-14,EMP50570,FULL_SERVICE,ACTIVE,2025-12-03 23:39:33,branch_master
+BR000112,OR00112,Bend Park Branch,West,Bend,OR,US,43335,America/Los_Angeles,1990-01-22,EMP45932,FULL_SERVICE,ACTIVE,2025-03-04 18:19:31,branch_master
+BR000113,NC00113,Durham Franklin Branch,Southeast,Durham,NC,US,26975,America/New_York,2002-03-05,EMP61042,PRIVATE_BANKING,ACTIVE,2025-07-16 21:13:37,branch_master
+BR000114,MA00114,Cambridge Highland Branch,Northeast,Cambridge,MA,US,22528,America/New_York,2018-03-19,EMP34735,FULL_SERVICE,ACTIVE,2026-01-11 03:13:43,branch_master
+BR000115,NC00115,Cary Madison Branch,Southeast,Cary,NC,US,99843,America/New_York,2010-03-31,EMP91200,FULL_SERVICE,ACTIVE,2026-03-13 21:08:10,branch_master
+BR000116,TX00116,Dallas Center Branch,South,Dallas,TX,US,81478,America/Chicago,2000-07-01,EMP75951,FULL_SERVICE,ACTIVE,2025-07-04 06:36:16,branch_master
+BR000117,FL00117,Tallahassee Park Branch,Southeast,Tallahassee,FL,US,64551,America/New_York,2014-07-07,EMP30490,ATM_KIOSK,ACTIVE,2025-12-31 20:17:04,branch_master
+BR000118,CA00118,Los Angeles Oak Branch,West,Los Angeles,CA,US,82373,America/Los_Angeles,2000-02-18,EMP58377,FULL_SERVICE,ACTIVE,2025-02-23 12:34:26,branch_master
+BR000119,GA00119,Augusta Cedar Branch,Southeast,Augusta,GA,US,37728,America/New_York,2012-07-07,EMP95944,FULL_SERVICE,CLOSED,2025-12-21 05:45:36,branch_master
+BR000120,NC00120,Cary Hill Branch,Southeast,Cary,NC,US,95570,America/New_York,2024-03-28,EMP18281,FULL_SERVICE,ACTIVE,2026-04-04 05:19:43,branch_master
+BR000121,CA00121,San Diego Lake Branch,West,San Diego,CA,US,94853,America/Los_Angeles,1999-09-23,EMP41215,ATM_KIOSK,ACTIVE,2025-12-19 07:32:13,branch_master
+BR000122,AZ00122,Mesa Washington Branch,Southwest,Mesa,AZ,US,69669,America/Phoenix,1991-05-14,EMP47364,PRIVATE_BANKING,TEMP_CLOSED,2026-03-29 18:13:25,branch_master
+BR000123,MA00123,Worcester Cedar Branch,Northeast,Worcester,MA,US,88777,America/New_York,2001-01-30,EMP68827,ATM_KIOSK,CLOSED,2026-02-10 23:18:29,branch_master
+BR000124,FL00124,Orlando Main Branch,Southeast,Orlando,FL,US,83868,America/New_York,2012-07-02,EMP10089,FULL_SERVICE,ACTIVE,2025-08-09 09:42:47,branch_master
+BR000125,CA00125,San Jose Highland Branch,West,San Jose,CA,US,96093,America/Los_Angeles,2012-11-29,EMP85888,FULL_SERVICE,CLOSED,2025-12-19 05:49:16,branch_master
+BR000126,FL00126,Jacksonville Oak Branch,Southeast,Jacksonville,FL,US,58748,America/New_York,2025-09-18,EMP34956,FULL_SERVICE,ACTIVE,2025-01-15 00:41:43,branch_master
+BR000127,CA00127,San Jose Lake Branch,West,San Jose,CA,US,58309,America/Los_Angeles,2008-08-03,EMP23919,FULL_SERVICE,ACTIVE,2025-03-22 17:57:29,branch_master
+BR000128,MA00128,Cambridge Pine Branch,Northeast,Cambridge,MA,US,59595,America/New_York,1985-10-31,EMP16726,FULL_SERVICE,TEMP_CLOSED,2026-04-06 14:27:38,branch_master
+BR000129,NC00129,Charlotte Lincoln Branch,Southeast,Charlotte,NC,US,22233,America/New_York,2003-06-24,EMP84008,FULL_SERVICE,ACTIVE,2025-06-16 07:40:21,branch_master
+BR000130,AZ00130,Tucson Maple Branch,Southwest,Tucson,AZ,US,78253,America/Phoenix,1989-11-28,EMP77295,FULL_SERVICE,ACTIVE,2025-04-03 00:54:04,branch_master
+BR000131,MA00131,Boston Park Branch,Northeast,Boston,MA,US,58691,America/New_York,2020-06-12,EMP91567,FULL_SERVICE,ACTIVE,2025-07-12 08:12:42,branch_master
+BR000132,AZ00132,Flagstaff Madison Branch,Southwest,Flagstaff,AZ,US,29690,America/Phoenix,2018-12-04,EMP49990,ATM_KIOSK,ACTIVE,2025-03-13 02:18:51,branch_master
+BR000133,IL00133,Rockford Cedar Branch,Midwest,Rockford,IL,US,97024,America/Chicago,2008-07-10,EMP47113,FULL_SERVICE,ACTIVE,2025-08-15 09:45:01,branch_master
+BR000134,IL00134,Springfield Elm Branch,Midwest,Springfield,IL,US,50010,America/Chicago,1997-01-08,EMP23139,FULL_SERVICE,ACTIVE,2026-02-20 11:02:52,branch_master
+BR000135,CO00135,Fort Collins Maple Branch,Mountain,Fort Collins,CO,US,50097,America/Denver,1994-10-20,EMP32958,ATM_KIOSK,ACTIVE,2025-02-02 04:29:32,branch_master
+BR000136,NC00136,Cary Washington Branch,Southeast,Cary,NC,US,68216,America/New_York,2018-12-21,EMP57955,ATM_KIOSK,ACTIVE,2025-03-28 07:47:06,branch_master
+BR000137,OR00137,Medford Highland Branch,West,Medford,OR,US,92479,America/Los_Angeles,2025-04-30,EMP37755,FULL_SERVICE,ACTIVE,2026-03-08 13:56:26,branch_master
+BR000138,NC00138,Raleigh Sunset Branch,Southeast,Raleigh,NC,US,12877,America/New_York,1992-01-26,EMP71537,FULL_SERVICE,ACTIVE,2026-02-01 23:43:30,branch_master
+BR000139,CO00139,Aurora Maple Branch,Mountain,Aurora,CO,US,33793,America/Denver,1994-11-23,EMP84809,FULL_SERVICE,ACTIVE,2025-06-16 07:36:01,branch_master
+BR000140,GA00140,Marietta Madison Branch,Southeast,Marietta,GA,US,86142,America/New_York,2017-03-28,EMP35181,FULL_SERVICE,ACTIVE,2025-03-22 07:35:41,branch_master
+BR000141,CA00141,Sacramento Main Branch,West,,CA,US,62135,America/Los_Angeles,1996-10-19,EMP40895,ATM_KIOSK,ACTIVE,2025-12-11 20:26:02,branch_master
+BR000142,NC00142,Cary Market Branch,Southeast,Cary,NC,US,36266,America/New_York,2003-07-07,EMP17819,FULL_SERVICE,ACTIVE,2025-07-29 21:45:34,branch_master
+BR000143,AZ00143,Scottsdale Lake Branch,Southwest,Scottsdale,AZ,US,59960,America/Phoenix,1999-04-06,EMP83329,ATM_KIOSK,ACTIVE,2025-01-13 15:00:27,branch_master
+BR000144,CA00144,Los Angeles Center Branch,West,Los Angeles,CA,US,76248,America/Los_Angeles,2020-09-28,EMP26947,FULL_SERVICE,ACTIVE,2025-01-30 13:19:35,branch_master
+BR000145,MA00145,Worcester Center Branch,Northeast,Worcester,MA,US,47908,America/New_York,2016-03-02,EMP53831,FULL_SERVICE,ACTIVE,2025-12-20 04:23:29,branch_master
+BR000146,GA00146,Alpharetta Riverside Branch,Southeast,Alpharetta,GA,USA,95742,America/New_York,2017-06-19,EMP69159,OPERATIONS_CENTER,ACTIVE,2026-05-01 22:11:25,branch_master
+BR000147,AZ00147,Mesa Main Branch,Southwest,,AZ,US,61137,America/Phoenix,1995-12-16,EMP89943,FULL_SERVICE,ACTIVE,2025-09-21 17:23:00,branch_master
+BR000148,TX00148,Plano Lake Branch,South,Plano,TX,US,48863,America/Chicago,2015-06-22,EMP42568,FULL_SERVICE,ACTIVE,2025-10-26 08:45:03,branch_master
+BR000149,GA00149,Athens Park Branch,Southeast,Athens,GA,US,86646,America/New_York,2012-05-27,EMP40170,ATM_KIOSK,ACTIVE,2025-05-28 20:03:07,branch_master
+BR000150,IL00150,Evanston Oak Branch,Midwest,Evanston,IL,US,16113,America/Chicago,2016-10-23,EMP90175,FULL_SERVICE,ACTIVE,2025-07-02 18:16:45,branch_master
+BR000151,AZ00151,Scottsdale Pine Branch,Southwest,Scottsdale,AZ,US,90450,America/Phoenix,1993-10-12,EMP97255,FULL_SERVICE,ACTIVE,2025-12-09 02:42:02,branch_master
+BR000152,NC00152,Raleigh Madison Branch,Southeast,Raleigh,NC,US,40341,America/New_York,2006-11-16,EMP21062,FULL_SERVICE,ACTIVE,2026-04-07 23:15:40,branch_master
+BR000153,NY00153,Syracuse Park Branch,Northeast,Syracuse,NY,US,79420,America/New_York,1985-11-27,EMP80663,FULL_SERVICE,ACTIVE,2025-07-18 14:45:12,branch_master
+BR000154,MA00154,Worcester Mission Branch,Northeast,Worcester,MA,US,51322,America/New_York,2020-04-30,EMP17348,FULL_SERVICE,ACTIVE,2025-05-08 19:43:31,branch_master
+BR000155,IL00155,Springfield Highland Branch,Midwest,Springfield,IL,US,60415,America/Chicago,2006-07-19,EMP79933,FULL_SERVICE,ACTIVE,2025-12-18 03:32:05,branch_master
+BR000156,GA00156,Atlanta Washington Branch,Southeast,Atlanta,GA,US,70072,America/New_York,2024-02-19,EMP13629,FULL_SERVICE,ACTIVE,2025-09-28 07:52:29,branch_master
+BR000157,OR00157,Salem Broadway Branch,West,Salem,OR,US,48654,America/Los_Angeles,2013-07-20,EMP25261,ATM_KIOSK,ACTIVE,2025-03-17 01:35:59,branch_master
+BR000158,IL00158,Evanston Broadway Branch,Midwest,Evanston,IL,USA,13264,America/Chicago,2024-10-21,EMP94749,FULL_SERVICE,ACTIVE,2025-10-29 13:38:39,branch_master
+BR000159,GA00159,Macon Riverside Branch,Southeast,Macon,GA,US,36286,America/New_York,2006-05-24,EMP62541,FULL_SERVICE,ACTIVE,2026-01-16 01:53:40,branch_master
+BR000160,CO00160,Aurora Market Branch,Mountain,Aurora,CO,US,21759,America/Denver,2011-01-08,EMP73946,PRIVATE_BANKING,ACTIVE,2026-04-22 07:44:07,branch_master
+BR000161,NY00161,Syracuse Maple Branch,Northeast,Syracuse,NY,US,55282,America/New_York,2022-04-29,EMP16951,PRIVATE_BANKING,TEMP_CLOSED,2025-10-20 21:17:21,branch_master
+BR000162,IL00162,Peoria Center Branch,Midwest,Peoria,IL,US,11950,America/Chicago,2021-02-03,EMP56564,FULL_SERVICE,ACTIVE,2025-04-21 15:20:04,branch_master
+BR000163,NY00163,Syracuse Pine Branch,Northeast,Syracuse,NY,US,28272,America/New_York,2016-07-23,EMP90253,ATM_KIOSK,CLOSED,2025-09-26 12:17:22,branch_master
+BR000164,TX00164,Dallas Center Branch,South,Dallas,TX,US,73225,America/Chicago,1997-10-15,EMP67981,FULL_SERVICE,CLOSED,2025-02-13 21:46:24,branch_master
+BR000165,IL00165,Champaign Cedar Branch,Midwest,Champaign,IL,US,62107,America/Chicago,2005-08-05,EMP39742,FULL_SERVICE,CLOSED,2026-04-19 10:03:27,branch_master
+BR000166,NC00166,Raleigh Franklin Branch,Southeast,Raleigh,NC,US,91137,America/New_York,1995-05-06,EMP72987,FULL_SERVICE,ACTIVE,2025-08-16 03:18:28,branch_master
+BR000167,NY00167,Rochester Washington Branch,Northeast,Rochester,NY,US,31541,America/New_York,2009-08-03,EMP19744,FULL_SERVICE,ACTIVE,2025-02-17 13:29:44,branch_master
+BR000168,OR00168,Eugene Pine Branch,West,Eugene,OR,US,11902,America/Los_Angeles,2010-04-13,EMP68967,FULL_SERVICE,ACTIVE,2025-04-19 04:23:45,branch_master
+BR000169,CA00169,Bakersfield Oak Branch,West,Bakersfield,CA,US,88429,America/Los_Angeles,2015-11-25,EMP89278,FULL_SERVICE,ACTIVE,2025-06-04 07:56:45,branch_master
+BR000170,WA00170,Spokane Cedar Branch,West,Spokane,WA,US,93475,America/Los_Angeles,1998-08-01,EMP34898,FULL_SERVICE,ACTIVE,2025-05-24 08:55:52,branch_master
+BR000171,MA00171,Newton Oak Branch,Northeast,Newton,MA,US,15688,America/New_York,2011-03-31,EMP53549,ATM_KIOSK,ACTIVE,2025-09-11 01:53:27,branch_master
+BR000172,NY00172,New York Franklin Branch,Northeast,New York,NY,US,13837,America/New_York,2012-02-11,EMP58432,FULL_SERVICE,ACTIVE,2025-07-18 22:42:05,branch_master
+BR000173,WA00173,Tacoma Madison Branch,West,Tacoma,WA,US,89067,America/Los_Angeles,2003-09-15,EMP21274,FULL_SERVICE,ACTIVE,2025-09-12 09:37:14,branch_master
+BR000174,MA00174,Salem Market Branch,Northeast,Salem,MA,US,93279,America/New_York,2021-11-19,EMP76599,ATM_KIOSK,ACTIVE,2025-04-25 02:15:16,branch_master
+BR000175,MA00175,Cambridge Center Branch,Northeast,Cambridge,MA,US,14178,America/New_York,2010-05-19,EMP95644,FULL_SERVICE,ACTIVE,2025-05-07 04:39:20,branch_master
+BR000176,CA00176,Oakland Highland Branch,West,Oakland,CA,US,79055,America/Los_Angeles,1997-09-14,EMP35827,FULL_SERVICE,ACTIVE,2026-02-25 11:21:57,branch_master
+BR000177,NC00177,Wilmington Riverside Branch,Southeast,Wilmington,NC,US,44176,America/New_York,1997-03-13,EMP56580,FULL_SERVICE,ACTIVE,2026-02-13 21:52:57,branch_master
+BR000178,NY00178,Syracuse Broadway Branch,Northeast,Syracuse,NY,US,71359,America/New_York,2017-05-08,EMP84612,FULL_SERVICE,ACTIVE,2025-04-22 00:51:28,branch_master
+BR000179,CA00179,Bakersfield Pine Branch,West,Bakersfield,CA,US,20737,America/Los_Angeles,2025-07-08,EMP94491,FULL_SERVICE,ACTIVE,2025-05-17 04:22:08,branch_master
+BR000180,FL00180,Orlando Maple Branch,Southeast,Orlando,FL,US,73966,America/New_York,2021-07-16,EMP14037,FULL_SERVICE,ACTIVE,2025-12-06 12:16:41,branch_master
+BR000181,NC00181,Asheville Center Branch,Southeast,Asheville,NC,US,20292,America/New_York,2007-07-20,EMP53792,ATM_KIOSK,ACTIVE,2026-05-09 09:42:38,branch_master
+BR000182,WA00182,Bellevue Lake Branch,West,Bellevue,WA,US,97068,America/Los_Angeles,2013-04-19,EMP88051,FULL_SERVICE,ACTIVE,2025-12-05 09:00:09,branch_master
+BR000183,FL00183,St. Petersburg Sunset Branch,Southeast,St. Petersburg,FL,US,17960,America/New_York,2006-09-23,EMP67746,ATM_KIOSK,ACTIVE,2025-03-16 22:52:32,branch_master
+BR000184,OR00184,Salem Cedar Branch,West,Salem,OR,US,52620,America/Los_Angeles,2020-04-04,EMP98627,FULL_SERVICE,ACTIVE,2025-03-13 19:10:22,branch_master
+BR000185,WA00185,Vancouver Oak Branch,West,Vancouver,WA,US,10800,America/Los_Angeles,1987-11-12,EMP53164,PRIVATE_BANKING,ACTIVE,2025-02-12 13:33:11,branch_master
+BR000186,GA00186,Macon Madison Branch,Southeast,Macon,GA,US,78014,America/New_York,2003-09-05,EMP68298,FULL_SERVICE,ACTIVE,2025-07-11 10:28:34,branch_master
+BR000187,WA00187,Everett Maple Branch,West,Everett,WA,US,58475,America/Los_Angeles,1999-01-19,EMP74335,ATM_KIOSK,ACTIVE,2025-08-28 09:20:14,branch_master
+BR000188,CA00188,San Diego Hill Branch,West,San Diego,CA,US,92892,America/Los_Angeles,1985-01-06,EMP57291,FULL_SERVICE,ACTIVE,2025-03-22 20:31:55,branch_master
+BR000189,NY00189,New York Lake Branch,Northeast,New York,NY,US,65787,America/New_York,1997-07-16,EMP19339,FULL_SERVICE,ACTIVE,2025-09-21 03:31:33,branch_master
+BR000190,NC00190,Greensboro Cedar Branch,Southeast,Greensboro,NC,US,25288,America/New_York,1988-06-06,EMP16958,FULL_SERVICE,ACTIVE,2025-11-20 01:20:07,branch_master
+BR000191,OR00191,Hillsboro Lake Branch,West,Hillsboro,OR,US,27048,America/Los_Angeles,2025-05-23,EMP75254,PRIVATE_BANKING,TEMP_CLOSED,2025-07-05 05:32:13,branch_master
+BR000192,MA00192,Cambridge Cedar Branch,Northeast,Cambridge,MA,US,84734,America/New_York,1999-11-15,EMP77868,FULL_SERVICE,ACTIVE,2025-12-20 06:04:18,branch_master
+BR000193,CA00193,Los Angeles Lincoln Branch,West,Los Angeles,CA,US,60612,America/Los_Angeles,2004-08-25,EMP11858,FULL_SERVICE,ACTIVE,2025-01-03 16:37:02,branch_master
+BR000194,FL00194,Fort Lauderdale Franklin Branch,Southeast,Fort Lauderdale,FL,US,42607,America/New_York,1992-05-23,EMP21603,FULL_SERVICE,ACTIVE,2026-02-17 07:09:43,branch_master
+BR000195,CO00195,Colorado Springs Elm Branch,Mountain,Colorado Springs,CO,US,48839,America/Denver,2004-08-24,EMP46776,FULL_SERVICE,ACTIVE,2025-02-06 03:56:17,branch_master
+BR000196,OR00196,Salem Cedar Branch,West,Salem,OR,US,94298,America/Los_Angeles,2022-02-01,EMP14627,FULL_SERVICE,ACTIVE,2025-03-07 00:53:33,branch_master
+BR000197,NC00197,Charlotte Market Branch,Southeast,Charlotte,NC,US,95177,America/New_York,2012-11-12,EMP95048,FULL_SERVICE,ACTIVE,2026-05-08 08:35:40,branch_master
+BR000198,CO00198,Colorado Springs Cedar Branch,Mountain,Colorado Springs,CO,US,66801,America/Denver,1988-07-14,EMP71938,PRIVATE_BANKING,ACTIVE,2025-09-12 00:57:06,branch_master
+BR000199,GA00199,Atlanta Cedar Branch,Southeast,Atlanta,GA,US,53935,America/New_York,2014-01-24,EMP77240,FULL_SERVICE,TEMP_CLOSED,2025-01-26 14:55:08,branch_master
+BR000200,CA00200,Los Angeles Franklin Branch,West,Los Angeles,CA,US,96179,America/Los_Angeles,1996-11-11,EMP84216,ATM_KIOSK,ACTIVE,2025-10-06 15:09:16,branch_master
+BR000201,MA00201,Salem Maple Branch,Northeast,Salem,MA,US,59637,America/New_York,1988-08-08,EMP34954,FULL_SERVICE,CLOSED,2025-05-04 15:21:58,branch_master
+BR000202,GA00202,Macon Pine Branch,Southeast,Macon,GA,US,78988,America/New_York,2022-01-01,EMP85073,FULL_SERVICE,ACTIVE,2025-02-23 18:26:09,branch_master
+BR000203,CA00203,Bakersfield Sunset Branch,West,Bakersfield,CA,US,86341,America/Los_Angeles,2006-03-02,EMP35760,FULL_SERVICE,ACTIVE,2025-03-21 02:51:05,branch_master
+BR000204,CA00204,Bakersfield Lincoln Branch,West,Bakersfield,CA,US,72082,America/Los_Angeles,1996-02-27,EMP98409,PRIVATE_BANKING,ACTIVE,2025-12-17 03:10:30,branch_master
+BR000205,OR00205,Eugene Lincoln Branch,West,Eugene,OR,US,46349,America/Los_Angeles,2001-06-23,EMP68320,ATM_KIOSK,ACTIVE,2026-04-06 13:26:45,branch_master
+BR000206,NY00206,Ithaca Riverside Branch,Northeast,Ithaca,NY,US,21867,America/New_York,1991-02-13,EMP41573,FULL_SERVICE,ACTIVE,2025-05-19 11:56:14,branch_master
+BR000207,IL00207,Springfield Hill Branch,Midwest,Springfield,IL,US,48580,America/Chicago,2011-02-18,EMP87798,FULL_SERVICE,ACTIVE,2025-03-04 05:22:03,branch_master
+BR000208,FL00208,Naples Market Branch,Southeast,Naples,FL,US,93941,America/New_York,2011-01-27,EMP87614,FULL_SERVICE,TEMP_CLOSED,2025-04-02 12:54:13,branch_master
+BR000209,FL00209,Naples Pine Branch,Southeast,Naples,FL,US,53684,America/New_York,1990-09-25,EMP60128,FULL_SERVICE,ACTIVE,2025-11-13 05:00:43,branch_master
+BR000210,GA00210,Marietta Hill Branch,Southeast,Marietta,GA,US,20084,America/New_York,2017-05-06,EMP47679,OPERATIONS_CENTER,ACTIVE,2026-02-18 07:03:03,branch_master
+BR000211,WA00211,Seattle Broadway Branch,West,Seattle,WA,US,53708,America/Los_Angeles,1991-12-09,EMP19224,FULL_SERVICE,ACTIVE,2026-03-29 15:16:39,branch_master
+BR000212,MA00212,Boston Lake Branch,Northeast,Boston,MA,US,33604,America/New_York,1989-11-16,EMP75660,FULL_SERVICE,ACTIVE,2025-02-05 07:37:13,branch_master
+BR000213,NY00213,New York Franklin Branch,Northeast,New York,NY,US,46403,America/New_York,2012-02-24,EMP40589,FULL_SERVICE,ACTIVE,2025-10-14 23:45:34,branch_master
+BR000214,IL00214,Aurora Broadway Branch,Midwest,Aurora,IL,US,41472,America/Chicago,2019-01-29,EMP78983,PRIVATE_BANKING,ACTIVE,2026-01-08 19:42:56,branch_master
+BR000215,TX00215,Arlington Washington Branch,South,Arlington,TX,US,19382,America/Chicago,2000-01-26,EMP23502,FULL_SERVICE,ACTIVE,2026-01-21 04:30:32,branch_master
+BR000216,TX00216,Fort Worth Park Branch,South,Fort Worth,TX,US,20009,America/Chicago,2004-07-07,EMP48090,FULL_SERVICE,ACTIVE,2025-10-30 03:07:40,branch_master
+BR000217,AZ00217,Chandler Sunset Branch,Southwest,Chandler,AZ,US,91535,America/Phoenix,2020-11-18,EMP76660,ATM_KIOSK,ACTIVE,2025-09-16 19:00:19,branch_master
+BR000218,NC00218,Chapel Hill Washington Branch,Southeast,Chapel Hill,NC,US,72585,America/New_York,2004-08-08,EMP83893,FULL_SERVICE,ACTIVE,2025-01-12 14:37:14,branch_master
+BR000219,GA00219,Alpharetta Hill Branch,Southeast,Alpharetta,GA,US,60115,America/New_York,1998-08-01,EMP45406,FULL_SERVICE,ACTIVE,2026-02-13 08:02:12,branch_master
+BR000220,NY00220,Albany Center Branch,Northeast,Albany,NY,US,15525,America/New_York,2024-07-04,EMP98263,FULL_SERVICE,ACTIVE,2025-07-11 07:10:43,branch_master
+BR000221,OR00221,Bend Highland Branch,West,Bend,OR,US,22822,America/Los_Angeles,2002-03-29,EMP47865,FULL_SERVICE,ACTIVE,2025-01-01 22:04:49,branch_master
+BR000222,TX00222,Fort Worth Maple Branch,South,Fort Worth,TX,US,99248,America/Chicago,2016-05-01,EMP13137,FULL_SERVICE,ACTIVE,2026-01-13 04:11:38,branch_master
+BR000223,IL00223,Evanston Lincoln Branch,Midwest,Evanston,IL,US,36919,America/Chicago,2014-06-13,EMP95824,FULL_SERVICE,ACTIVE,2026-03-05 22:53:03,branch_master
+BR000224,OR00224,Beaverton Riverside Branch,West,,OR,US,88319,America/Los_Angeles,1991-01-24,EMP90649,FULL_SERVICE,ACTIVE,2026-03-26 17:52:04,branch_master
+BR000225,GA00225,Alpharetta Franklin Branch,Southeast,Alpharetta,GA,US,73329,America/New_York,2009-02-07,EMP32621,FULL_SERVICE,ACTIVE,2025-01-29 01:50:25,branch_master
+BR000226,TX00226,Arlington Maple Branch,South,Arlington,TX,US,14099,America/Chicago,2012-10-23,EMP38576,FULL_SERVICE,ACTIVE,2025-05-23 08:05:47,branch_master
+BR000227,WA00227,Everett Highland Branch,West,Everett,WA,US,45982,America/Los_Angeles,2005-02-03,EMP33063,FULL_SERVICE,ACTIVE,2025-10-14 05:37:08,branch_master
+BR000228,GA00228,Athens Sunset Branch,Southeast,Athens,GA,US,53850,America/New_York,1996-03-06,EMP88999,FULL_SERVICE,ACTIVE,2025-09-30 16:30:41,branch_master
+BR000229,NC00229,Durham Washington Branch,Southeast,Durham,NC,US,48800,America/New_York,2014-12-11,EMP11898,FULL_SERVICE,ACTIVE,2025-04-15 15:23:51,branch_master
+BR000230,NY00230,New York Broadway Branch,Northeast,New York,NY,US,26309,America/New_York,1992-04-02,EMP15076,FULL_SERVICE,ACTIVE,2025-02-05 01:34:15,branch_master
+BR000231,NY00231,Ithaca Sunset Branch,Northeast,Ithaca,NY,US,16326,America/New_York,1995-03-10,EMP38732,FULL_SERVICE,ACTIVE,2025-09-22 18:45:15,branch_master
+BR000232,MA00232,Cambridge Sunset Branch,Northeast,,MA,US,34170,America/New_York,1990-08-01,EMP18477,FULL_SERVICE,ACTIVE,2025-01-15 00:24:50,branch_master
+BR000233,GA00233,Savannah Main Branch,Southeast,Savannah,GA,US,23478,America/New_York,1989-08-19,EMP49927,ATM_KIOSK,ACTIVE,2025-02-22 12:29:50,branch_master
+BR000234,NC00234,Wilmington Madison Branch,Southeast,Wilmington,NC,US,47856,America/New_York,1988-10-01,EMP89672,ATM_KIOSK,ACTIVE,2025-11-19 02:00:26,branch_master
+BR000235,WA00235,Vancouver Madison Branch,West,Vancouver,WA,US,67682,America/Los_Angeles,2002-04-10,EMP32041,FULL_SERVICE,ACTIVE,2025-10-31 20:10:07,branch_master
+BR000236,FL00236,Tallahassee Lake Branch,Southeast,Tallahassee,FL,US,64988,America/New_York,1989-10-12,EMP26313,FULL_SERVICE,ACTIVE,2025-09-22 12:07:54,branch_master
+BR000237,CO00237,Aurora Madison Branch,Mountain,Aurora,CO,US,54785,America/Denver,2024-04-27,EMP31433,PRIVATE_BANKING,ACTIVE,2026-03-26 21:31:35,branch_master
+BR000238,TX00238,El Paso Pine Branch,South,El Paso,TX,US,92585,America/Chicago,2019-10-17,EMP28524,FULL_SERVICE,TEMP_CLOSED,2025-10-13 22:36:29,branch_master
+BR000239,NC00239,Cary Main Branch,Southeast,Cary,NC,US,65655,America/New_York,2007-01-30,EMP30908,FULL_SERVICE,ACTIVE,2026-01-09 15:20:46,branch_master
+BR000240,FL00240,Naples Maple Branch,Southeast,Naples,FL,US,56028,America/New_York,2006-01-22,EMP16389,FULL_SERVICE,ACTIVE,2026-02-09 02:45:33,branch_master
+BR000241,GA00241,Augusta Market Branch,Southeast,,GA,US,80826,America/New_York,1992-03-31,EMP86164,FULL_SERVICE,ACTIVE,2025-07-29 18:21:27,branch_master
+BR000242,CA00242,Los Angeles Madison Branch,West,Los Angeles,CA,US,46045,America/Los_Angeles,2023-04-19,EMP78216,FULL_SERVICE,ACTIVE,2025-12-04 12:02:52,branch_master
+BR000243,TX00243,Fort Worth Elm Branch,South,Fort Worth,TX,US,60618,America/Chicago,2018-04-30,EMP13201,ATM_KIOSK,ACTIVE,2025-08-01 11:32:05,branch_master
+BR000244,WA00244,Olympia Broadway Branch,West,Olympia,WA,US,82198,America/Los_Angeles,2024-03-02,EMP36554,FULL_SERVICE,ACTIVE,2025-06-17 00:00:06,branch_master
+BR000245,MA00245,Salem Lincoln Branch,Northeast,Salem,MA,US,11874,America/New_York,2004-09-05,EMP66988,FULL_SERVICE,ACTIVE,2025-03-12 14:33:04,branch_master
+BR000246,OR00246,Corvallis Madison Branch,West,Corvallis,OR,US,65251,America/Los_Angeles,2025-01-17,EMP23017,ATM_KIOSK,ACTIVE,2025-07-28 15:49:50,branch_master
+BR000247,OR00247,Eugene Franklin Branch,West,Eugene,OR,US,21035,America/Los_Angeles,2025-12-12,EMP77784,FULL_SERVICE,ACTIVE,2025-06-28 02:13:55,branch_master
+BR000248,NY00248,Buffalo Sunset Branch,Northeast,Buffalo,NY,US,53357,America/New_York,1985-09-19,EMP31604,PRIVATE_BANKING,ACTIVE,2026-05-11 11:15:45,branch_master
+BR000249,WA00249,Bellevue Highland Branch,West,Bellevue,WA,US,79039,America/Los_Angeles,1996-02-07,EMP38397,PRIVATE_BANKING,ACTIVE,2025-03-06 20:06:08,branch_master
+BR000250,CA00250,Sacramento Riverside Branch,West,Sacramento,CA,US,75170,America/Los_Angeles,1997-02-19,EMP21900,FULL_SERVICE,ACTIVE,2026-01-21 19:31:54,branch_master
+BR000251,WA00251,Redmond Mission Branch,West,Redmond,WA,US,47377,America/Los_Angeles,2008-05-16,EMP83457,FULL_SERVICE,ACTIVE,2025-09-13 20:49:28,branch_master
+BR000252,CA00252,Bakersfield Main Branch,West,Bakersfield,CA,US,88363,America/Los_Angeles,1985-04-08,EMP31201,FULL_SERVICE,ACTIVE,2026-04-01 11:46:47,branch_master
+BR000253,NC00253,Durham Market Branch,Southeast,Durham,NC,US,19640,America/New_York,2014-04-30,EMP43714,ATM_KIOSK,ACTIVE,2026-04-11 08:33:10,branch_master
+BR000254,TX00254,Plano Lincoln Branch,South,Plano,TX,US,21195,America/Chicago,2019-11-11,EMP28214,FULL_SERVICE,ACTIVE,2026-04-01 21:33:30,branch_master
+BR000255,IL00255,Chicago Cedar Branch,Midwest,Chicago,IL,US,21019,America/Chicago,1986-02-23,EMP87220,FULL_SERVICE,ACTIVE,2025-04-23 06:08:15,branch_master
+BR000256,FL00256,Naples Maple Branch,Southeast,Naples,FL,US,88937,America/New_York,2018-04-13,EMP48000,ATM_KIOSK,ACTIVE,2025-09-22 04:39:01,branch_master
+BR000257,NY00257,Albany Sunset Branch,Northeast,Albany,NY,US,98983,America/New_York,1989-07-24,EMP31396,FULL_SERVICE,ACTIVE,2025-09-17 00:13:37,branch_master
+BR000258,AZ00258,Tempe Park Branch,Southwest,Tempe,AZ,US,99878,America/Phoenix,1998-10-03,EMP90448,FULL_SERVICE,TEMP_CLOSED,2026-03-17 08:18:20,branch_master
+BR000259,OR00259,Portland Highland Branch,West,Portland,OR,US,43589,America/Los_Angeles,1987-11-26,EMP26973,FULL_SERVICE,ACTIVE,2025-06-16 05:32:00,branch_master
+BR000260,NY00260,Rochester Franklin Branch,Northeast,Rochester,NY,US,16579,America/New_York,2020-12-09,EMP51718,FULL_SERVICE,ACTIVE,2025-04-03 20:23:27,branch_master
+BR000261,OR00261,Bend Sunset Branch,West,Bend,OR,US,34003,America/Los_Angeles,1998-03-28,EMP48307,FULL_SERVICE,ACTIVE,2025-11-14 02:20:06,branch_master
+BR000262,CA00262,Irvine Riverside Branch,West,Irvine,CA,US,73110,America/Los_Angeles,2010-08-12,EMP51992,OPERATIONS_CENTER,TEMP_CLOSED,2025-03-03 06:33:18,branch_master
+BR000263,TX00263,Houston Park Branch,South,Houston,TX,US,77759,America/Chicago,2005-03-13,EMP26278,PRIVATE_BANKING,ACTIVE,2025-02-24 04:40:54,branch_master
+BR000264,NC00264,Durham Mission Branch,Southeast,Durham,NC,US,72481,America/New_York,2008-09-11,EMP53023,FULL_SERVICE,ACTIVE,2025-05-01 19:48:47,branch_master
+BR000265,WA00265,Spokane Broadway Branch,West,Spokane,WA,US,76080,America/Los_Angeles,1987-06-08,EMP84909,FULL_SERVICE,ACTIVE,2025-05-14 03:34:00,branch_master
+BR000266,OR00266,Eugene Highland Branch,West,Eugene,OR,US,62216,America/Los_Angeles,2013-03-13,EMP92886,FULL_SERVICE,ACTIVE,2025-05-30 17:37:32,branch_master
+BR000267,OR00267,Medford Maple Branch,West,Medford,OR,US,16005,America/Los_Angeles,2007-06-12,EMP60218,ATM_KIOSK,CLOSED,2025-10-10 17:51:39,branch_master
+BR000268,AZ00268,Tucson Washington Branch,Southwest,Tucson,AZ,US,19233,America/Phoenix,2025-07-25,EMP48396,FULL_SERVICE,ACTIVE,2025-10-13 09:21:53,branch_master
+BR000269,IL00269,Champaign Highland Branch,Midwest,Champaign,IL,US,10558,America/Chicago,2000-09-25,EMP97386,FULL_SERVICE,ACTIVE,2025-10-06 06:13:43,branch_master
+BR000270,AZ00270,Scottsdale Madison Branch,Southwest,Scottsdale,AZ,US,79970,America/Phoenix,2019-07-24,EMP33369,FULL_SERVICE,ACTIVE,2025-12-05 16:24:40,branch_master
+BR000271,MA00271,Boston Highland Branch,Northeast,Boston,MA,US,95170,America/New_York,2024-09-23,EMP53957,ATM_KIOSK,ACTIVE,2025-08-07 12:24:20,branch_master
+BR000272,OR00272,Beaverton Broadway Branch,West,Beaverton,OR,US,46464,America/Los_Angeles,2015-03-01,EMP87229,FULL_SERVICE,ACTIVE,2026-01-05 20:43:23,branch_master
+BR000273,GA00273,Athens Riverside Branch,Southeast,Athens,GA,US,49278,America/New_York,2013-11-10,EMP62679,FULL_SERVICE,ACTIVE,2026-04-06 12:39:47,branch_master
+BR000274,CA00274,Oakland Hill Branch,West,Oakland,CA,US,39198,America/Los_Angeles,1996-07-24,EMP82392,ATM_KIOSK,ACTIVE,2025-03-13 21:14:24,branch_master
+BR000275,NC00275,Cary Broadway Branch,Southeast,Cary,NC,US,95560,America/New_York,2015-08-24,EMP89907,OPERATIONS_CENTER,ACTIVE,2025-05-05 20:52:27,branch_master
+BR000276,GA00276,Columbus Elm Branch,Southeast,Columbus,GA,US,18900,America/New_York,1997-10-03,EMP44715,FULL_SERVICE,ACTIVE,2025-11-30 18:20:54,branch_master
+BR000277,IL00277,Rockford Mission Branch,Midwest,Rockford,IL,US,20877,America/Chicago,2013-08-23,EMP87427,ATM_KIOSK,ACTIVE,2025-10-22 19:12:08,branch_master
+BR000278,AZ00278,Scottsdale Franklin Branch,Southwest,Scottsdale,AZ,US,15671,America/Phoenix,1997-12-26,EMP94091,FULL_SERVICE,ACTIVE,2026-04-19 09:53:59,branch_master
+BR000279,NY00279,New York Main Branch,Northeast,New York,NY,US,55843,America/New_York,1991-07-06,EMP92898,FULL_SERVICE,ACTIVE,2025-05-01 18:11:36,branch_master
+BR000280,CA00280,San Diego Oak Branch,West,San Diego,CA,US,55706,America/Los_Angeles,1995-01-05,EMP92712,FULL_SERVICE,ACTIVE,2025-06-23 17:26:27,branch_master
+BR000281,CO00281,Boulder Mission Branch,Mountain,Boulder,CO,US,32583,America/Denver,2005-03-02,EMP51039,FULL_SERVICE,ACTIVE,2025-07-09 10:58:33,branch_master
+BR000282,NY00282,White Plains Highland Branch,Northeast,White Plains,NY,US,52710,America/New_York,1995-11-14,EMP52788,ATM_KIOSK,ACTIVE,2025-08-26 05:25:44,branch_master
+BR000283,CA00283,San Diego Broadway Branch,West,San Diego,CA,US,86524,America/Los_Angeles,1992-05-08,EMP48966,PRIVATE_BANKING,ACTIVE,2025-09-06 00:05:36,branch_master
+BR000284,NY00284,Rochester Oak Branch,Northeast,Rochester,NY,US,84833,America/New_York,1988-10-26,EMP80013,FULL_SERVICE,ACTIVE,2025-09-01 17:17:08,branch_master
+BR000285,TX00285,Arlington Sunset Branch,South,Arlington,TX,US,60815,America/Chicago,1997-09-11,EMP40115,FULL_SERVICE,ACTIVE,2025-09-08 20:19:46,branch_master
+BR000286,WA00286,Tacoma Center Branch,West,Tacoma,WA,US,42941,America/Los_Angeles,2018-06-06,EMP63546,OPERATIONS_CENTER,ACTIVE,2025-06-06 21:42:50,branch_master
+BR000287,NC00287,Wilmington Center Branch,Southeast,Wilmington,NC,US,85135,America/New_York,2022-03-02,EMP13074,OPERATIONS_CENTER,ACTIVE,2025-07-12 19:00:05,branch_master
+BR000288,MA00288,Cambridge Riverside Branch,Northeast,Cambridge,MA,US,42745,America/New_York,2025-05-01,EMP10465,FULL_SERVICE,ACTIVE,2025-09-01 12:40:39,branch_master
+BR000289,NY00289,New York Highland Branch,Northeast,New York,NY,,82935,America/New_York,1994-08-06,EMP74800,FULL_SERVICE,ACTIVE,2025-11-30 22:23:04,branch_master
+BR000290,WA00290,Olympia Oak Branch,West,Olympia,WA,US,20677,America/Los_Angeles,1999-10-10,EMP61283,FULL_SERVICE,ACTIVE,2025-01-18 11:30:51,branch_master
+BR000291,AZ00291,Flagstaff Broadway Branch,Southwest,Flagstaff,AZ,US,10517,America/Phoenix,1985-04-05,EMP86259,PRIVATE_BANKING,ACTIVE,2025-08-22 21:18:43,branch_master
+BR000292,FL00292,Naples Broadway Branch,Southeast,Naples,FL,US,60789,America/New_York,1997-07-17,EMP31692,FULL_SERVICE,ACTIVE,2026-04-01 15:17:23,branch_master
+BR000293,TX00293,Arlington Park Branch,South,Arlington,TX,US,23220,America/Chicago,1991-06-21,EMP63861,PRIVATE_BANKING,ACTIVE,2025-04-19 02:07:19,branch_master
+BR000294,CO00294,Vail Madison Branch,Mountain,Vail,CO,US,39772,America/Denver,2023-12-08,EMP59831,PRIVATE_BANKING,CLOSED,2026-02-19 02:37:45,branch_master
+BR000295,GA00295,Augusta Lincoln Branch,Southeast,Augusta,GA,US,75556,America/New_York,2003-05-01,EMP44872,FULL_SERVICE,ACTIVE,2025-10-16 04:01:42,branch_master
+BR000296,GA00296,Alpharetta Sunset Branch,Southeast,Alpharetta,GA,US,63455,America/New_York,1997-11-21,EMP75986,FULL_SERVICE,ACTIVE,2025-10-07 07:27:15,branch_master
+BR000297,CO00297,Denver Market Branch,Mountain,Denver,CO,US,86125,America/Denver,1985-08-29,EMP52079,FULL_SERVICE,ACTIVE,2025-01-14 08:32:12,branch_master
+BR000298,TX00298,Arlington Hill Branch,South,Arlington,TX,US,24543,America/Chicago,2019-01-07,EMP66421,FULL_SERVICE,ACTIVE,2025-06-20 04:38:54,branch_master
+BR000299,GA00299,Macon Center Branch,Southeast,Macon,GA,US,22612,America/New_York,2016-02-19,EMP47355,FULL_SERVICE,ACTIVE,2025-10-28 18:39:52,branch_master
+BR000300,CO00300,Boulder Washington Branch,Mountain,Boulder,CO,US,36200,America/Denver,1988-07-26,EMP94927,FULL_SERVICE,ACTIVE,2025-04-19 10:55:07,branch_master
+BR000301,CO00301,Aurora Elm Branch,Mountain,Aurora,CO,US,91946,America/Denver,2003-01-12,EMP77229,ATM_KIOSK,TEMP_CLOSED,2026-01-09 08:53:04,branch_master
+BR000302,CA00302,San Jose Franklin Branch,West,San Jose,CA,US,13445,America/Los_Angeles,2012-08-30,EMP51450,PRIVATE_BANKING,ACTIVE,2025-11-02 20:13:19,branch_master
+BR000303,NC00303,Wilmington Sunset Branch,Southeast,Wilmington,NC,US,50528,America/New_York,2017-11-23,EMP84452,ATM_KIOSK,ACTIVE,2025-09-16 02:03:20,branch_master
+BR000304,CO00304,Colorado Springs Washington Branch,Mountain,Colorado Springs,CO,US,25769,America/Denver,2017-06-26,EMP94164,FULL_SERVICE,ACTIVE,2025-07-10 23:48:05,branch_master
+BR000305,MA00305,Cambridge Oak Branch,Northeast,Cambridge,MA,US,43719,America/New_York,1990-09-09,EMP86832,FULL_SERVICE,ACTIVE,2026-02-09 06:14:25,branch_master
+BR000306,OR00306,Medford Main Branch,West,Medford,OR,US,20899,America/Los_Angeles,1986-10-30,EMP74686,ATM_KIOSK,ACTIVE,2025-05-18 16:03:44,branch_master
+BR000307,NC00307,Cary Franklin Branch,Southeast,,NC,US,11363,America/New_York,1992-06-18,EMP39547,FULL_SERVICE,ACTIVE,2025-08-02 11:41:54,branch_master
+BR000308,CA00308,San Diego Center Branch,West,San Diego,CA,US,20888,America/Los_Angeles,2009-08-31,EMP89765,FULL_SERVICE,ACTIVE,2025-06-19 11:17:59,branch_master
+BR000309,CO00309,Boulder Market Branch,Mountain,Boulder,CO,US,89402,America/Denver,2007-11-07,EMP71231,FULL_SERVICE,ACTIVE,2026-01-14 23:27:38,branch_master
+BR000310,NY00310,Albany Riverside Branch,Northeast,Albany,NY,US,50797,America/New_York,2009-06-03,EMP71342,FULL_SERVICE,ACTIVE,2026-04-05 14:41:22,branch_master
+BR000311,TX00311,Arlington Broadway Branch,South,Arlington,TX,US,67693,America/Chicago,2012-05-15,EMP18971,FULL_SERVICE,ACTIVE,2025-07-22 04:10:27,branch_master
+BR000312,GA00312,Columbus Washington Branch,Southeast,Columbus,GA,US,80508,America/New_York,2017-12-13,EMP89446,ATM_KIOSK,ACTIVE,2025-01-13 21:36:27,branch_master
+BR000313,FL00313,Tallahassee Oak Branch,Southeast,Tallahassee,FL,US,65724,America/New_York,1987-03-16,EMP37517,FULL_SERVICE,ACTIVE,2026-02-01 10:09:18,branch_master
+BR000314,OR00314,Beaverton Highland Branch,West,Beaverton,OR,US,21217,America/Los_Angeles,1994-11-23,EMP61184,FULL_SERVICE,ACTIVE,2025-09-15 16:29:13,branch_master
+BR000315,NC00315,Wilmington Park Branch,Southeast,Wilmington,NC,US,92344,America/New_York,2025-07-04,EMP31611,FULL_SERVICE,ACTIVE,2025-05-29 02:07:20,branch_master
+BR000316,OR00316,Corvallis Riverside Branch,West,Corvallis,OR,US,70052,America/Los_Angeles,2003-12-21,EMP89160,FULL_SERVICE,ACTIVE,2026-01-21 04:36:25,branch_master
+BR000317,GA00317,Columbus Highland Branch,Southeast,Columbus,GA,US,40921,America/New_York,2025-07-29,EMP82481,ATM_KIOSK,ACTIVE,2025-12-28 12:19:10,branch_master
+BR000318,IL00318,Rockford Sunset Branch,Midwest,Rockford,IL,US,83001,America/Chicago,2011-01-24,EMP40318,ATM_KIOSK,ACTIVE,2026-05-06 16:51:20,branch_master
+BR000319,FL00319,Naples Lincoln Branch,Southeast,Naples,FL,US,91808,America/New_York,1991-01-22,EMP54608,FULL_SERVICE,ACTIVE,2025-09-24 06:37:11,branch_master
+BR000320,MA00320,Boston Hill Branch,Northeast,Boston,MA,US,38358,America/New_York,2002-05-01,EMP21794,FULL_SERVICE,ACTIVE,2025-11-03 16:12:02,branch_master
+BR000321,NY00321,Buffalo Elm Branch,Northeast,Buffalo,NY,US,38178,America/New_York,1992-12-21,EMP97159,FULL_SERVICE,ACTIVE,2025-07-03 03:31:48,branch_master
+BR000322,TX00322,Arlington Lincoln Branch,South,Arlington,TX,US,88530,America/Chicago,2008-06-02,EMP98955,FULL_SERVICE,ACTIVE,2026-01-05 06:57:37,branch_master
+BR000323,FL00323,Tampa Main Branch,Southeast,Tampa,FL,US,68202,America/New_York,2025-12-07,EMP38038,FULL_SERVICE,ACTIVE,2025-03-04 04:04:54,branch_master
+BR000324,TX00324,San Antonio Main Branch,South,San Antonio,TX,US,46762,America/Chicago,2018-03-24,EMP82234,FULL_SERVICE,ACTIVE,2025-10-22 08:43:42,branch_master
+BR000325,AZ00325,Flagstaff Main Branch,Southwest,Flagstaff,AZ,US,96792,America/Phoenix,2015-12-11,EMP29448,FULL_SERVICE,ACTIVE,2025-06-27 18:50:41,branch_master
+BR000326,MA00326,Worcester Market Branch,Northeast,Worcester,MA,US,64209,America/New_York,1996-06-15,EMP70669,FULL_SERVICE,ACTIVE,2025-08-29 11:54:26,branch_master
+BR000327,NY00327,New York Market Branch,Northeast,New York,NY,US,65277,America/New_York,2024-10-27,EMP41323,FULL_SERVICE,ACTIVE,2025-12-30 06:53:48,branch_master
+BR000328,CA00328,Los Angeles Oak Branch,West,Los Angeles,CA,US,35502,America/Los_Angeles,1985-06-14,EMP80822,FULL_SERVICE,ACTIVE,2026-01-16 10:00:07,branch_master
+BR000329,NY00329,New York Main Branch,Northeast,New York,NY,US,88375,America/New_York,2022-10-07,EMP56381,FULL_SERVICE,ACTIVE,2026-02-19 10:07:40,branch_master
+BR000330,CO00330,Aurora Hill Branch,Mountain,Aurora,CO,US,18584,America/Denver,2014-12-04,EMP46616,FULL_SERVICE,ACTIVE,2025-03-05 01:38:40,branch_master
+BR000331,AZ00331,Scottsdale Pine Branch,Southwest,Scottsdale,AZ,US,72661,America/Phoenix,1989-04-05,EMP88064,FULL_SERVICE,ACTIVE,2026-04-24 05:48:14,branch_master
+BR000332,AZ00332,Tucson Elm Branch,Southwest,Tucson,AZ,US,22532,America/Phoenix,2010-02-18,EMP27511,FULL_SERVICE,ACTIVE,2025-07-20 21:45:48,branch_master
+BR000333,FL00333,Tampa Franklin Branch,Southeast,Tampa,FL,US,42968,America/New_York,2020-12-11,EMP60506,FULL_SERVICE,ACTIVE,2025-01-03 06:02:09,branch_master
+BR000334,TX00334,Arlington Highland Branch,South,Arlington,TX,US,54280,America/Chicago,1999-10-23,EMP86585,FULL_SERVICE,ACTIVE,2026-04-22 02:40:46,branch_master
+BR000335,FL00335,Orlando Lincoln Branch,Southeast,Orlando,FL,US,16675,America/New_York,2009-11-03,EMP76168,PRIVATE_BANKING,ACTIVE,2026-05-07 06:11:14,branch_master
+BR000336,CO00336,Aspen Main Branch,Mountain,Aspen,CO,US,85461,America/Denver,1990-06-11,EMP86046,PRIVATE_BANKING,ACTIVE,2025-11-01 04:09:57,branch_master
+BR000337,IL00337,Rockford Hill Branch,Midwest,Rockford,IL,US,36878,America/Chicago,2002-08-08,EMP69882,ATM_KIOSK,ACTIVE,2025-07-17 14:56:00,branch_master
+BR000338,OR00338,Salem Highland Branch,West,Salem,OR,US,68556,America/Los_Angeles,2017-10-17,EMP12585,FULL_SERVICE,ACTIVE,2026-01-28 12:30:51,branch_master
+BR000339,NY00339,Ithaca Center Branch,Northeast,Ithaca,NY,US,61803,America/New_York,2000-05-15,EMP31686,FULL_SERVICE,ACTIVE,2025-03-23 05:58:30,branch_master
+BR000340,CA00340,Sacramento Madison Branch,West,Sacramento,CA,US,64119,America/Los_Angeles,2024-01-12,EMP89889,FULL_SERVICE,ACTIVE,2026-02-03 13:48:24,branch_master
+BR000341,MA00341,Somerville Franklin Branch,Northeast,Somerville,MA,US,78529,America/New_York,2006-05-12,EMP89107,ATM_KIOSK,CLOSED,2025-04-26 20:20:52,branch_master
+BR000342,NY00342,White Plains Maple Branch,Northeast,White Plains,NY,US,59980,America/New_York,1994-01-01,EMP64508,FULL_SERVICE,ACTIVE,2026-04-27 17:01:27,branch_master
+BR000343,FL00343,Naples Maple Branch,Southeast,Naples,FL,US,20450,America/New_York,2008-05-25,EMP14412,FULL_SERVICE,ACTIVE,2026-03-22 00:42:26,branch_master
+BR000344,MA00344,Newton Park Branch,Northeast,Newton,MA,US,39413,America/New_York,2013-08-18,EMP73854,ATM_KIOSK,ACTIVE,2025-01-26 02:36:30,branch_master
+BR000345,IL00345,Rockford Oak Branch,Midwest,Rockford,IL,US,54813,America/Chicago,2001-04-02,EMP40547,FULL_SERVICE,ACTIVE,2025-02-18 08:24:12,branch_master
+BR000346,TX00346,Houston Elm Branch,South,Houston,TX,US,73910,America/Chicago,2025-07-25,EMP37022,FULL_SERVICE,ACTIVE,2026-03-19 21:36:07,branch_master
+BR000347,CA00347,Oakland Franklin Branch,West,Oakland,CA,US,63135,America/Los_Angeles,2002-02-07,EMP75683,FULL_SERVICE,CLOSED,2025-09-24 16:46:30,branch_master
+BR000348,MA00348,Quincy Sunset Branch,Northeast,Quincy,MA,US,29737,America/New_York,2012-11-01,EMP79020,FULL_SERVICE,ACTIVE,2025-03-03 19:05:28,branch_master
+BR000349,GA00349,Atlanta Oak Branch,Southeast,Atlanta,GA,US,88769,America/New_York,2003-05-17,EMP78636,FULL_SERVICE,ACTIVE,2026-02-01 19:27:21,branch_master
+BR000350,CO00350,Colorado Springs Madison Branch,Mountain,Colorado Springs,CO,US,60288,America/Denver,2007-08-27,EMP11376,FULL_SERVICE,ACTIVE,2026-01-01 07:03:38,branch_master
+BR000351,CA00351,Los Angeles Park Branch,West,Los Angeles,CA,US,82669,America/Los_Angeles,2021-08-25,EMP78108,FULL_SERVICE,ACTIVE,2025-04-18 23:09:52,branch_master
+BR000352,TX00352,San Antonio Maple Branch,South,San Antonio,TX,US,73034,America/Chicago,1986-06-27,EMP51627,ATM_KIOSK,ACTIVE,2025-12-07 17:10:46,branch_master
+BR000353,FL00353,Naples Broadway Branch,Southeast,Naples,FL,US,69971,America/New_York,1985-07-27,EMP15173,FULL_SERVICE,ACTIVE,2025-01-05 16:40:50,branch_master
+BR000354,CA00354,Bakersfield Lake Branch,West,Bakersfield,CA,US,25426,America/Los_Angeles,2012-04-20,EMP25875,ATM_KIOSK,ACTIVE,2025-09-23 23:01:33,branch_master
+BR000355,NC00355,Greensboro Franklin Branch,Southeast,Greensboro,NC,US,75303,America/New_York,1986-09-29,EMP18118,PRIVATE_BANKING,ACTIVE,2025-12-10 10:08:50,branch_master
+BR000356,WA00356,Everett Mission Branch,West,Everett,WA,US,39660,America/Los_Angeles,2004-11-13,EMP80278,ATM_KIOSK,TEMP_CLOSED,2025-06-09 18:08:11,branch_master
+BR000357,WA00357,Redmond Highland Branch,West,Redmond,WA,US,86588,America/Los_Angeles,2015-08-22,EMP47395,FULL_SERVICE,CLOSED,2025-02-28 12:54:24,branch_master
+BR000358,GA00358,Augusta Riverside Branch,Southeast,Augusta,GA,US,22799,America/New_York,2022-09-23,EMP57948,FULL_SERVICE,ACTIVE,2025-11-06 23:08:48,branch_master
+BR000359,NY00359,Ithaca Madison Branch,Northeast,Ithaca,NY,US,19978,America/New_York,1988-03-20,EMP35514,FULL_SERVICE,ACTIVE,2025-11-23 00:38:39,branch_master
+BR000360,GA00360,Augusta Oak Branch,Southeast,Augusta,GA,US,12485,America/New_York,1997-11-29,EMP58679,FULL_SERVICE,ACTIVE,2026-02-26 16:18:46,branch_master
+BR000361,CO00361,Boulder Park Branch,Mountain,Boulder,CO,US,54731,America/Denver,2003-06-23,EMP70744,OPERATIONS_CENTER,ACTIVE,2025-11-03 01:21:31,branch_master
+BR000362,CA00362,Irvine Highland Branch,West,Irvine,CA,US,20889,America/Los_Angeles,1990-09-14,EMP42363,ATM_KIOSK,ACTIVE,2025-06-08 14:28:24,branch_master
+BR000363,GA00363,Columbus Washington Branch,Southeast,Columbus,GA,US,65145,America/New_York,2006-07-12,EMP90180,FULL_SERVICE,ACTIVE,2026-01-20 16:04:09,branch_master
+BR000364,CO00364,Fort Collins Riverside Branch,Mountain,Fort Collins,CO,US,15490,America/Denver,2010-05-19,EMP12038,ATM_KIOSK,ACTIVE,2025-07-23 14:09:45,branch_master
+BR000365,AZ00365,Chandler Elm Branch,Southwest,Chandler,AZ,US,53581,America/Phoenix,1989-02-16,EMP84156,FULL_SERVICE,ACTIVE,2025-07-26 03:40:06,branch_master
+BR000366,WA00366,Vancouver Mission Branch,West,Vancouver,WA,US,95931,America/Los_Angeles,1994-04-22,EMP24943,FULL_SERVICE,ACTIVE,2025-05-18 18:33:02,branch_master
+BR000367,GA00367,Augusta Elm Branch,Southeast,Augusta,GA,US,40140,America/New_York,1991-03-30,EMP85125,FULL_SERVICE,ACTIVE,2025-06-07 17:02:25,branch_master
+BR000368,FL00368,Naples Cedar Branch,Southeast,Naples,FL,US,90151,America/New_York,2001-10-16,EMP47842,FULL_SERVICE,ACTIVE,2026-04-24 20:03:53,branch_master
+BR000369,AZ00369,Mesa Madison Branch,Southwest,Mesa,AZ,US,79703,America/Phoenix,2014-05-29,EMP10406,FULL_SERVICE,ACTIVE,2026-03-02 02:35:22,branch_master
+BR000370,MA00370,Somerville Riverside Branch,Northeast,Somerville,MA,US,84473,America/New_York,2005-08-25,EMP75958,FULL_SERVICE,ACTIVE,2025-08-28 14:00:31,branch_master
+BR000371,WA00371,Vancouver Washington Branch,West,Vancouver,WA,US,43458,America/Los_Angeles,2023-10-12,EMP16446,OPERATIONS_CENTER,ACTIVE,2025-11-24 16:04:25,branch_master
+BR000372,CO00372,Aurora Park Branch,Mountain,Aurora,CO,US,70082,America/Denver,2019-02-14,EMP89279,ATM_KIOSK,ACTIVE,2025-11-04 04:55:37,branch_master
+BR000373,FL00373,Fort Lauderdale Sunset Branch,Southeast,Fort Lauderdale,FL,US,68119,America/New_York,1990-09-04,EMP27946,FULL_SERVICE,ACTIVE,2025-12-15 05:00:06,branch_master
+BR000374,NY00374,Rochester Franklin Branch,Northeast,Rochester,NY,US,17036,America/New_York,2003-10-11,EMP99632,FULL_SERVICE,ACTIVE,2025-05-06 10:36:24,branch_master
+BR000375,OR00375,Corvallis Main Branch,West,Corvallis,OR,US,89124,America/Los_Angeles,2013-08-12,EMP23227,FULL_SERVICE,ACTIVE,2025-08-11 19:59:21,branch_master
+BR000376,MA00376,Somerville Elm Branch,Northeast,Somerville,MA,US,84257,America/New_York,2021-08-05,EMP50281,FULL_SERVICE,ACTIVE,2025-12-11 13:05:49,branch_master
+BR000377,WA00377,Tacoma Highland Branch,West,Tacoma,WA,US,18022,America/Los_Angeles,2000-05-24,EMP72878,FULL_SERVICE,ACTIVE,2026-02-14 07:42:04,branch_master
+BR000378,IL00378,Rockford Maple Branch,Midwest,Rockford,IL,US,32882,America/Chicago,1989-02-27,EMP30156,FULL_SERVICE,ACTIVE,2025-06-23 12:34:02,branch_master
+BR000379,OR00379,Bend Riverside Branch,West,Bend,OR,US,85200,America/Los_Angeles,2007-10-03,EMP65423,ATM_KIOSK,ACTIVE,2026-04-29 20:21:41,branch_master
+BR000380,FL00380,Miami Mission Branch,Southeast,Miami,FL,US,16072,America/New_York,2023-05-24,EMP82934,FULL_SERVICE,ACTIVE,2025-12-15 21:34:21,branch_master
+BR000381,NY00381,Syracuse Hill Branch,Northeast,Syracuse,NY,US,57912,America/New_York,2025-01-13,EMP54779,FULL_SERVICE,ACTIVE,2025-08-06 23:52:07,branch_master
+BR000382,AZ00382,Scottsdale Cedar Branch,Southwest,Scottsdale,AZ,US,58296,America/Phoenix,2005-04-07,EMP98639,FULL_SERVICE,ACTIVE,2025-05-16 08:53:33,branch_master
+BR000383,IL00383,Evanston Riverside Branch,Midwest,Evanston,IL,US,27882,America/Chicago,2019-05-24,EMP50909,FULL_SERVICE,ACTIVE,2025-10-16 13:50:37,branch_master
+BR000384,CA00384,Bakersfield Center Branch,West,Bakersfield,CA,US,78889,America/Los_Angeles,2005-08-14,EMP11282,FULL_SERVICE,ACTIVE,2025-12-06 11:36:00,branch_master
+BR000385,TX00385,Houston Lake Branch,South,Houston,TX,US,45870,America/Chicago,1995-12-25,EMP12304,PRIVATE_BANKING,ACTIVE,2025-11-11 08:12:57,branch_master
+BR000386,MA00386,Newton Maple Branch,Northeast,Newton,MA,US,88337,America/New_York,2020-03-16,EMP63846,FULL_SERVICE,ACTIVE,2025-09-29 07:03:38,branch_master
+BR000387,NC00387,Cary Elm Branch,Southeast,Cary,NC,US,80155,America/New_York,2006-07-12,EMP21675,FULL_SERVICE,ACTIVE,2025-04-26 23:38:59,branch_master
+BR000388,NY00388,Buffalo Riverside Branch,Northeast,Buffalo,NY,US,33634,America/New_York,1986-01-12,EMP83265,PRIVATE_BANKING,ACTIVE,2026-04-05 23:30:22,branch_master
+BR000389,IL00389,Rockford Pine Branch,Midwest,Rockford,IL,US,71212,America/Chicago,2024-10-16,EMP10162,PRIVATE_BANKING,ACTIVE,2025-11-02 11:24:14,branch_master
+BR000390,FL00390,Naples Madison Branch,Southeast,Naples,FL,US,18534,America/New_York,1985-09-09,EMP83470,FULL_SERVICE,ACTIVE,2025-09-11 09:23:41,branch_master
+BR000391,GA00391,Augusta Lincoln Branch,Southeast,Augusta,GA,US,88599,America/New_York,1985-07-30,EMP69505,FULL_SERVICE,ACTIVE,2026-02-03 12:52:30,branch_master
+BR000392,GA00392,Atlanta Sunset Branch,Southeast,Atlanta,GA,US,94166,America/New_York,1997-12-04,EMP40703,FULL_SERVICE,ACTIVE,2025-05-13 09:35:47,branch_master
+BR000393,CA00393,San Jose Lincoln Branch,West,San Jose,CA,US,24225,America/Los_Angeles,1992-03-28,EMP20447,FULL_SERVICE,ACTIVE,2025-03-24 05:47:42,branch_master
+BR000394,AZ00394,Phoenix Franklin Branch,Southwest,Phoenix,AZ,US,19037,America/Phoenix,2001-04-08,EMP16176,FULL_SERVICE,ACTIVE,2025-10-13 15:49:20,branch_master
+BR000395,NY00395,Buffalo Oak Branch,Northeast,Buffalo,NY,US,24576,America/New_York,1997-03-02,EMP71893,PRIVATE_BANKING,TEMP_CLOSED,2025-01-28 17:40:09,branch_master
+BR000396,NC00396,Wilmington Franklin Branch,Southeast,Wilmington,NC,US,22808,America/New_York,1998-12-09,EMP57545,FULL_SERVICE,ACTIVE,2025-12-07 21:24:48,branch_master
+BR000397,GA00397,Athens Pine Branch,Southeast,Athens,GA,US,78097,America/New_York,1996-09-11,EMP19842,ATM_KIOSK,ACTIVE,2025-01-02 07:39:32,branch_master
+BR000398,CA00398,San Jose Hill Branch,West,San Jose,CA,US,12792,America/Los_Angeles,2018-07-26,EMP35164,FULL_SERVICE,ACTIVE,2026-05-13 02:57:38,branch_master
+BR000399,CA00399,Sacramento Market Branch,West,Sacramento,CA,US,48297,America/Los_Angeles,2020-03-27,EMP89062,PRIVATE_BANKING,ACTIVE,2025-01-15 18:01:27,branch_master
+BR000400,FL00400,Tampa Mission Branch,Southeast,Tampa,FL,US,61905,America/New_York,1996-05-30,EMP76573,FULL_SERVICE,TEMP_CLOSED,2025-04-06 04:02:41,branch_master
+BR000401,WA00401,Spokane Elm Branch,West,Spokane,WA,US,35536,America/Los_Angeles,2011-09-06,EMP59204,FULL_SERVICE,ACTIVE,2025-03-26 05:50:10,branch_master
+BR000402,OR00402,Corvallis Hill Branch,West,Corvallis,OR,US,11343,America/Los_Angeles,1992-12-30,EMP24790,FULL_SERVICE,ACTIVE,2025-01-04 19:46:47,branch_master
+BR000403,WA00403,Everett Washington Branch,West,Everett,WA,US,13223,America/Los_Angeles,1989-02-19,EMP20676,OPERATIONS_CENTER,ACTIVE,2026-02-12 09:56:57,branch_master
+BR000404,NC00404,Asheville Mission Branch,Southeast,Asheville,NC,US,23457,America/New_York,2018-05-27,EMP82713,ATM_KIOSK,ACTIVE,2025-04-28 11:28:48,branch_master
+BR000405,NC00405,Charlotte Riverside Branch,Southeast,Charlotte,NC,US,58094,America/New_York,2001-05-05,EMP62332,FULL_SERVICE,ACTIVE,2025-10-17 11:12:38,branch_master
+BR000406,NC00406,Greensboro Cedar Branch,Southeast,Greensboro,NC,US,48603,America/New_York,2018-11-21,EMP88345,FULL_SERVICE,ACTIVE,2025-03-13 13:13:12,branch_master
+BR000407,OR00407,Medford Lincoln Branch,West,Medford,OR,US,59912,America/Los_Angeles,2000-05-16,EMP44326,FULL_SERVICE,ACTIVE,2026-05-14 01:03:39,branch_master
+BR000408,CO00408,Vail Market Branch,Mountain,Vail,CO,US,21470,America/Denver,2025-06-05,EMP50535,FULL_SERVICE,ACTIVE,2025-01-25 10:06:18,branch_master
+BR000409,CA00409,Sacramento Cedar Branch,West,Sacramento,CA,US,38500,America/Los_Angeles,2020-05-18,EMP98626,FULL_SERVICE,ACTIVE,2025-03-01 23:58:40,branch_master
+BR000410,OR00410,Corvallis Maple Branch,West,Corvallis,OR,US,55207,America/Los_Angeles,1987-10-08,EMP36491,FULL_SERVICE,ACTIVE,2026-01-09 07:32:17,branch_master
+BR000411,NC00411,Raleigh Franklin Branch,Southeast,Raleigh,NC,US,95506,America/New_York,2025-12-12,EMP11818,ATM_KIOSK,ACTIVE,2025-05-08 17:41:31,branch_master
+BR000412,NC00412,Cary Oak Branch,Southeast,Cary,NC,US,93264,America/New_York,2006-08-19,EMP79095,FULL_SERVICE,ACTIVE,2026-04-20 09:29:01,branch_master
+BR000413,AZ00413,Tempe Pine Branch,Southwest,Tempe,AZ,US,54445,America/Phoenix,1999-12-12,EMP85986,FULL_SERVICE,ACTIVE,2025-09-25 07:03:54,branch_master
+BR000414,MA00414,Quincy Highland Branch,Northeast,Quincy,MA,US,56135,America/New_York,2014-12-24,EMP66770,FULL_SERVICE,ACTIVE,2025-11-24 04:03:37,branch_master
+BR000415,NC00415,Cary Cedar Branch,Southeast,Cary,NC,US,47300,America/New_York,2016-05-06,EMP64300,FULL_SERVICE,ACTIVE,2026-02-17 08:10:52,branch_master
+BR000416,FL00416,Naples Lincoln Branch,Southeast,Naples,FL,US,75269,America/New_York,1989-08-28,EMP57965,FULL_SERVICE,ACTIVE,2025-12-27 10:15:06,branch_master
+BR000417,OR00417,Hillsboro Sunset Branch,West,Hillsboro,OR,US,94522,America/Los_Angeles,1997-11-15,EMP53322,FULL_SERVICE,ACTIVE,2025-04-10 05:14:33,branch_master
+BR000418,CO00418,Aurora Lake Branch,Mountain,Aurora,CO,US,17198,America/Denver,2018-08-03,EMP65399,FULL_SERVICE,ACTIVE,2026-03-02 12:59:44,branch_master
+BR000419,OR00419,Portland Main Branch,West,Portland,OR,US,19337,America/Los_Angeles,2013-07-14,EMP31619,ATM_KIOSK,ACTIVE,2026-04-20 15:31:39,branch_master
+BR000420,AZ00420,Scottsdale Main Branch,Southwest,Scottsdale,AZ,US,46141,America/Phoenix,1992-08-09,EMP74612,FULL_SERVICE,ACTIVE,2025-05-06 23:14:10,branch_master
+BR000421,WA00421,Everett Center Branch,West,Everett,WA,US,23257,America/Los_Angeles,1988-03-15,EMP56009,FULL_SERVICE,ACTIVE,2026-05-06 20:32:42,branch_master
+BR000422,IL00422,Rockford Madison Branch,Midwest,Rockford,IL,US,40865,America/Chicago,1989-01-09,EMP36523,FULL_SERVICE,ACTIVE,2025-03-31 04:36:44,branch_master
+BR000423,OR00423,Portland Highland Branch,West,Portland,OR,US,91831,America/Los_Angeles,1986-07-10,EMP34972,FULL_SERVICE,ACTIVE,2025-01-07 11:19:03,branch_master
+BR000424,GA00424,Athens Cedar Branch,Southeast,Athens,GA,US,53771,America/New_York,2021-11-06,EMP14865,FULL_SERVICE,ACTIVE,2026-05-12 11:18:18,branch_master
+BR000425,TX00425,Fort Worth Broadway Branch,South,Fort Worth,TX,US,93144,America/Chicago,2003-08-05,EMP95180,FULL_SERVICE,ACTIVE,2025-08-23 23:55:30,branch_master
+BR000426,AZ00426,Phoenix Riverside Branch,Southwest,Phoenix,AZ,US,50193,America/Phoenix,2022-11-20,EMP39666,FULL_SERVICE,ACTIVE,2025-08-12 01:21:52,branch_master
+BR000427,TX00427,Arlington Highland Branch,South,Arlington,TX,US,89285,America/Chicago,2007-09-30,EMP63154,FULL_SERVICE,ACTIVE,2026-04-21 18:39:46,branch_master
+BR000428,NC00428,Asheville Elm Branch,Southeast,Asheville,NC,US,80675,America/New_York,2005-02-25,EMP27309,FULL_SERVICE,ACTIVE,2025-04-13 12:15:02,branch_master
+BR000429,AZ00429,Glendale Madison Branch,Southwest,Glendale,AZ,US,95986,America/Phoenix,2014-01-13,EMP35489,FULL_SERVICE,ACTIVE,2025-08-30 03:13:48,branch_master
+BR000430,WA00430,Everett Maple Branch,West,Everett,WA,US,20570,America/Los_Angeles,2013-01-11,EMP89446,FULL_SERVICE,ACTIVE,2026-01-28 11:05:10,branch_master
+BR000431,TX00431,Houston Market Branch,South,Houston,TX,US,95988,America/Chicago,2015-10-13,EMP36928,FULL_SERVICE,ACTIVE,2025-09-09 12:14:18,branch_master
+BR000432,CO00432,Boulder Cedar Branch,Mountain,Boulder,CO,US,19160,America/Denver,2022-06-06,EMP86969,FULL_SERVICE,ACTIVE,2025-09-06 06:47:27,branch_master
+BR000433,IL00433,Naperville Broadway Branch,Midwest,Naperville,IL,US,23044,America/Chicago,2009-11-04,EMP66860,FULL_SERVICE,ACTIVE,2025-05-07 01:35:03,branch_master
+BR000434,MA00434,Salem Park Branch,Northeast,Salem,MA,US,74789,America/New_York,2018-05-01,EMP61792,ATM_KIOSK,ACTIVE,2026-02-10 17:54:19,branch_master
+BR000435,NC00435,Raleigh Mission Branch,Southeast,Raleigh,NC,US,33388,America/New_York,1990-06-10,EMP41072,FULL_SERVICE,ACTIVE,2025-02-20 16:00:24,branch_master
+BR000436,AZ00436,Phoenix Maple Branch,Southwest,Phoenix,AZ,US,97432,America/Phoenix,1999-03-22,EMP52923,PRIVATE_BANKING,ACTIVE,2026-03-15 20:46:39,branch_master
+BR000437,NY00437,Ithaca Franklin Branch,Northeast,Ithaca,NY,USA,78876,America/New_York,2002-02-17,EMP93781,FULL_SERVICE,ACTIVE,2026-05-01 18:48:22,branch_master
+BR000438,CA00438,Oakland Market Branch,West,Oakland,CA,US,82629,America/Los_Angeles,2024-03-21,EMP18267,ATM_KIOSK,CLOSED,2025-11-26 07:58:49,branch_master
+BR000439,AZ00439,Mesa Elm Branch,Southwest,Mesa,AZ,US,59901,America/Phoenix,2021-11-20,EMP20525,FULL_SERVICE,ACTIVE,2026-03-03 21:27:55,branch_master
+BR000440,NY00440,Yonkers Cedar Branch,Northeast,Yonkers,NY,US,53871,America/New_York,2021-07-01,EMP60076,FULL_SERVICE,ACTIVE,2025-01-31 04:21:51,branch_master
+BR000441,FL00441,Naples Riverside Branch,Southeast,Naples,FL,US,57421,America/New_York,2009-07-01,EMP77147,FULL_SERVICE,ACTIVE,2025-06-06 18:06:33,branch_master
+BR000442,NC00442,Cary Lincoln Branch,Southeast,Cary,NC,US,21396,America/New_York,2003-11-16,EMP52786,FULL_SERVICE,ACTIVE,2026-04-15 18:58:30,branch_master
+BR000443,CO00443,Aspen Cedar Branch,Mountain,Aspen,CO,,70256,America/Denver,1991-09-01,EMP24692,FULL_SERVICE,ACTIVE,2026-03-22 10:08:25,branch_master
+BR000444,WA00444,Vancouver Lake Branch,West,Vancouver,WA,US,86235,America/Los_Angeles,2008-10-06,EMP75418,FULL_SERVICE,ACTIVE,2025-05-04 21:11:51,branch_master
+BR000445,MA00445,Boston Washington Branch,Northeast,Boston,MA,US,33999,America/New_York,1994-08-02,EMP11049,FULL_SERVICE,ACTIVE,2025-07-26 03:10:42,branch_master
+BR000446,TX00446,Austin Park Branch,South,Austin,TX,US,89580,America/Chicago,2024-05-28,EMP78278,FULL_SERVICE,ACTIVE,2026-03-02 00:44:15,branch_master
+BR000447,OR00447,Medford Market Branch,West,Medford,OR,US,43689,America/Los_Angeles,2014-08-13,EMP74306,FULL_SERVICE,ACTIVE,2025-09-19 20:45:39,branch_master
+BR000448,NY00448,White Plains Oak Branch,Northeast,White Plains,NY,US,67072,America/New_York,1993-12-21,EMP99899,FULL_SERVICE,ACTIVE,2025-01-27 06:50:52,branch_master
+BR000449,GA00449,Alpharetta Maple Branch,Southeast,Alpharetta,GA,US,82822,America/New_York,2005-12-05,EMP85468,FULL_SERVICE,ACTIVE,2025-04-21 06:23:33,branch_master
+BR000450,NY00450,Ithaca Highland Branch,Northeast,Ithaca,NY,US,24042,America/New_York,2008-06-28,EMP67813,FULL_SERVICE,ACTIVE,2025-05-11 13:48:45,branch_master
+BR000451,NC00451,Asheville Madison Branch,Southeast,Asheville,NC,US,65646,America/New_York,2005-12-02,EMP86858,PRIVATE_BANKING,ACTIVE,2025-04-06 12:38:57,branch_master
+BR000452,MA00452,Newton Oak Branch,Northeast,Newton,MA,US,78335,America/New_York,1998-11-10,EMP41328,FULL_SERVICE,ACTIVE,2026-01-08 12:06:35,branch_master
+BR000453,AZ00453,Glendale Broadway Branch,Southwest,Glendale,AZ,US,63507,America/Phoenix,2006-08-31,EMP45348,ATM_KIOSK,ACTIVE,2026-04-25 04:36:09,branch_master
+BR000454,CA00454,San Diego Lake Branch,West,San Diego,CA,US,79316,America/Los_Angeles,1988-06-26,EMP87962,FULL_SERVICE,ACTIVE,2025-07-20 19:50:31,branch_master
+BR000455,CA00455,Irvine Elm Branch,West,Irvine,CA,US,99941,America/Los_Angeles,1993-11-04,EMP96166,FULL_SERVICE,CLOSED,2025-07-27 09:04:12,branch_master
+BR000456,WA00456,Tacoma Lake Branch,West,Tacoma,WA,US,15205,America/Los_Angeles,2003-02-16,EMP49897,FULL_SERVICE,ACTIVE,2025-07-13 10:44:43,branch_master
+BR000457,CO00457,Aurora Riverside Branch,Mountain,Aurora,CO,US,77721,America/Denver,2005-02-05,EMP14450,FULL_SERVICE,ACTIVE,2026-02-12 20:41:34,branch_master
+BR000458,CO00458,Vail Broadway Branch,Mountain,Vail,CO,US,60732,America/Denver,1995-06-30,EMP66199,FULL_SERVICE,ACTIVE,2025-01-03 20:30:50,branch_master
+BR000459,FL00459,Orlando Broadway Branch,Southeast,Orlando,FL,US,75042,America/New_York,2002-12-29,EMP60966,FULL_SERVICE,ACTIVE,2025-02-17 01:51:27,branch_master
+BR000460,NC00460,Cary Market Branch,Southeast,Cary,NC,US,47576,America/New_York,2006-06-13,EMP14876,ATM_KIOSK,ACTIVE,2026-03-28 03:40:51,branch_master
+BR000461,NY00461,Rochester Franklin Branch,Northeast,Rochester,NY,US,45400,America/New_York,2021-10-29,EMP87839,FULL_SERVICE,ACTIVE,2025-09-02 05:12:48,branch_master
+BR000462,MA00462,Salem Main Branch,Northeast,Salem,MA,US,27651,America/New_York,2005-10-27,EMP79173,FULL_SERVICE,TEMP_CLOSED,2026-04-05 00:15:37,branch_master
+BR000463,AZ00463,Glendale Highland Branch,Southwest,Glendale,AZ,US,83412,America/Phoenix,2008-05-28,EMP26987,FULL_SERVICE,ACTIVE,2025-05-28 22:22:17,branch_master
+BR000464,AZ00464,Chandler Maple Branch,Southwest,Chandler,AZ,US,26808,America/Phoenix,1993-09-20,EMP36513,FULL_SERVICE,ACTIVE,2025-09-07 05:05:32,branch_master
+BR000465,TX00465,Dallas Broadway Branch,South,Dallas,TX,US,78572,America/Chicago,2020-09-17,EMP48309,FULL_SERVICE,ACTIVE,2026-03-13 10:27:10,branch_master
+BR000466,GA00466,Alpharetta Mission Branch,Southeast,Alpharetta,GA,US,68526,America/New_York,2022-10-11,EMP32052,FULL_SERVICE,ACTIVE,2025-06-28 17:01:35,branch_master
+BR000467,CO00467,Aspen Highland Branch,Mountain,Aspen,CO,US,39335,America/Denver,2013-10-31,EMP75230,PRIVATE_BANKING,ACTIVE,2025-11-22 14:15:18,branch_master
+BR000468,GA00468,Savannah Maple Branch,Southeast,Savannah,GA,US,51154,America/New_York,2013-07-12,EMP97882,FULL_SERVICE,ACTIVE,2025-11-03 09:31:11,branch_master
+BR000469,MA00469,Cambridge Market Branch,Northeast,Cambridge,MA,US,28907,America/New_York,1985-05-10,EMP11328,FULL_SERVICE,ACTIVE,2025-05-17 10:31:28,branch_master
+BR000470,AZ00470,Tempe Elm Branch,Southwest,Tempe,AZ,US,58572,America/Phoenix,1992-04-13,EMP35081,PRIVATE_BANKING,ACTIVE,2026-04-01 00:29:37,branch_master
+BR000471,AZ00471,Mesa Sunset Branch,Southwest,Mesa,AZ,US,56187,America/Phoenix,2002-10-05,EMP70483,FULL_SERVICE,ACTIVE,2025-04-20 19:39:37,branch_master
+BR000472,FL00472,Tampa Madison Branch,Southeast,Tampa,FL,US,88229,America/New_York,1985-03-20,EMP92795,FULL_SERVICE,CLOSED,2026-04-10 12:17:42,branch_master
+BR000473,NC00473,Charlotte Lake Branch,Southeast,Charlotte,NC,US,42926,America/New_York,2015-03-11,EMP18111,ATM_KIOSK,ACTIVE,2025-09-26 02:25:14,branch_master
+BR000474,OR00474,Portland Oak Branch,West,Portland,OR,US,38990,America/Los_Angeles,2011-09-19,EMP68379,PRIVATE_BANKING,ACTIVE,2025-02-10 23:08:00,branch_master
+BR000475,FL00475,Tallahassee Elm Branch,Southeast,Tallahassee,FL,US,63836,America/New_York,2005-08-21,EMP61627,ATM_KIOSK,ACTIVE,2025-08-21 21:36:27,branch_master
+BR000476,GA00476,Columbus Center Branch,Southeast,Columbus,GA,US,27352,America/New_York,2019-01-27,EMP83303,FULL_SERVICE,ACTIVE,2025-04-03 05:41:19,branch_master
+BR000477,OR00477,Bend Sunset Branch,West,Bend,OR,US,13155,America/Los_Angeles,1992-02-24,EMP50970,FULL_SERVICE,ACTIVE,2025-07-13 20:45:33,branch_master
+BR000478,NY00478,Syracuse Washington Branch,Northeast,Syracuse,NY,US,94014,America/New_York,2011-07-04,EMP99320,FULL_SERVICE,ACTIVE,2026-03-20 15:33:13,branch_master
+BR000479,IL00479,Naperville Cedar Branch,Midwest,Naperville,IL,US,45638,America/Chicago,2020-09-07,EMP54165,FULL_SERVICE,ACTIVE,2026-03-28 12:10:21,branch_master
+BR000480,CA00480,San Diego Mission Branch,West,San Diego,CA,US,29702,America/Los_Angeles,1985-09-25,EMP57433,OPERATIONS_CENTER,ACTIVE,2025-05-19 15:02:17,branch_master
+BR000481,GA00481,Macon Oak Branch,Southeast,Macon,GA,US,72911,America/New_York,1985-05-06,EMP67418,FULL_SERVICE,ACTIVE,2025-05-29 21:14:05,branch_master
+BR000482,NY00482,Syracuse Pine Branch,Northeast,Syracuse,NY,US,44657,America/New_York,2023-11-20,EMP58823,FULL_SERVICE,ACTIVE,2025-11-25 18:51:38,branch_master
+BR000483,TX00483,Arlington Maple Branch,South,Arlington,TX,US,90923,America/Chicago,1992-07-07,EMP27424,ATM_KIOSK,ACTIVE,2025-02-12 12:27:58,branch_master
+BR000484,IL00484,Springfield Sunset Branch,Midwest,Springfield,IL,US,94145,America/Chicago,2004-05-25,EMP29594,FULL_SERVICE,ACTIVE,2026-03-01 17:32:05,branch_master
+BR000485,OR00485,Portland Park Branch,West,Portland,OR,US,97106,America/Los_Angeles,2005-10-06,EMP29440,FULL_SERVICE,ACTIVE,2025-07-04 09:08:25,branch_master
+BR000486,TX00486,El Paso Market Branch,South,El Paso,TX,US,97897,America/Chicago,2010-04-27,EMP50013,FULL_SERVICE,ACTIVE,2025-04-01 00:20:55,branch_master
+BR000487,CA00487,Sacramento Lake Branch,West,Sacramento,CA,US,40621,America/Los_Angeles,2003-12-20,EMP77577,FULL_SERVICE,ACTIVE,2025-04-19 03:22:22,branch_master
+BR000488,WA00488,Bellevue Oak Branch,West,Bellevue,WA,US,87029,America/Los_Angeles,1991-10-09,EMP37174,FULL_SERVICE,ACTIVE,2025-10-28 04:39:31,branch_master
+BR000489,CA00489,Irvine Mission Branch,West,Irvine,CA,US,64709,America/Los_Angeles,1985-08-16,EMP68272,FULL_SERVICE,ACTIVE,2025-02-22 09:08:37,branch_master
+BR000490,MA00490,Worcester Pine Branch,Northeast,Worcester,MA,US,98615,America/New_York,2021-06-29,EMP25657,FULL_SERVICE,ACTIVE,2025-08-30 00:57:31,branch_master
+BR000491,FL00491,Jacksonville Broadway Branch,Southeast,Jacksonville,FL,US,95061,America/New_York,1991-06-28,EMP34151,ATM_KIOSK,ACTIVE,2025-01-03 17:03:07,branch_master
+BR000492,GA00492,Marietta Washington Branch,Southeast,Marietta,GA,US,28267,America/New_York,2019-12-22,EMP11037,FULL_SERVICE,ACTIVE,2025-06-17 14:16:01,branch_master
+BR000493,CA00493,Bakersfield Mission Branch,West,Bakersfield,CA,US,53048,America/Los_Angeles,1993-09-14,EMP83377,FULL_SERVICE,ACTIVE,2025-09-12 01:37:07,branch_master
+BR000494,AZ00494,Glendale Maple Branch,Southwest,Glendale,AZ,US,31628,America/Phoenix,2007-01-13,EMP38380,PRIVATE_BANKING,ACTIVE,2025-12-02 08:26:01,branch_master
+BR000495,WA00495,Everett Franklin Branch,West,Everett,WA,US,85345,America/Los_Angeles,1986-01-16,EMP91045,ATM_KIOSK,ACTIVE,2025-04-20 16:37:22,branch_master
+BR000496,TX00496,Dallas Lake Branch,South,Dallas,TX,US,39710,America/Chicago,2024-04-03,EMP37135,FULL_SERVICE,ACTIVE,2026-03-22 12:23:15,branch_master
+BR000497,CA00497,Bakersfield Maple Branch,West,Bakersfield,CA,US,78940,America/Los_Angeles,1992-01-27,EMP24304,ATM_KIOSK,ACTIVE,2025-06-29 08:57:33,branch_master
+BR000498,MA00498,Salem Madison Branch,Northeast,Salem,MA,US,74719,America/New_York,2013-05-10,EMP42456,FULL_SERVICE,ACTIVE,2026-03-17 15:02:43,branch_master
+BR000499,NY00499,New York Hill Branch,Northeast,New York,NY,US,68193,America/New_York,1986-05-12,EMP91869,FULL_SERVICE,ACTIVE,2026-03-01 18:07:32,branch_master
+BR000500,NC00500,Cary Lincoln Branch,Southeast,Cary,NC,US,26174,America/New_York,2007-11-20,EMP49245,FULL_SERVICE,ACTIVE,2025-05-30 08:23:50,branch_master
+BR000501,NC00501,Greensboro Cedar Branch,Southeast,Greensboro,NC,US,46563,America/New_York,1994-04-25,EMP43915,ATM_KIOSK,ACTIVE,2025-01-22 12:57:02,branch_master
+BR000502,AZ00502,Phoenix Broadway Branch,Southwest,Phoenix,AZ,US,74620,America/Phoenix,2013-01-20,EMP45817,OPERATIONS_CENTER,ACTIVE,2025-12-31 11:28:58,branch_master
+BR000503,FL00503,Orlando Maple Branch,Southeast,Orlando,FL,US,18245,America/New_York,2002-10-30,EMP52627,FULL_SERVICE,ACTIVE,2025-10-19 10:43:38,branch_master
+BR000504,GA00504,Marietta Lake Branch,Southeast,Marietta,GA,US,83246,America/New_York,1994-07-29,EMP37351,PRIVATE_BANKING,ACTIVE,2026-04-03 03:57:41,branch_master
+BR000505,WA00505,Redmond Park Branch,West,Redmond,WA,US,85264,America/Los_Angeles,2025-09-09,EMP31810,FULL_SERVICE,ACTIVE,2026-02-11 19:10:45,branch_master
+BR000506,AZ00506,Chandler Riverside Branch,Southwest,Chandler,AZ,US,14473,America/Phoenix,2012-09-23,EMP35030,FULL_SERVICE,ACTIVE,2026-02-17 07:36:39,branch_master
+BR000507,NC00507,Raleigh Main Branch,Southeast,Raleigh,NC,US,52212,America/New_York,2005-09-12,EMP79433,FULL_SERVICE,CLOSED,2025-01-26 08:20:29,branch_master
+BR000508,GA00508,Savannah Highland Branch,Southeast,Savannah,GA,US,56790,America/New_York,1989-09-29,EMP96256,FULL_SERVICE,ACTIVE,2025-08-18 09:55:58,branch_master
+BR000509,AZ00509,Flagstaff Hill Branch,Southwest,Flagstaff,AZ,US,99735,America/Phoenix,2019-10-20,EMP97653,OPERATIONS_CENTER,ACTIVE,2025-03-09 19:27:10,branch_master
+BR000510,IL00510,Chicago Sunset Branch,Midwest,Chicago,IL,US,72966,America/Chicago,2014-02-19,EMP68013,FULL_SERVICE,ACTIVE,2025-05-09 00:00:50,branch_master
+BR000511,WA00511,Redmond Oak Branch,West,Redmond,WA,US,66255,America/Los_Angeles,2013-01-16,EMP85139,FULL_SERVICE,ACTIVE,2025-08-09 04:48:40,branch_master
+BR000512,NC00512,Asheville Franklin Branch,Southeast,Asheville,NC,US,84099,America/New_York,2016-05-16,EMP95727,OPERATIONS_CENTER,ACTIVE,2026-05-03 18:35:39,branch_master
+BR000513,TX00513,San Antonio Pine Branch,South,San Antonio,TX,US,92457,America/Chicago,1994-03-20,EMP80036,ATM_KIOSK,ACTIVE,2025-03-18 07:28:05,branch_master
+BR000514,OR00514,Portland Park Branch,West,Portland,OR,US,60884,America/Los_Angeles,1999-07-15,EMP57589,FULL_SERVICE,ACTIVE,2025-08-10 07:59:53,branch_master
+BR000515,OR00515,Beaverton Hill Branch,West,Beaverton,OR,US,19457,America/Los_Angeles,1991-06-16,EMP96913,FULL_SERVICE,ACTIVE,2025-02-25 10:43:29,branch_master
+BR000516,MA00516,Worcester Franklin Branch,Northeast,Worcester,MA,US,73093,America/New_York,1987-08-26,EMP50316,FULL_SERVICE,ACTIVE,2025-03-12 18:41:52,branch_master
+BR000517,AZ00517,Glendale Hill Branch,Southwest,Glendale,AZ,US,53364,America/Phoenix,2015-10-06,EMP84615,FULL_SERVICE,ACTIVE,2026-04-07 17:51:20,branch_master
+BR000518,GA00518,Savannah Market Branch,Southeast,Savannah,GA,US,40819,America/New_York,2019-02-07,EMP52189,ATM_KIOSK,ACTIVE,2026-04-24 09:16:18,branch_master
+BR000519,TX00519,Arlington Market Branch,South,Arlington,TX,US,25241,America/Chicago,1987-08-19,EMP80596,ATM_KIOSK,ACTIVE,2026-03-21 16:20:22,branch_master
+BR000520,AZ00520,Glendale Oak Branch,Southwest,Glendale,AZ,US,92181,America/Phoenix,1990-06-06,EMP19007,PRIVATE_BANKING,ACTIVE,2026-02-03 12:33:12,branch_master
+BR000521,GA00521,Atlanta Park Branch,Southeast,Atlanta,GA,US,12916,America/New_York,2008-07-13,EMP13670,PRIVATE_BANKING,ACTIVE,2026-03-27 14:27:23,branch_master
+BR000522,WA00522,Redmond Washington Branch,West,Redmond,WA,US,74206,America/Los_Angeles,2005-06-29,EMP83118,FULL_SERVICE,ACTIVE,2025-10-15 19:28:48,branch_master
+BR000523,AZ00523,Mesa Cedar Branch,Southwest,Mesa,AZ,US,24522,America/Phoenix,2017-09-12,EMP13531,FULL_SERVICE,ACTIVE,2026-03-27 04:17:59,branch_master
+BR000524,NY00524,Buffalo Highland Branch,Northeast,Buffalo,NY,US,95531,America/New_York,1997-07-25,EMP95644,FULL_SERVICE,TEMP_CLOSED,2026-03-30 19:39:31,branch_master
+BR000525,WA00525,Seattle Highland Branch,West,Seattle,WA,US,91083,America/Los_Angeles,2025-11-17,EMP48388,FULL_SERVICE,ACTIVE,2026-01-19 23:22:22,branch_master
+BR000526,WA00526,Everett Broadway Branch,West,Everett,WA,US,61603,America/Los_Angeles,1989-07-12,EMP64823,FULL_SERVICE,ACTIVE,2025-03-08 21:25:23,branch_master
+BR000527,CA00527,San Jose Cedar Branch,West,San Jose,CA,,55498,America/Los_Angeles,2002-07-14,EMP86486,FULL_SERVICE,ACTIVE,2025-09-16 11:39:54,branch_master
+BR000528,OR00528,Beaverton Lincoln Branch,West,Beaverton,OR,US,55174,America/Los_Angeles,1989-08-29,EMP94241,FULL_SERVICE,TEMP_CLOSED,2025-03-29 05:32:00,branch_master
+BR000529,GA00529,Savannah Franklin Branch,Southeast,Savannah,GA,US,31069,America/New_York,1986-09-13,EMP25110,FULL_SERVICE,CLOSED,2025-06-24 16:53:27,branch_master
+BR000530,OR00530,Corvallis Pine Branch,West,Corvallis,OR,US,82115,America/Los_Angeles,2007-01-30,EMP64593,PRIVATE_BANKING,ACTIVE,2025-05-20 12:52:28,branch_master
+BR000531,AZ00531,Glendale Lincoln Branch,Southwest,Glendale,AZ,US,92781,America/Phoenix,2016-07-26,EMP56274,FULL_SERVICE,ACTIVE,2026-03-09 22:30:25,branch_master
+BR000532,IL00532,Rockford Washington Branch,Midwest,Rockford,IL,US,37844,America/Chicago,2023-03-24,EMP13550,FULL_SERVICE,ACTIVE,2025-01-09 08:32:47,branch_master
+BR000533,CO00533,Fort Collins Cedar Branch,Mountain,Fort Collins,CO,US,58867,America/Denver,2024-11-16,EMP96239,PRIVATE_BANKING,ACTIVE,2026-04-15 17:28:24,branch_master
+BR000534,MA00534,Lowell Center Branch,Northeast,Lowell,MA,US,17758,America/New_York,2020-02-09,EMP63429,FULL_SERVICE,ACTIVE,2025-11-13 07:13:30,branch_master
+BR000535,CA00535,Oakland Broadway Branch,West,Oakland,CA,US,15300,America/Los_Angeles,2015-10-11,EMP97034,FULL_SERVICE,CLOSED,2026-02-05 06:25:36,branch_master
+BR000536,MA00536,Boston Center Branch,Northeast,Boston,MA,US,78568,America/New_York,2018-02-05,EMP18032,OPERATIONS_CENTER,ACTIVE,2025-07-15 20:52:46,branch_master
+BR000537,IL00537,Aurora Lincoln Branch,Midwest,Aurora,IL,US,64183,America/Chicago,1994-01-01,EMP59893,FULL_SERVICE,ACTIVE,2025-05-20 16:15:03,branch_master
+BR000538,GA00538,Macon Park Branch,Southeast,Macon,GA,US,11948,America/New_York,2004-06-23,EMP46601,FULL_SERVICE,ACTIVE,2026-02-26 10:19:20,branch_master
+BR000539,CA00539,Sacramento Main Branch,West,Sacramento,CA,US,50714,America/Los_Angeles,2011-09-14,EMP63920,FULL_SERVICE,ACTIVE,2025-02-21 00:53:22,branch_master
+BR000540,FL00540,Jacksonville Lincoln Branch,Southeast,Jacksonville,FL,US,21701,America/New_York,1985-06-25,EMP40508,FULL_SERVICE,ACTIVE,2025-12-02 13:38:44,branch_master
+BR000541,CO00541,Fort Collins Hill Branch,Mountain,Fort Collins,CO,US,78676,America/Denver,2021-06-24,EMP83526,FULL_SERVICE,ACTIVE,2025-05-25 08:13:43,branch_master
+BR000542,CO00542,Pueblo Highland Branch,Mountain,Pueblo,CO,US,70331,America/Denver,2012-07-03,EMP73747,FULL_SERVICE,ACTIVE,2026-02-10 04:42:48,branch_master
+BR000543,TX00543,Fort Worth Lincoln Branch,South,Fort Worth,TX,US,19064,America/Chicago,2020-01-24,EMP34812,FULL_SERVICE,ACTIVE,2026-04-28 03:57:35,branch_master
+BR000544,NC00544,Asheville Sunset Branch,Southeast,Asheville,NC,US,88716,America/New_York,2001-01-14,EMP67548,FULL_SERVICE,ACTIVE,2026-03-06 03:21:13,branch_master
+BR000545,WA00545,Tacoma Madison Branch,West,Tacoma,WA,US,31184,America/Los_Angeles,2006-07-28,EMP53735,ATM_KIOSK,ACTIVE,2025-02-28 18:50:29,branch_master
+BR000546,GA00546,Atlanta Cedar Branch,Southeast,Atlanta,GA,US,78003,America/New_York,2005-12-29,EMP23730,FULL_SERVICE,CLOSED,2025-01-04 19:21:29,branch_master
+BR000547,FL00547,Fort Lauderdale Mission Branch,Southeast,Fort Lauderdale,FL,US,60559,America/New_York,1993-08-03,EMP97457,PRIVATE_BANKING,ACTIVE,2025-11-29 13:10:19,branch_master
+BR000548,MA00548,Quincy Broadway Branch,Northeast,Quincy,MA,US,47455,America/New_York,1998-10-02,EMP57593,OPERATIONS_CENTER,ACTIVE,2025-07-25 10:26:12,branch_master
+BR000549,NC00549,Durham Mission Branch,Southeast,Durham,NC,US,35631,America/New_York,2018-03-17,EMP31826,FULL_SERVICE,ACTIVE,2025-11-01 19:08:53,branch_master
+BR000550,CO00550,Boulder Cedar Branch,Mountain,Boulder,CO,US,33879,America/Denver,1986-05-06,EMP35865,OPERATIONS_CENTER,ACTIVE,2025-03-17 01:17:29,branch_master
+BR000551,GA00551,Augusta Sunset Branch,Southeast,Augusta,GA,US,14231,America/New_York,2007-05-27,EMP70043,FULL_SERVICE,ACTIVE,2025-12-06 20:48:58,branch_master
+BR000552,CO00552,Colorado Springs Pine Branch,Mountain,Colorado Springs,CO,US,34575,America/Denver,1996-08-18,EMP42558,FULL_SERVICE,ACTIVE,2025-06-18 23:08:04,branch_master
+BR000553,AZ00553,Tucson Broadway Branch,Southwest,Tucson,AZ,US,19586,America/Phoenix,2020-10-28,EMP15658,FULL_SERVICE,ACTIVE,2025-06-23 13:50:44,branch_master
+BR000554,NY00554,White Plains Maple Branch,Northeast,White Plains,NY,US,11296,America/New_York,2008-03-14,EMP36734,FULL_SERVICE,ACTIVE,2025-12-10 00:25:21,branch_master
+BR000555,CA00555,Irvine Sunset Branch,West,Irvine,CA,US,90634,America/Los_Angeles,2018-12-17,EMP14096,FULL_SERVICE,ACTIVE,2025-06-17 22:53:28,branch_master
+BR000556,AZ00556,Tucson Cedar Branch,Southwest,Tucson,AZ,US,74824,America/Phoenix,2021-08-08,EMP80731,ATM_KIOSK,ACTIVE,2026-04-13 17:43:01,branch_master
+BR000557,NY00557,Syracuse Maple Branch,Northeast,Syracuse,NY,US,23919,America/New_York,1998-11-04,EMP58800,FULL_SERVICE,ACTIVE,2026-02-16 00:52:52,branch_master
+BR000558,CO00558,Colorado Springs Highland Branch,Mountain,Colorado Springs,CO,US,99949,America/Denver,2017-07-15,EMP79563,FULL_SERVICE,ACTIVE,2025-02-05 16:51:48,branch_master
+BR000559,GA00559,Athens Cedar Branch,Southeast,,GA,US,64847,America/New_York,1992-02-13,EMP41032,FULL_SERVICE,ACTIVE,2025-08-16 08:23:33,branch_master
+BR000560,NC00560,Asheville Main Branch,Southeast,Asheville,NC,US,58016,America/New_York,2003-12-09,EMP81999,FULL_SERVICE,ACTIVE,2026-03-14 22:57:55,branch_master
+BR000561,NC00561,Greensboro Riverside Branch,Southeast,Greensboro,NC,US,59524,America/New_York,2011-01-01,EMP80118,PRIVATE_BANKING,CLOSED,2025-10-26 06:33:15,branch_master
+BR000562,OR00562,Beaverton Mission Branch,West,Beaverton,OR,US,33834,America/Los_Angeles,2015-10-04,EMP86582,ATM_KIOSK,ACTIVE,2025-02-09 20:03:21,branch_master
+BR000563,CA00563,Oakland Cedar Branch,West,Oakland,CA,US,68215,America/Los_Angeles,1992-06-09,EMP81517,FULL_SERVICE,ACTIVE,2025-09-24 22:57:42,branch_master
+BR000564,IL00564,Springfield Park Branch,Midwest,Springfield,IL,US,92356,America/Chicago,2018-06-18,EMP14070,FULL_SERVICE,ACTIVE,2025-10-03 08:59:58,branch_master
+BR000565,CO00565,Colorado Springs Center Branch,Mountain,Colorado Springs,CO,US,91185,America/Denver,2005-04-08,EMP36429,FULL_SERVICE,ACTIVE,2026-03-06 16:21:49,branch_master
+BR000566,TX00566,Houston Franklin Branch,South,Houston,TX,US,42124,America/Chicago,1985-05-05,EMP37125,OPERATIONS_CENTER,ACTIVE,2026-01-21 12:27:35,branch_master
+BR000567,CA00567,Bakersfield Elm Branch,West,Bakersfield,CA,US,43403,America/Los_Angeles,1993-08-29,EMP45611,FULL_SERVICE,ACTIVE,2026-04-08 09:46:18,branch_master
+BR000568,FL00568,Naples Lincoln Branch,Southeast,Naples,FL,US,44214,America/New_York,2001-07-24,EMP75856,ATM_KIOSK,TEMP_CLOSED,2025-08-26 04:11:41,branch_master
+BR000569,TX00569,Austin Market Branch,South,Austin,TX,US,57307,America/Chicago,2004-02-22,EMP77756,FULL_SERVICE,ACTIVE,2025-04-10 03:12:08,branch_master
+BR000570,OR00570,Salem Madison Branch,West,Salem,OR,US,41986,America/Los_Angeles,2000-01-08,EMP88553,ATM_KIOSK,CLOSED,2026-03-23 09:33:12,branch_master
+BR000571,AZ00571,Chandler Sunset Branch,Southwest,Chandler,AZ,US,84083,America/Phoenix,2004-04-25,EMP64774,ATM_KIOSK,ACTIVE,2025-04-09 12:22:25,branch_master
+BR000572,AZ00572,Chandler Cedar Branch,Southwest,Chandler,AZ,US,66923,America/Phoenix,2023-06-24,EMP77116,FULL_SERVICE,ACTIVE,2025-01-16 18:42:36,branch_master
+BR000573,MA00573,Salem Cedar Branch,Northeast,Salem,MA,US,12369,America/New_York,2024-12-13,EMP49160,FULL_SERVICE,ACTIVE,2025-09-03 23:04:38,branch_master
+BR000574,CA00574,Irvine Main Branch,West,Irvine,CA,US,13069,America/Los_Angeles,1993-07-04,EMP13639,FULL_SERVICE,ACTIVE,2026-03-23 09:24:08,branch_master
+BR000575,CA00575,Oakland Lincoln Branch,West,Oakland,CA,US,86745,America/Los_Angeles,2001-02-03,EMP15692,PRIVATE_BANKING,ACTIVE,2025-11-14 01:35:10,branch_master
+BR000576,MA00576,Boston Market Branch,Northeast,Boston,MA,US,18310,America/New_York,2019-01-13,EMP33543,ATM_KIOSK,ACTIVE,2026-04-12 21:02:24,branch_master
+BR000577,GA00577,Macon Maple Branch,Southeast,Macon,GA,US,38364,America/New_York,2008-09-08,EMP46300,FULL_SERVICE,ACTIVE,2025-04-17 06:05:14,branch_master
+BR000578,CO00578,Denver Elm Branch,Mountain,Denver,CO,US,96456,America/Denver,1994-05-31,EMP37717,ATM_KIOSK,ACTIVE,2025-05-24 13:36:21,branch_master
+BR000579,WA00579,Spokane Oak Branch,West,Spokane,WA,US,29068,America/Los_Angeles,2010-04-21,EMP18616,PRIVATE_BANKING,TEMP_CLOSED,2025-05-30 23:56:43,branch_master
+BR000580,CA00580,Oakland Sunset Branch,West,Oakland,CA,US,15855,America/Los_Angeles,2019-04-11,EMP94223,FULL_SERVICE,ACTIVE,2025-10-19 14:13:10,branch_master
+BR000581,GA00581,Alpharetta Oak Branch,Southeast,Alpharetta,GA,US,19559,America/New_York,2018-04-20,EMP58505,FULL_SERVICE,ACTIVE,2025-09-14 14:02:05,branch_master
+BR000582,IL00582,Aurora Madison Branch,Midwest,Aurora,IL,US,74778,America/Chicago,2022-09-10,EMP54933,PRIVATE_BANKING,ACTIVE,2026-03-10 09:05:28,branch_master
+BR000583,CO00583,Colorado Springs Franklin Branch,Mountain,Colorado Springs,CO,US,48321,America/Denver,2006-08-28,EMP70837,FULL_SERVICE,ACTIVE,2025-06-09 18:48:41,branch_master
+BR000584,NC00584,Cary Market Branch,Southeast,Cary,NC,US,47705,America/New_York,2025-04-20,EMP85392,FULL_SERVICE,ACTIVE,2026-03-14 17:28:19,branch_master
+BR000585,OR00585,Salem Pine Branch,West,Salem,OR,US,86227,America/Los_Angeles,2016-05-17,EMP10242,FULL_SERVICE,ACTIVE,2025-05-09 21:21:01,branch_master
+BR000586,CO00586,Vail Broadway Branch,Mountain,Vail,CO,US,72272,America/Denver,1993-09-30,EMP41218,FULL_SERVICE,ACTIVE,2026-02-14 10:46:11,branch_master
+BR000587,TX00587,Houston Mission Branch,South,Houston,TX,US,41388,America/Chicago,2007-04-01,EMP66220,OPERATIONS_CENTER,ACTIVE,2025-10-07 18:26:43,branch_master
+BR000588,OR00588,Corvallis Market Branch,West,Corvallis,OR,US,62761,America/Los_Angeles,2002-04-23,EMP48851,FULL_SERVICE,ACTIVE,2026-01-22 21:59:27,branch_master
+BR000589,AZ00589,Tucson Washington Branch,Southwest,Tucson,AZ,US,86325,America/Phoenix,2011-10-26,EMP28432,FULL_SERVICE,ACTIVE,2025-01-01 21:39:34,branch_master
+BR000590,TX00590,El Paso Oak Branch,South,El Paso,TX,US,45471,America/Chicago,2004-10-01,EMP78258,FULL_SERVICE,ACTIVE,2026-02-14 16:55:40,branch_master
+BR000591,NY00591,Rochester Center Branch,Northeast,Rochester,NY,US,77874,America/New_York,2008-12-03,EMP10535,FULL_SERVICE,ACTIVE,2025-10-24 13:54:03,branch_master
+BR000592,FL00592,Fort Lauderdale Market Branch,Southeast,Fort Lauderdale,FL,US,97413,America/New_York,1991-02-03,EMP94597,FULL_SERVICE,ACTIVE,2025-12-18 18:21:23,branch_master
+BR000593,GA00593,Alpharetta Washington Branch,Southeast,Alpharetta,GA,US,82059,America/New_York,1996-05-01,EMP65062,FULL_SERVICE,ACTIVE,2025-01-14 17:01:24,branch_master
+BR000594,TX00594,Houston Sunset Branch,South,Houston,TX,US,26680,America/Chicago,1995-11-06,EMP56704,FULL_SERVICE,ACTIVE,2025-04-11 11:05:12,branch_master
+BR000595,NC00595,Durham Hill Branch,Southeast,Durham,NC,US,82970,America/New_York,2023-10-29,EMP33110,FULL_SERVICE,ACTIVE,2025-02-23 14:59:19,branch_master
+BR000596,GA00596,Macon Lake Branch,Southeast,Macon,GA,US,35977,America/New_York,1989-01-14,EMP73421,FULL_SERVICE,ACTIVE,2026-03-22 06:24:07,branch_master
+BR000597,IL00597,Peoria Sunset Branch,Midwest,Peoria,IL,US,10718,America/Chicago,2004-04-19,EMP24607,FULL_SERVICE,CLOSED,2026-05-01 19:17:43,branch_master
+BR000598,WA00598,Spokane Cedar Branch,West,Spokane,WA,US,15294,America/Los_Angeles,1985-06-27,EMP10001,ATM_KIOSK,ACTIVE,2026-03-15 08:17:44,branch_master
+BR000599,OR00599,Bend Highland Branch,West,Bend,OR,US,87570,America/Los_Angeles,2014-10-05,EMP89926,FULL_SERVICE,ACTIVE,2025-11-22 19:56:14,branch_master
+BR000600,OR00600,Bend Pine Branch,West,Bend,OR,US,35385,America/Los_Angeles,2014-09-09,EMP38830,FULL_SERVICE,ACTIVE,2025-12-29 15:57:58,branch_master
+BR000601,FL00601,Tallahassee Mission Branch,Southeast,Tallahassee,FL,US,20896,America/New_York,2002-07-07,EMP44087,FULL_SERVICE,ACTIVE,2026-01-01 06:13:54,branch_master
+BR000602,IL00602,Champaign Mission Branch,Midwest,Champaign,IL,US,20489,America/Chicago,2011-01-16,EMP47863,ATM_KIOSK,ACTIVE,2026-04-28 04:15:59,branch_master
+BR000603,TX00603,Austin Sunset Branch,South,Austin,TX,US,38370,America/Chicago,2012-07-31,EMP76868,FULL_SERVICE,CLOSED,2025-07-14 15:31:15,branch_master
+BR000604,GA00604,Alpharetta Elm Branch,Southeast,Alpharetta,GA,US,65149,America/New_York,1987-09-24,EMP61718,FULL_SERVICE,ACTIVE,2025-05-06 10:30:38,branch_master
+BR000605,GA00605,Savannah Center Branch,Southeast,Savannah,GA,US,53715,America/New_York,1998-08-22,EMP89205,FULL_SERVICE,ACTIVE,2025-04-20 08:54:16,branch_master
+BR000606,NY00606,New York Lincoln Branch,Northeast,New York,NY,US,59241,America/New_York,1991-03-27,EMP86522,FULL_SERVICE,ACTIVE,2025-05-06 05:45:45,branch_master
+BR000607,GA00607,Macon Highland Branch,Southeast,Macon,GA,US,13720,America/New_York,2019-03-08,EMP11310,FULL_SERVICE,ACTIVE,2025-12-28 00:51:04,branch_master
+BR000608,WA00608,Redmond Madison Branch,West,Redmond,WA,US,14147,America/Los_Angeles,1999-05-01,EMP55563,OPERATIONS_CENTER,CLOSED,2026-02-27 01:18:49,branch_master
+BR000609,TX00609,Fort Worth Mission Branch,South,Fort Worth,TX,US,97748,America/Chicago,2017-12-05,EMP36776,FULL_SERVICE,ACTIVE,2025-09-16 19:09:58,branch_master
+BR000610,NC00610,Chapel Hill Maple Branch,Southeast,Chapel Hill,NC,US,24630,America/New_York,1986-09-25,EMP90656,FULL_SERVICE,ACTIVE,2026-04-05 01:15:55,branch_master
+BR000611,WA00611,Tacoma Highland Branch,West,Tacoma,WA,US,26952,America/Los_Angeles,1996-02-22,EMP60872,FULL_SERVICE,ACTIVE,2025-06-07 06:44:38,branch_master
+BR000612,CO00612,Fort Collins Park Branch,Mountain,Fort Collins,CO,US,24011,America/Denver,2009-03-17,EMP86187,FULL_SERVICE,ACTIVE,2025-03-18 09:32:16,branch_master
+BR000613,WA00613,Tacoma Sunset Branch,West,Tacoma,WA,US,33978,America/Los_Angeles,1993-03-26,EMP13300,FULL_SERVICE,ACTIVE,2026-04-24 06:30:44,branch_master
+BR000614,MA00614,Boston Riverside Branch,Northeast,Boston,MA,US,67936,America/New_York,2009-04-17,EMP96727,FULL_SERVICE,ACTIVE,2025-09-20 20:24:44,branch_master
+BR000615,WA00615,Olympia Lake Branch,West,Olympia,WA,US,85184,America/Los_Angeles,2020-12-20,EMP14268,FULL_SERVICE,ACTIVE,2026-02-11 07:03:50,branch_master
+BR000616,WA00616,Olympia Maple Branch,West,Olympia,WA,US,42468,America/Los_Angeles,2017-01-14,EMP42556,ATM_KIOSK,ACTIVE,2026-03-24 07:51:25,branch_master
+BR000617,CO00617,Aspen Lincoln Branch,Mountain,Aspen,CO,US,66598,America/Denver,1990-02-25,EMP68758,PRIVATE_BANKING,ACTIVE,2025-02-28 17:46:59,branch_master
+BR000618,IL00618,Champaign Market Branch,Midwest,Champaign,IL,US,71960,America/Chicago,2007-01-06,EMP78243,FULL_SERVICE,ACTIVE,2025-04-16 03:10:53,branch_master
+BR000619,IL00619,Springfield Maple Branch,Midwest,Springfield,IL,US,50099,America/Chicago,2024-01-23,EMP98514,FULL_SERVICE,ACTIVE,2025-08-12 04:57:41,branch_master
+BR000620,FL00620,Orlando Oak Branch,Southeast,Orlando,FL,US,25671,America/New_York,2022-10-07,EMP17853,PRIVATE_BANKING,ACTIVE,2025-12-28 02:37:19,branch_master
+BR000621,TX00621,San Antonio Oak Branch,South,San Antonio,TX,US,64166,America/Chicago,2022-10-28,EMP13026,ATM_KIOSK,ACTIVE,2025-01-02 19:48:12,branch_master
+BR000622,AZ00622,Tucson Riverside Branch,Southwest,Tucson,AZ,US,13620,America/Phoenix,2023-02-04,EMP56615,FULL_SERVICE,ACTIVE,2026-04-10 22:09:50,branch_master
+BR000623,OR00623,Corvallis Park Branch,West,Corvallis,OR,US,87810,America/Los_Angeles,2004-11-14,EMP56216,FULL_SERVICE,ACTIVE,2026-04-14 13:25:59,branch_master
+BR000624,AZ00624,Glendale Washington Branch,Southwest,Glendale,AZ,US,21656,America/Phoenix,1985-07-15,EMP98677,ATM_KIOSK,ACTIVE,2025-10-16 02:11:43,branch_master
+BR000625,CA00625,San Diego Maple Branch,West,San Diego,CA,US,54098,America/Los_Angeles,2021-06-22,EMP36132,FULL_SERVICE,ACTIVE,2025-12-22 12:24:26,branch_master
+BR000626,IL00626,Aurora Main Branch,Midwest,Aurora,IL,US,40041,America/Chicago,1999-04-15,EMP69039,FULL_SERVICE,ACTIVE,2026-01-25 05:19:35,branch_master
+BR000627,NC00627,Cary Riverside Branch,Southeast,Cary,NC,US,64562,America/New_York,1986-11-25,EMP22024,ATM_KIOSK,ACTIVE,2025-06-29 16:40:55,branch_master
+BR000628,CA00628,Oakland Cedar Branch,West,Oakland,CA,US,62677,America/Los_Angeles,1992-03-02,EMP94010,PRIVATE_BANKING,ACTIVE,2025-02-05 12:42:38,branch_master
+BR000629,OR00629,Salem Market Branch,West,Salem,OR,US,76572,America/Los_Angeles,2007-11-16,EMP63198,FULL_SERVICE,ACTIVE,2025-09-02 01:23:35,branch_master
+BR000630,GA00630,Savannah Main Branch,Southeast,Savannah,GA,US,85754,America/New_York,2023-01-17,EMP26799,FULL_SERVICE,ACTIVE,2025-07-29 19:06:22,branch_master
+BR000631,OR00631,Beaverton Elm Branch,West,Beaverton,OR,US,60460,America/Los_Angeles,1996-06-09,EMP71613,ATM_KIOSK,ACTIVE,2025-05-19 11:43:20,branch_master
+BR000632,OR00632,Corvallis Lincoln Branch,West,Corvallis,OR,US,58338,America/Los_Angeles,1992-07-15,EMP91133,FULL_SERVICE,ACTIVE,2025-02-16 15:04:29,branch_master
+BR000633,NY00633,Albany Riverside Branch,Northeast,Albany,NY,US,62853,America/New_York,2006-04-07,EMP13159,PRIVATE_BANKING,TEMP_CLOSED,2025-08-09 17:55:05,branch_master
+BR000634,OR00634,Bend Maple Branch,West,Bend,OR,US,55563,America/Los_Angeles,1987-09-01,EMP66122,FULL_SERVICE,ACTIVE,2026-03-25 17:45:03,branch_master
+BR000635,IL00635,Evanston Sunset Branch,Midwest,Evanston,IL,US,47488,America/Chicago,1995-03-04,EMP22520,FULL_SERVICE,ACTIVE,2025-07-11 03:37:24,branch_master
+BR000636,GA00636,Athens Elm Branch,Southeast,Athens,GA,US,23437,America/New_York,2012-11-28,EMP71742,FULL_SERVICE,ACTIVE,2026-05-12 05:41:55,branch_master
+BR000637,AZ00637,Flagstaff Cedar Branch,Southwest,Flagstaff,AZ,US,81189,America/Phoenix,1987-12-27,EMP76979,FULL_SERVICE,ACTIVE,2025-09-05 14:44:11,branch_master
+BR000638,IL00638,Chicago Cedar Branch,Midwest,Chicago,IL,US,22547,America/Chicago,1987-01-29,EMP67095,FULL_SERVICE,ACTIVE,2026-03-22 13:35:41,branch_master
+BR000639,NC00639,Raleigh Market Branch,Southeast,,NC,US,76600,America/New_York,2023-09-05,EMP31100,ATM_KIOSK,ACTIVE,2025-03-25 05:45:21,branch_master
+BR000640,OR00640,Salem Franklin Branch,West,Salem,OR,US,43265,America/Los_Angeles,2021-06-27,EMP82714,PRIVATE_BANKING,CLOSED,2025-11-07 05:21:15,branch_master
+BR000641,NY00641,Buffalo Lincoln Branch,Northeast,Buffalo,NY,United States,50736,America/New_York,1994-12-20,EMP30524,ATM_KIOSK,ACTIVE,2026-03-02 22:12:51,branch_master
+BR000642,CA00642,Los Angeles Elm Branch,West,Los Angeles,CA,US,62450,America/Los_Angeles,2022-03-07,EMP51209,FULL_SERVICE,ACTIVE,2025-06-16 21:48:05,branch_master
+BR000643,MA00643,Cambridge Riverside Branch,Northeast,Cambridge,MA,USA,12226,America/New_York,2011-08-16,EMP44009,FULL_SERVICE,ACTIVE,2025-03-16 09:46:04,branch_master
+BR000644,CA00644,San Jose Highland Branch,West,San Jose,CA,US,86250,America/Los_Angeles,2006-11-11,EMP75655,FULL_SERVICE,ACTIVE,2025-01-23 10:03:54,branch_master
+BR000645,NC00645,Raleigh Market Branch,Southeast,Raleigh,NC,US,47972,America/New_York,2023-09-26,EMP92212,FULL_SERVICE,ACTIVE,2025-02-17 03:02:15,branch_master
+BR000646,AZ00646,Phoenix Center Branch,Southwest,Phoenix,AZ,US,64981,America/Phoenix,2013-04-24,EMP92646,FULL_SERVICE,ACTIVE,2025-10-23 06:23:19,branch_master
+BR000647,WA00647,Vancouver Madison Branch,West,Vancouver,WA,United States,51477,America/Los_Angeles,1985-03-18,EMP44412,PRIVATE_BANKING,ACTIVE,2025-02-14 23:56:36,branch_master
+BR000648,TX00648,San Antonio Market Branch,South,San Antonio,TX,US,44386,America/Chicago,2005-04-21,EMP86500,FULL_SERVICE,ACTIVE,2025-05-07 04:04:52,branch_master
+BR000649,FL00649,Naples Pine Branch,Southeast,Naples,FL,US,48032,America/New_York,2006-02-16,EMP16057,FULL_SERVICE,ACTIVE,2025-12-03 23:10:50,branch_master
+BR000650,IL00650,Naperville Madison Branch,Midwest,Naperville,IL,US,50599,America/Chicago,1991-01-10,EMP74156,ATM_KIOSK,ACTIVE,2025-07-07 18:31:33,branch_master
+BR000651,TX00651,El Paso Elm Branch,South,El Paso,TX,US,37502,America/Chicago,2025-10-18,EMP68610,ATM_KIOSK,ACTIVE,2026-05-05 00:24:38,branch_master
+BR000652,NC00652,Greensboro Riverside Branch,Southeast,Greensboro,NC,US,84990,America/New_York,1989-07-10,EMP81328,FULL_SERVICE,ACTIVE,2025-11-29 01:38:16,branch_master
+BR000653,GA00653,Macon Madison Branch,Southeast,Macon,GA,US,95762,America/New_York,1985-11-13,EMP25325,FULL_SERVICE,ACTIVE,2025-03-12 04:17:08,branch_master
+BR000654,NC00654,Raleigh Riverside Branch,Southeast,Raleigh,NC,US,48559,America/New_York,2008-12-28,EMP68831,ATM_KIOSK,ACTIVE,2025-07-23 22:45:09,branch_master
+BR000655,WA00655,Vancouver Market Branch,West,Vancouver,WA,US,96245,America/Los_Angeles,1998-11-17,EMP81832,ATM_KIOSK,ACTIVE,2025-02-10 03:33:19,branch_master
+BR000656,FL00656,Jacksonville Elm Branch,Southeast,Jacksonville,FL,US,30200,America/New_York,2009-03-17,EMP36145,FULL_SERVICE,ACTIVE,2025-02-21 01:11:06,branch_master
+BR000657,MA00657,Cambridge Center Branch,Northeast,Cambridge,MA,US,25119,America/New_York,2023-02-14,EMP29807,FULL_SERVICE,ACTIVE,2025-04-08 00:24:46,branch_master
+BR000658,AZ00658,Glendale Sunset Branch,Southwest,Glendale,AZ,US,50671,America/Phoenix,2010-07-29,EMP85967,ATM_KIOSK,ACTIVE,2026-03-10 17:04:23,branch_master
+BR000659,NC00659,Raleigh Pine Branch,Southeast,Raleigh,NC,US,78341,America/New_York,1992-02-11,EMP81945,FULL_SERVICE,ACTIVE,2026-04-07 21:51:18,branch_master
+BR000660,OR00660,Medford Hill Branch,West,Medford,OR,US,77362,America/Los_Angeles,2011-03-11,EMP24532,OPERATIONS_CENTER,ACTIVE,2025-06-25 10:13:03,branch_master
+BR000661,AZ00661,Chandler Cedar Branch,Southwest,Chandler,AZ,US,51408,America/Phoenix,1986-05-16,EMP48970,PRIVATE_BANKING,ACTIVE,2025-10-19 10:54:05,branch_master
+BR000662,NY00662,Albany Park Branch,Northeast,Albany,NY,US,66128,America/New_York,2007-08-28,EMP83198,FULL_SERVICE,ACTIVE,2025-10-05 10:52:30,branch_master
+BR000663,AZ00663,Phoenix Main Branch,Southwest,Phoenix,AZ,US,82951,America/Phoenix,2006-09-04,EMP74689,FULL_SERVICE,ACTIVE,2025-08-17 23:11:23,branch_master
+BR000664,TX00664,Houston Riverside Branch,South,Houston,TX,US,13957,America/Chicago,2020-12-18,EMP67149,FULL_SERVICE,ACTIVE,2026-02-24 21:14:44,branch_master
+BR000665,CA00665,Fresno Main Branch,West,Fresno,CA,US,94911,America/Los_Angeles,1990-12-02,EMP51104,ATM_KIOSK,ACTIVE,2025-08-28 22:21:34,branch_master
+BR000666,MA00666,Newton Broadway Branch,Northeast,Newton,MA,US,88438,America/New_York,1995-02-12,EMP46504,FULL_SERVICE,ACTIVE,2025-01-11 17:32:11,branch_master
+BR000667,AZ00667,Mesa Main Branch,Southwest,,AZ,US,79871,America/Phoenix,1989-12-01,EMP94109,FULL_SERVICE,ACTIVE,2026-02-04 23:38:06,branch_master
+BR000668,GA00668,Macon Maple Branch,Southeast,Macon,GA,US,73693,America/New_York,1992-03-17,EMP81092,ATM_KIOSK,ACTIVE,2025-03-19 21:01:25,branch_master
+BR000669,OR00669,Medford Sunset Branch,West,Medford,OR,US,79262,America/Los_Angeles,2015-01-19,EMP83753,OPERATIONS_CENTER,ACTIVE,2025-09-13 07:08:48,branch_master
+BR000670,CA00670,Sacramento Cedar Branch,West,Sacramento,CA,US,34219,America/Los_Angeles,1987-02-20,EMP42038,FULL_SERVICE,ACTIVE,2025-07-08 05:22:00,branch_master
+BR000671,OR00671,Hillsboro Hill Branch,West,Hillsboro,OR,US,16220,America/Los_Angeles,2016-12-28,EMP19759,FULL_SERVICE,ACTIVE,2026-04-18 12:08:36,branch_master
+BR000672,FL00672,Tallahassee Mission Branch,Southeast,Tallahassee,FL,US,22598,America/New_York,2019-03-08,EMP53958,FULL_SERVICE,ACTIVE,2025-05-26 20:25:46,branch_master
+BR000673,AZ00673,Chandler Hill Branch,Southwest,Chandler,AZ,US,89915,America/Phoenix,1994-12-24,EMP49430,FULL_SERVICE,ACTIVE,2025-03-17 11:34:04,branch_master
+BR000674,CA00674,Los Angeles Elm Branch,West,Los Angeles,CA,US,67111,America/Los_Angeles,2016-05-09,EMP65859,FULL_SERVICE,ACTIVE,2025-04-19 05:43:31,branch_master
+BR000675,OR00675,Portland Washington Branch,West,Portland,OR,US,96195,America/Los_Angeles,2005-05-09,EMP20771,FULL_SERVICE,ACTIVE,2025-07-25 05:41:58,branch_master
+BR000676,CA00676,Sacramento Market Branch,West,Sacramento,CA,US,10588,America/Los_Angeles,2012-09-02,EMP77673,ATM_KIOSK,ACTIVE,2025-07-24 18:46:57,branch_master
+BR000677,WA00677,Vancouver Riverside Branch,West,Vancouver,WA,US,75901,America/Los_Angeles,2002-08-09,EMP97361,FULL_SERVICE,ACTIVE,2025-03-29 14:20:32,branch_master
+BR000678,MA00678,Newton Oak Branch,Northeast,Newton,MA,US,76897,America/New_York,2016-04-06,EMP84814,FULL_SERVICE,ACTIVE,2025-04-23 11:23:34,branch_master
+BR000679,AZ00679,Mesa Center Branch,Southwest,Mesa,AZ,US,80664,America/Phoenix,1991-05-27,EMP69260,FULL_SERVICE,ACTIVE,2026-02-10 08:21:04,branch_master
+BR000680,CO00680,Denver Hill Branch,Mountain,Denver,CO,US,24293,America/Denver,1997-08-24,EMP72993,FULL_SERVICE,ACTIVE,2025-03-29 22:34:24,branch_master
+BR000681,CA00681,Sacramento Pine Branch,West,Sacramento,CA,US,57889,America/Los_Angeles,2017-10-09,EMP52909,PRIVATE_BANKING,ACTIVE,2025-05-16 13:11:45,branch_master
+BR000682,CO00682,Aspen Lincoln Branch,Mountain,Aspen,CO,US,44688,America/Denver,1990-03-04,EMP64124,FULL_SERVICE,ACTIVE,2025-05-16 22:48:10,branch_master
+BR000683,WA00683,Vancouver Sunset Branch,West,Vancouver,WA,US,15913,America/Los_Angeles,2013-02-05,EMP46425,FULL_SERVICE,ACTIVE,2025-05-31 16:41:48,branch_master
+BR000684,CA00684,Bakersfield Market Branch,West,Bakersfield,CA,US,89635,America/Los_Angeles,2023-12-10,EMP75106,FULL_SERVICE,ACTIVE,2025-09-18 00:03:29,branch_master
+BR000685,CA00685,Irvine Riverside Branch,West,Irvine,CA,US,90639,America/Los_Angeles,2006-08-30,EMP40568,FULL_SERVICE,ACTIVE,2025-10-04 07:33:52,branch_master
+BR000686,GA00686,Macon Main Branch,Southeast,Macon,GA,US,54977,America/New_York,2003-08-15,EMP14133,FULL_SERVICE,CLOSED,2025-06-04 04:21:58,branch_master
+BR000687,AZ00687,Chandler Market Branch,Southwest,Chandler,AZ,US,23098,America/Phoenix,1989-08-04,EMP14474,ATM_KIOSK,ACTIVE,2025-03-17 12:55:43,branch_master
+BR000688,WA00688,Vancouver Main Branch,West,Vancouver,WA,US,95594,America/Los_Angeles,1987-03-03,EMP67933,FULL_SERVICE,ACTIVE,2025-10-18 20:59:09,branch_master
+BR000689,GA00689,Macon Lake Branch,Southeast,Macon,GA,US,62244,America/New_York,2011-04-20,EMP75936,FULL_SERVICE,CLOSED,2025-04-14 14:30:36,branch_master
+BR000690,MA00690,Cambridge Elm Branch,Northeast,Cambridge,MA,US,81507,America/New_York,1995-07-12,EMP52724,PRIVATE_BANKING,ACTIVE,2025-02-11 20:58:46,branch_master
+BR000691,TX00691,Arlington Madison Branch,South,Arlington,TX,US,43949,America/Chicago,2024-09-14,EMP21533,FULL_SERVICE,TEMP_CLOSED,2025-05-23 22:00:26,branch_master
+BR000692,NC00692,Raleigh Sunset Branch,Southeast,Raleigh,NC,US,20020,America/New_York,2017-03-15,EMP95934,ATM_KIOSK,CLOSED,2025-10-16 00:28:48,branch_master
+BR000693,OR00693,Eugene Sunset Branch,West,Eugene,OR,US,36438,America/Los_Angeles,1985-09-06,EMP88610,FULL_SERVICE,ACTIVE,2025-08-20 07:07:57,branch_master
+BR000694,GA00694,Atlanta Hill Branch,Southeast,Atlanta,GA,US,38119,America/New_York,1994-02-20,EMP76393,ATM_KIOSK,ACTIVE,2025-12-24 01:06:46,branch_master
+BR000695,FL00695,Miami Market Branch,Southeast,Miami,FL,US,78834,America/New_York,2021-12-20,EMP47453,ATM_KIOSK,ACTIVE,2026-03-10 23:19:13,branch_master
+BR000696,NC00696,Durham Madison Branch,Southeast,Durham,NC,US,37386,America/New_York,2025-12-23,EMP95425,PRIVATE_BANKING,ACTIVE,2025-03-07 12:25:58,branch_master
+BR000697,GA00697,Columbus Lake Branch,Southeast,Columbus,GA,US,72082,America/New_York,2002-02-12,EMP18110,FULL_SERVICE,ACTIVE,2025-03-14 11:55:04,branch_master
+BR000698,IL00698,Springfield Elm Branch,Midwest,Springfield,IL,US,74103,America/Chicago,1998-01-29,EMP63422,FULL_SERVICE,ACTIVE,2025-07-05 01:58:32,branch_master
+BR000699,TX00699,Fort Worth Elm Branch,South,Fort Worth,TX,US,80067,America/Chicago,2003-01-06,EMP50757,FULL_SERVICE,ACTIVE,2026-01-30 00:57:12,branch_master
+BR000700,NY00700,Rochester Washington Branch,Northeast,Rochester,NY,US,11794,America/New_York,2024-10-21,EMP53224,FULL_SERVICE,ACTIVE,2026-01-21 00:52:01,branch_master
+BR000701,IL00701,Springfield Maple Branch,Midwest,Springfield,IL,US,62993,America/Chicago,1995-08-04,EMP11806,OPERATIONS_CENTER,ACTIVE,2025-09-23 11:50:49,branch_master
+BR000702,AZ00702,Tucson Park Branch,Southwest,Tucson,AZ,US,12258,America/Phoenix,2002-03-26,EMP53076,PRIVATE_BANKING,ACTIVE,2025-01-08 05:56:45,branch_master
+BR000703,GA00703,Athens Elm Branch,Southeast,Athens,GA,US,67175,America/New_York,2007-04-21,EMP97109,OPERATIONS_CENTER,CLOSED,2025-08-26 01:48:55,branch_master
+BR000704,OR00704,Hillsboro Center Branch,West,Hillsboro,OR,US,52979,America/Los_Angeles,2003-12-21,EMP59549,FULL_SERVICE,ACTIVE,2025-08-03 05:22:17,branch_master
+BR000705,WA00705,Everett Washington Branch,West,Everett,WA,US,81591,America/Los_Angeles,2021-05-29,EMP19108,ATM_KIOSK,ACTIVE,2025-08-20 19:20:56,branch_master
+BR000706,IL00706,Champaign Market Branch,Midwest,Champaign,IL,US,49230,America/Chicago,2006-07-17,EMP40599,FULL_SERVICE,ACTIVE,2026-05-13 05:39:00,branch_master
+BR000707,IL00707,Springfield Lake Branch,Midwest,Springfield,IL,US,66134,America/Chicago,2010-03-30,EMP58737,ATM_KIOSK,ACTIVE,2026-03-14 04:45:20,branch_master
+BR000708,TX00708,Austin Hill Branch,South,Austin,TX,US,49217,America/Chicago,2021-05-03,EMP80621,FULL_SERVICE,ACTIVE,2025-08-28 21:39:23,branch_master
+BR000709,WA00709,Olympia Main Branch,West,Olympia,WA,US,10616,America/Los_Angeles,1993-08-01,EMP63840,FULL_SERVICE,ACTIVE,2025-01-09 11:29:04,branch_master
+BR000710,CA00710,Irvine Lake Branch,West,Irvine,CA,US,93457,America/Los_Angeles,2000-01-27,EMP51845,FULL_SERVICE,ACTIVE,2026-01-17 09:56:25,branch_master
+BR000711,WA00711,Vancouver Cedar Branch,West,Vancouver,WA,US,30554,America/Los_Angeles,2014-09-19,EMP59840,FULL_SERVICE,ACTIVE,2025-01-11 06:14:58,branch_master
+BR000712,FL00712,Naples Oak Branch,Southeast,Naples,FL,US,27485,America/New_York,1999-04-20,EMP11096,FULL_SERVICE,CLOSED,2025-09-28 21:34:43,branch_master
+BR000713,TX00713,Houston Broadway Branch,South,Houston,TX,US,74808,America/Chicago,2011-12-03,EMP75378,FULL_SERVICE,ACTIVE,2025-09-11 11:52:54,branch_master
+BR000714,TX00714,Arlington Elm Branch,South,Arlington,TX,US,68490,America/Chicago,2012-09-13,EMP12304,PRIVATE_BANKING,ACTIVE,2025-11-22 19:49:25,branch_master
+BR000715,CO00715,Colorado Springs Market Branch,Mountain,Colorado Springs,CO,US,43294,America/Denver,1996-08-11,EMP87643,FULL_SERVICE,ACTIVE,2025-10-14 00:47:41,branch_master
+BR000716,NY00716,Ithaca Hill Branch,Northeast,Ithaca,NY,US,80891,America/New_York,2020-03-19,EMP99462,FULL_SERVICE,ACTIVE,2025-10-24 10:31:02,branch_master
+BR000717,TX00717,San Antonio Sunset Branch,South,San Antonio,TX,US,11921,America/Chicago,1995-08-13,EMP38398,FULL_SERVICE,ACTIVE,2025-12-08 08:11:49,branch_master
+BR000718,NY00718,Buffalo Washington Branch,Northeast,Buffalo,NY,US,75245,America/New_York,2023-02-15,EMP66879,FULL_SERVICE,ACTIVE,2026-03-23 11:52:26,branch_master
+BR000719,CO00719,Pueblo Franklin Branch,Mountain,Pueblo,CO,US,56817,America/Denver,1990-07-02,EMP30137,FULL_SERVICE,ACTIVE,2025-11-24 18:41:53,branch_master
+BR000720,FL00720,Miami Broadway Branch,Southeast,Miami,FL,US,28385,America/New_York,1986-11-25,EMP75735,FULL_SERVICE,CLOSED,2025-02-18 03:10:17,branch_master
+BR000721,AZ00721,Phoenix Pine Branch,Southwest,Phoenix,AZ,US,52411,America/Phoenix,1995-09-05,EMP69163,FULL_SERVICE,ACTIVE,2026-03-30 15:14:42,branch_master
+BR000722,AZ00722,Chandler Oak Branch,Southwest,Chandler,AZ,US,12647,America/Phoenix,2017-04-30,EMP77773,FULL_SERVICE,ACTIVE,2025-01-25 12:12:54,branch_master
+BR000723,CA00723,Bakersfield Highland Branch,West,Bakersfield,CA,US,19994,America/Los_Angeles,2016-09-20,EMP67351,FULL_SERVICE,ACTIVE,2026-03-31 20:49:37,branch_master
+BR000724,NC00724,Raleigh Highland Branch,Southeast,Raleigh,NC,US,55742,America/New_York,2006-05-09,EMP17522,FULL_SERVICE,ACTIVE,2025-11-11 14:06:28,branch_master
+BR000725,NY00725,Rochester Franklin Branch,Northeast,Rochester,NY,US,73562,America/New_York,1985-10-25,EMP62332,ATM_KIOSK,ACTIVE,2026-02-18 15:44:21,branch_master
+BR000726,FL00726,Orlando Mission Branch,Southeast,Orlando,FL,US,92331,America/New_York,1985-06-22,EMP62721,FULL_SERVICE,ACTIVE,2025-11-09 15:34:37,branch_master
+BR000727,NY00727,New York Oak Branch,Northeast,New York,NY,US,40549,America/New_York,2011-06-16,EMP42452,FULL_SERVICE,ACTIVE,2025-05-19 01:41:03,branch_master
+BR000728,NC00728,Cary Market Branch,Southeast,Cary,NC,US,75886,America/New_York,1989-05-27,EMP89734,FULL_SERVICE,ACTIVE,2025-08-19 18:25:26,branch_master
+BR000729,NY00729,Ithaca Oak Branch,Northeast,Ithaca,NY,US,46925,America/New_York,1985-08-10,EMP14301,FULL_SERVICE,ACTIVE,2026-02-08 01:18:08,branch_master
+BR000730,OR00730,Hillsboro Center Branch,West,Hillsboro,OR,US,92000,America/Los_Angeles,2017-07-12,EMP19047,FULL_SERVICE,ACTIVE,2025-09-23 05:10:34,branch_master
+BR000731,NY00731,New York Lincoln Branch,Northeast,New York,NY,US,78618,America/New_York,1995-11-21,EMP81402,FULL_SERVICE,ACTIVE,2025-02-28 11:09:34,branch_master
+BR000732,WA00732,Olympia Main Branch,West,Olympia,WA,US,76985,America/Los_Angeles,2022-02-24,EMP51103,FULL_SERVICE,TEMP_CLOSED,2025-05-09 11:32:30,branch_master
+BR000733,WA00733,Everett Cedar Branch,West,Everett,WA,US,58416,America/Los_Angeles,2002-02-28,EMP79825,FULL_SERVICE,ACTIVE,2025-07-14 10:45:01,branch_master
+BR000734,TX00734,San Antonio Riverside Branch,South,San Antonio,TX,US,23237,America/Chicago,1994-10-08,EMP66076,FULL_SERVICE,ACTIVE,2025-12-05 09:01:26,branch_master
+BR000735,NC00735,Asheville Riverside Branch,Southeast,Asheville,NC,US,83886,America/New_York,2025-02-21,EMP55775,PRIVATE_BANKING,ACTIVE,2025-05-06 06:18:02,branch_master
+BR000736,CO00736,Pueblo Mission Branch,Mountain,Pueblo,CO,US,78502,America/Denver,2015-05-16,EMP58750,PRIVATE_BANKING,ACTIVE,2026-04-09 18:22:48,branch_master
+BR000737,MA00737,Cambridge Lake Branch,Northeast,Cambridge,MA,US,17422,America/New_York,1985-08-03,EMP38810,ATM_KIOSK,ACTIVE,2025-09-23 18:57:49,branch_master
+BR000738,IL00738,Chicago Highland Branch,Midwest,Chicago,IL,US,93301,America/Chicago,1990-01-24,EMP11594,FULL_SERVICE,ACTIVE,2025-11-24 13:59:43,branch_master
+BR000739,WA00739,Tacoma Riverside Branch,West,Tacoma,WA,US,44965,America/Los_Angeles,2024-08-17,EMP94317,FULL_SERVICE,ACTIVE,2025-11-29 19:52:22,branch_master
+BR000740,AZ00740,Tucson Lincoln Branch,Southwest,Tucson,AZ,US,55416,America/Phoenix,2023-07-31,EMP51148,FULL_SERVICE,ACTIVE,2025-10-14 22:15:20,branch_master
+BR000741,AZ00741,Tucson Washington Branch,Southwest,Tucson,AZ,United States,49455,America/Phoenix,1987-12-09,EMP92005,FULL_SERVICE,ACTIVE,2026-03-04 10:28:07,branch_master
+BR000742,NY00742,New York Market Branch,Northeast,New York,NY,US,17351,America/New_York,2023-01-28,EMP60589,PRIVATE_BANKING,ACTIVE,2025-09-16 04:55:05,branch_master
+BR000743,CO00743,Vail Sunset Branch,Mountain,Vail,CO,US,45791,America/Denver,2010-07-28,EMP30705,FULL_SERVICE,ACTIVE,2026-02-12 19:00:05,branch_master
+BR000744,AZ00744,Mesa Highland Branch,Southwest,Mesa,AZ,US,60315,America/Phoenix,1997-07-22,EMP12930,FULL_SERVICE,ACTIVE,2025-01-26 17:19:34,branch_master
+BR000745,MA00745,Lowell Maple Branch,Northeast,Lowell,MA,US,21536,America/New_York,1999-12-16,EMP77562,FULL_SERVICE,ACTIVE,2025-10-28 18:09:32,branch_master
+BR000746,AZ00746,Glendale Riverside Branch,Southwest,Glendale,AZ,US,11149,America/Phoenix,2012-02-16,EMP97294,FULL_SERVICE,ACTIVE,2025-04-28 03:24:49,branch_master
+BR000747,AZ00747,Mesa Franklin Branch,Southwest,Mesa,AZ,US,92810,America/Phoenix,1993-05-20,EMP12381,FULL_SERVICE,ACTIVE,2025-10-04 19:01:47,branch_master
+BR000748,MA00748,Newton Hill Branch,Northeast,Newton,MA,US,42906,America/New_York,2019-04-11,EMP29833,FULL_SERVICE,ACTIVE,2025-12-24 16:24:21,branch_master
+BR000749,NY00749,Buffalo Washington Branch,Northeast,Buffalo,NY,US,91527,America/New_York,1999-11-06,EMP48633,FULL_SERVICE,ACTIVE,2025-01-10 09:49:40,branch_master
+BR000750,WA00750,Spokane Franklin Branch,West,Spokane,WA,US,22815,America/Los_Angeles,1995-03-27,EMP41055,FULL_SERVICE,ACTIVE,2025-09-26 12:37:03,branch_master
+BR000751,CA00751,Sacramento Madison Branch,West,Sacramento,CA,US,51919,America/Los_Angeles,2022-02-09,EMP79935,ATM_KIOSK,ACTIVE,2025-10-05 10:23:50,branch_master
+BR000752,TX00752,Austin Park Branch,South,,TX,US,58062,America/Chicago,2013-02-10,EMP13714,PRIVATE_BANKING,active,2025-05-25 01:10:05,branch_master
+BR000753,NY00753,Rochester Market Branch,Northeast,Rochester,NY,US,85587,America/New_York,1989-05-22,EMP49057,FULL_SERVICE,ACTIVE,2025-09-21 00:49:22,branch_master
+BR000754,GA00754,Alpharetta Oak Branch,Southeast,Alpharetta,GA,US,12224,America/New_York,2014-12-19,EMP46455,FULL_SERVICE,ACTIVE,2026-02-27 15:58:56,branch_master
+BR000755,NC00755,Cary Mission Branch,Southeast,Cary,NC,US,38143,America/New_York,1999-06-20,EMP50490,OPERATIONS_CENTER,ACTIVE,2025-03-06 22:54:59,branch_master
+BR000756,WA00756,Redmond Cedar Branch,West,Redmond,WA,US,72185,America/Los_Angeles,2016-09-04,EMP28161,ATM_KIOSK,ACTIVE,2025-07-30 21:33:12,branch_master
+BR000757,OR00757,Corvallis Center Branch,West,Corvallis,OR,US,87638,America/Los_Angeles,1991-09-18,EMP25498,FULL_SERVICE,ACTIVE,2025-03-07 11:54:05,branch_master
+BR000758,WA00758,Redmond Highland Branch,West,Redmond,WA,US,53307,America/Los_Angeles,2004-01-02,EMP58783,ATM_KIOSK,ACTIVE,2026-01-06 18:04:00,branch_master
+BR000759,OR00759,Bend Lincoln Branch,West,Bend,OR,US,84790,America/Los_Angeles,1998-01-24,EMP99036,FULL_SERVICE,ACTIVE,2026-03-24 13:24:13,branch_master
+BR000760,CO00760,Vail Hill Branch,Mountain,Vail,CO,US,44851,America/Denver,2021-06-10,EMP67207,FULL_SERVICE,CLOSED,2025-10-23 13:37:17,branch_master
+BR000761,AZ00761,Flagstaff Center Branch,Southwest,Flagstaff,AZ,US,49355,America/Phoenix,2018-08-08,EMP62355,FULL_SERVICE,ACTIVE,2026-05-14 09:16:40,branch_master
+BR000762,NC00762,Raleigh Cedar Branch,Southeast,Raleigh,NC,US,54667,America/New_York,2003-10-19,EMP28638,ATM_KIOSK,ACTIVE,2025-07-10 07:45:23,branch_master
+BR000763,IL00763,Aurora Pine Branch,Midwest,Aurora,IL,US,39639,America/Chicago,1989-01-20,EMP84335,FULL_SERVICE,ACTIVE,2025-03-23 20:15:39,branch_master
+BR000764,GA00764,Savannah Washington Branch,Southeast,Savannah,GA,US,89285,America/New_York,2011-05-09,EMP34645,FULL_SERVICE,ACTIVE,2026-04-13 01:27:54,branch_master
+BR000765,NC00765,Asheville Highland Branch,Southeast,Asheville,NC,US,62623,America/New_York,2005-11-15,EMP57665,ATM_KIOSK,ACTIVE,2025-02-05 09:21:25,branch_master
+BR000766,FL00766,Orlando Hill Branch,Southeast,Orlando,FL,US,99016,America/New_York,2019-08-12,EMP17129,FULL_SERVICE,ACTIVE,2025-03-04 00:39:17,branch_master
+BR000767,GA00767,Augusta Lake Branch,Southeast,Augusta,GA,US,23602,America/New_York,1994-11-04,EMP39554,FULL_SERVICE,ACTIVE,2026-01-06 06:17:01,branch_master
+BR000768,AZ00768,Tempe Riverside Branch,Southwest,Tempe,AZ,US,89123,America/Phoenix,1993-03-30,EMP24058,FULL_SERVICE,ACTIVE,2025-07-03 14:01:32,branch_master
+BR000769,WA00769,Spokane Riverside Branch,West,Spokane,WA,US,26602,America/Los_Angeles,1985-04-18,EMP63197,FULL_SERVICE,ACTIVE,2025-04-05 22:45:47,branch_master
+BR000770,GA00770,Marietta Madison Branch,Southeast,Marietta,GA,US,61216,America/New_York,1997-04-25,EMP27948,FULL_SERVICE,ACTIVE,2026-04-18 15:34:41,branch_master
+BR000771,GA00771,Atlanta Park Branch,Southeast,Atlanta,GA,US,84720,America/New_York,2008-09-25,EMP45640,ATM_KIOSK,ACTIVE,2025-10-06 12:06:11,branch_master
+BR000772,GA00772,Marietta Oak Branch,Southeast,Marietta,GA,US,45583,America/New_York,2012-02-27,EMP48132,FULL_SERVICE,ACTIVE,2026-03-29 20:26:51,branch_master
+BR000773,MA00773,Salem Mission Branch,Northeast,Salem,MA,US,49384,America/New_York,2021-01-01,EMP49637,FULL_SERVICE,ACTIVE,2025-11-25 06:27:26,branch_master
+BR000774,GA00774,Columbus Market Branch,Southeast,Columbus,GA,US,27538,America/New_York,2023-04-07,EMP99421,FULL_SERVICE,ACTIVE,2026-03-13 03:20:06,branch_master
+BR000775,NC00775,Chapel Hill Main Branch,Southeast,Chapel Hill,NC,US,98246,America/New_York,2004-04-21,EMP31612,FULL_SERVICE,ACTIVE,2025-03-18 12:27:32,branch_master
+BR000776,FL00776,Jacksonville Pine Branch,Southeast,Jacksonville,FL,US,81847,America/New_York,2022-02-24,EMP71759,PRIVATE_BANKING,ACTIVE,2025-04-28 09:09:49,branch_master
+BR000777,FL00777,Miami Mission Branch,Southeast,Miami,FL,US,38288,America/New_York,1999-04-16,EMP32338,FULL_SERVICE,ACTIVE,2026-01-22 23:47:51,branch_master
+BR000778,AZ00778,Flagstaff Pine Branch,Southwest,Flagstaff,AZ,US,12190,America/Phoenix,2002-03-01,EMP32678,FULL_SERVICE,ACTIVE,2026-05-05 18:19:15,branch_master
+BR000779,WA00779,Olympia Lincoln Branch,West,Olympia,WA,US,83082,America/Los_Angeles,1988-07-09,EMP64184,FULL_SERVICE,ACTIVE,2025-07-30 09:55:56,branch_master
+BR000780,WA00780,Everett Sunset Branch,West,Everett,WA,US,21797,America/Los_Angeles,2019-12-08,EMP36786,FULL_SERVICE,ACTIVE,2025-05-18 01:14:50,branch_master
+BR000781,WA00781,Spokane Lake Branch,West,Spokane,WA,US,80090,America/Los_Angeles,1985-10-31,EMP80885,OPERATIONS_CENTER,ACTIVE,2026-04-01 12:16:27,branch_master
+BR000782,NY00782,New York Center Branch,Northeast,New York,NY,US,87241,America/New_York,2008-11-08,EMP68522,OPERATIONS_CENTER,ACTIVE,2025-09-09 18:32:41,branch_master
+BR000783,OR00783,Hillsboro Madison Branch,West,Hillsboro,OR,US,25985,America/Los_Angeles,1995-05-30,EMP83892,FULL_SERVICE,ACTIVE,2025-01-26 00:33:33,branch_master
+BR000784,CO00784,Aspen Hill Branch,Mountain,Aspen,CO,US,92654,America/Denver,1992-04-13,EMP47534,FULL_SERVICE,ACTIVE,2026-04-26 04:35:18,branch_master
+BR000785,WA00785,Spokane Lincoln Branch,West,Spokane,WA,US,89941,America/Los_Angeles,2020-06-28,EMP71599,FULL_SERVICE,ACTIVE,2025-06-28 03:34:44,branch_master
+BR000786,GA00786,Augusta Lincoln Branch,Southeast,Augusta,GA,US,51688,America/New_York,1987-01-02,EMP41920,ATM_KIOSK,ACTIVE,2026-03-24 19:22:07,branch_master
+BR000787,AZ00787,Flagstaff Hill Branch,Southwest,Flagstaff,AZ,US,53416,America/Phoenix,1995-07-03,EMP43898,FULL_SERVICE,ACTIVE,2025-04-09 04:07:11,branch_master
+BR000788,TX00788,Dallas Lake Branch,South,Dallas,TX,US,67889,America/Chicago,2023-11-05,EMP75869,FULL_SERVICE,ACTIVE,2025-10-07 18:05:39,branch_master
+BR000789,NY00789,Yonkers Maple Branch,Northeast,Yonkers,NY,US,41575,America/New_York,2023-09-27,EMP18769,PRIVATE_BANKING,ACTIVE,2026-02-13 22:01:00,branch_master
+BR000790,OR00790,Eugene Market Branch,West,Eugene,OR,US,17687,America/Los_Angeles,2011-07-04,EMP94995,FULL_SERVICE,ACTIVE,2025-11-11 05:30:29,branch_master
+BR000791,NC00791,Raleigh Sunset Branch,Southeast,Raleigh,NC,US,10621,America/New_York,2007-05-27,EMP75204,FULL_SERVICE,ACTIVE,2025-06-30 08:04:39,branch_master
+BR000792,GA00792,Alpharetta Highland Branch,Southeast,Alpharetta,GA,US,78807,America/New_York,2000-05-25,EMP60506,FULL_SERVICE,ACTIVE,2026-02-06 11:31:29,branch_master
+BR000793,AZ00793,Tucson Madison Branch,Southwest,Tucson,AZ,US,46527,America/Phoenix,1989-10-09,EMP36346,FULL_SERVICE,ACTIVE,2025-04-19 01:50:49,branch_master
+BR000794,WA00794,Everett Franklin Branch,West,Everett,WA,USA,63434,America/Los_Angeles,2012-10-25,EMP48100,FULL_SERVICE,ACTIVE,2025-03-27 06:42:02,branch_master
+BR000795,MA00795,Worcester Pine Branch,Northeast,Worcester,MA,US,65017,America/New_York,1987-09-27,EMP19049,FULL_SERVICE,ACTIVE,2025-04-14 17:19:27,branch_master
+BR000796,TX00796,San Antonio Mission Branch,South,San Antonio,TX,US,34830,America/Chicago,2010-05-18,EMP95135,PRIVATE_BANKING,ACTIVE,2025-02-21 16:31:25,branch_master
+BR000797,NY00797,Albany Market Branch,Northeast,Albany,NY,US,59131,America/New_York,2012-01-31,EMP80446,PRIVATE_BANKING,ACTIVE,2025-09-29 17:31:32,branch_master
+BR000798,OR00798,Beaverton Park Branch,West,Beaverton,OR,US,69933,America/Los_Angeles,2024-03-14,EMP80639,PRIVATE_BANKING,ACTIVE,2026-01-25 16:39:31,branch_master
+BR000799,GA00799,Columbus Riverside Branch,Southeast,Columbus,GA,US,90417,America/New_York,1992-11-14,EMP11314,ATM_KIOSK,ACTIVE,2025-09-17 21:12:56,branch_master
+BR000800,NY00800,Yonkers Center Branch,Northeast,Yonkers,NY,US,51140,America/New_York,2019-12-08,EMP41572,PRIVATE_BANKING,CLOSED,2026-03-02 21:41:33,branch_master
+BR000801,GA00801,Columbus Main Branch,Southeast,Columbus,GA,US,46295,America/New_York,2011-12-04,EMP87334,PRIVATE_BANKING,ACTIVE,2025-01-26 05:21:14,branch_master
+BR000802,CO00802,Fort Collins Franklin Branch,Mountain,Fort Collins,CO,US,52938,America/Denver,2000-02-01,EMP49118,FULL_SERVICE,ACTIVE,2025-04-02 14:38:32,branch_master
+BR000803,NC00803,Wilmington Franklin Branch,Southeast,Wilmington,NC,US,68532,America/New_York,2001-05-28,EMP44341,PRIVATE_BANKING,ACTIVE,2025-07-31 20:17:44,branch_master
+BR000804,AZ00804,Scottsdale Broadway Branch,Southwest,Scottsdale,AZ,US,41821,America/Phoenix,1986-05-18,EMP70758,FULL_SERVICE,ACTIVE,2025-08-16 14:19:31,branch_master
+BR000805,WA00805,Everett Center Branch,West,Everett,WA,US,90894,America/Los_Angeles,2012-12-11,EMP56979,FULL_SERVICE,ACTIVE,2026-03-02 16:04:56,branch_master
+BR000806,CA00806,Los Angeles Lincoln Branch,West,Los Angeles,CA,US,67794,America/Los_Angeles,1993-12-27,EMP29671,ATM_KIOSK,ACTIVE,2026-01-11 11:03:41,branch_master
+BR000807,AZ00807,Mesa Sunset Branch,Southwest,Mesa,AZ,US,13744,America/Phoenix,2016-08-14,EMP37116,FULL_SERVICE,ACTIVE,2026-01-25 22:03:03,branch_master
+BR000808,NY00808,White Plains Center Branch,Northeast,White Plains,NY,US,13082,America/New_York,2012-05-28,EMP50968,FULL_SERVICE,ACTIVE,2025-07-16 08:15:09,branch_master
+BR000809,NY00809,Ithaca Sunset Branch,Northeast,Ithaca,NY,US,27317,America/New_York,1985-09-22,EMP80111,FULL_SERVICE,ACTIVE,2025-03-31 00:38:02,branch_master
+BR000810,GA00810,Atlanta Sunset Branch,Southeast,Atlanta,GA,US,76375,America/New_York,1990-05-21,EMP29951,FULL_SERVICE,ACTIVE,2026-02-19 22:35:48,branch_master
+BR000811,CA00811,Irvine Highland Branch,West,Irvine,CA,US,28134,America/Los_Angeles,2021-03-30,EMP64120,FULL_SERVICE,TEMP_CLOSED,2025-10-03 08:16:56,branch_master
+BR000812,IL00812,Naperville Elm Branch,Midwest,Naperville,IL,US,62342,America/Chicago,2000-10-22,EMP47327,PRIVATE_BANKING,ACTIVE,2025-03-16 16:01:43,branch_master
+BR000813,MA00813,Cambridge Lake Branch,Northeast,Cambridge,MA,US,71687,America/New_York,2024-10-08,EMP24066,FULL_SERVICE,ACTIVE,2025-08-10 08:44:57,branch_master
+BR000814,IL00814,Springfield Highland Branch,Midwest,Springfield,IL,US,73974,America/Chicago,2009-03-30,EMP96150,FULL_SERVICE,ACTIVE,2025-12-04 18:32:36,branch_master
+BR000815,FL00815,Jacksonville Washington Branch,Southeast,Jacksonville,FL,US,94932,America/New_York,1994-02-02,EMP16908,FULL_SERVICE,ACTIVE,2026-03-02 16:37:12,branch_master
+BR000816,NC00816,Durham Cedar Branch,Southeast,Durham,NC,US,43938,America/New_York,1995-03-30,EMP86097,FULL_SERVICE,ACTIVE,2025-10-19 05:41:41,branch_master
+BR000817,AZ00817,Tempe Lake Branch,Southwest,Tempe,AZ,US,82088,America/Phoenix,2009-03-14,EMP40639,FULL_SERVICE,ACTIVE,2025-08-21 11:12:49,branch_master
+BR000818,CO00818,Aurora Elm Branch,Mountain,Aurora,CO,US,40737,America/Denver,2014-06-05,EMP12090,FULL_SERVICE,ACTIVE,2025-08-22 00:41:17,branch_master
+BR000819,NC00819,Chapel Hill Oak Branch,Southeast,Chapel Hill,NC,US,89755,America/New_York,2015-11-03,EMP49708,FULL_SERVICE,ACTIVE,2025-06-07 23:53:28,branch_master
+BR000820,GA00820,Macon Pine Branch,Southeast,Macon,GA,US,23515,America/New_York,1993-06-17,EMP59090,ATM_KIOSK,ACTIVE,2026-02-16 13:03:34,branch_master
+BR000821,WA00821,Spokane Cedar Branch,West,Spokane,WA,US,71485,America/Los_Angeles,2009-10-19,EMP99684,FULL_SERVICE,ACTIVE,2025-02-08 22:39:58,branch_master
+BR000822,WA00822,Olympia Franklin Branch,West,Olympia,WA,US,20224,America/Los_Angeles,1993-09-22,EMP22211,FULL_SERVICE,ACTIVE,2025-09-28 06:00:38,branch_master
+BR000823,IL00823,Champaign Main Branch,Midwest,Champaign,IL,US,87427,America/Chicago,2023-11-11,EMP48938,FULL_SERVICE,ACTIVE,2026-02-05 18:21:11,branch_master
+BR000824,NY00824,Albany Madison Branch,Northeast,Albany,NY,US,44762,America/New_York,2015-11-17,EMP21231,FULL_SERVICE,ACTIVE,2025-10-07 12:48:06,branch_master
+BR000825,FL00825,Jacksonville Cedar Branch,Southeast,Jacksonville,FL,US,96396,America/New_York,2016-03-18,EMP18120,FULL_SERVICE,ACTIVE,2026-04-08 16:05:25,branch_master
+BR000826,GA00826,Macon Oak Branch,Southeast,Macon,GA,US,99465,America/New_York,1992-03-21,EMP14185,FULL_SERVICE,ACTIVE,2025-03-02 15:47:06,branch_master
+BR000827,WA00827,Olympia Sunset Branch,West,Olympia,WA,US,29017,America/Los_Angeles,2009-01-22,EMP98086,ATM_KIOSK,ACTIVE,2025-07-26 08:54:17,branch_master
+BR000828,TX00828,Dallas Center Branch,South,Dallas,TX,US,15326,America/Chicago,2020-08-25,EMP73176,ATM_KIOSK,ACTIVE,2025-03-03 04:49:48,branch_master
+BR000829,OR00829,Bend Riverside Branch,West,Bend,OR,US,71120,America/Los_Angeles,2020-06-13,EMP76101,FULL_SERVICE,ACTIVE,2025-10-03 20:48:55,branch_master
+BR000830,GA00830,Columbus Oak Branch,Southeast,Columbus,GA,US,32649,America/New_York,1991-05-10,EMP87347,FULL_SERVICE,ACTIVE,2026-02-03 02:16:55,branch_master
+BR000831,MA00831,Cambridge Hill Branch,Northeast,Cambridge,MA,US,60612,America/New_York,2000-03-31,EMP60571,FULL_SERVICE,ACTIVE,2025-08-23 12:05:17,branch_master
+BR000832,AZ00832,Mesa Washington Branch,Southwest,Mesa,AZ,US,34367,America/Phoenix,1995-01-17,EMP68584,FULL_SERVICE,ACTIVE,2025-09-11 05:44:31,branch_master
+BR000833,IL00833,Springfield Sunset Branch,Midwest,Springfield,IL,US,67604,America/Chicago,2013-06-18,EMP35687,FULL_SERVICE,ACTIVE,2025-08-29 21:04:45,branch_master
+BR000834,CO00834,Vail Lincoln Branch,Mountain,Vail,CO,US,48254,America/Denver,2008-01-06,EMP16484,ATM_KIOSK,ACTIVE,2026-02-12 16:41:56,branch_master
+BR000835,AZ00835,Chandler Cedar Branch,Southwest,Chandler,AZ,US,24725,America/Phoenix,1996-08-29,EMP94277,FULL_SERVICE,ACTIVE,2026-05-02 03:34:59,branch_master
+BR000836,TX00836,Houston Pine Branch,South,Houston,TX,US,23127,America/Chicago,2023-05-12,EMP56589,FULL_SERVICE,ACTIVE,2025-05-02 00:57:41,branch_master
+BR000837,WA00837,Spokane Franklin Branch,West,Spokane,WA,US,16718,America/Los_Angeles,1989-05-05,EMP51222,FULL_SERVICE,TEMP_CLOSED,2025-10-16 03:36:35,branch_master
+BR000838,MA00838,Worcester Washington Branch,Northeast,Worcester,MA,US,13762,America/New_York,1989-08-25,EMP81085,FULL_SERVICE,TEMP_CLOSED,2025-11-27 04:46:27,branch_master
+BR000839,NC00839,Wilmington Highland Branch,Southeast,Wilmington,NC,US,69328,America/New_York,1997-04-08,EMP95608,FULL_SERVICE,ACTIVE,2026-01-29 17:44:46,branch_master
+BR000840,FL00840,Jacksonville Main Branch,Southeast,Jacksonville,FL,US,75242,America/New_York,2005-03-26,EMP34333,FULL_SERVICE,ACTIVE,2025-05-28 01:48:49,branch_master
+BR000841,AZ00841,Mesa Main Branch,Southwest,Mesa,AZ,US,40745,America/Phoenix,2025-07-06,EMP32866,FULL_SERVICE,ACTIVE,2025-12-20 17:30:56,branch_master
+BR000842,GA00842,Marietta Oak Branch,Southeast,Marietta,GA,US,54370,America/New_York,1995-12-16,EMP45969,FULL_SERVICE,ACTIVE,2025-10-17 13:52:21,branch_master
+BR000843,TX00843,El Paso Riverside Branch,South,El Paso,TX,US,46704,America/Chicago,1987-04-21,EMP22127,FULL_SERVICE,ACTIVE,2026-04-24 18:25:26,branch_master
+BR000844,TX00844,El Paso Lake Branch,South,El Paso,TX,US,71693,America/Chicago,2007-10-29,EMP91219,ATM_KIOSK,ACTIVE,2025-02-27 12:47:05,branch_master
+BR000845,CA00845,Sacramento Hill Branch,West,Sacramento,CA,US,29360,America/Los_Angeles,2006-01-06,EMP44160,FULL_SERVICE,ACTIVE,2025-07-22 01:23:40,branch_master
+BR000846,IL00846,Naperville Lake Branch,Midwest,,IL,US,63888,America/Chicago,2023-11-11,EMP30216,ATM_KIOSK,ACTIVE,2025-03-26 10:13:54,branch_master
+BR000847,OR00847,Hillsboro Sunset Branch,West,Hillsboro,OR,US,97023,America/Los_Angeles,1989-12-05,EMP24154,FULL_SERVICE,ACTIVE,2026-02-06 16:10:13,branch_master
+BR000848,AZ00848,Scottsdale Main Branch,Southwest,Scottsdale,AZ,US,97523,America/Phoenix,1998-10-18,EMP34790,ATM_KIOSK,ACTIVE,2025-01-14 13:59:43,branch_master
+BR000849,MA00849,Worcester Cedar Branch,Northeast,Worcester,MA,US,15143,America/New_York,2008-08-19,EMP22167,FULL_SERVICE,ACTIVE,2025-06-26 15:03:54,branch_master
+BR000850,GA00850,Columbus Lincoln Branch,Southeast,Columbus,GA,US,44819,America/New_York,2005-09-24,EMP81170,FULL_SERVICE,ACTIVE,2025-11-14 15:59:27,branch_master
+BR000851,OR00851,Hillsboro Broadway Branch,West,Hillsboro,OR,US,62592,America/Los_Angeles,1991-07-27,EMP98920,FULL_SERVICE,ACTIVE,2025-08-30 21:05:58,branch_master
+BR000852,OR00852,Corvallis Riverside Branch,West,Corvallis,OR,US,39515,America/Los_Angeles,2009-12-10,EMP15368,FULL_SERVICE,ACTIVE,2025-07-25 13:21:56,branch_master
+BR000853,OR00853,Medford Lincoln Branch,West,,OR,US,31418,America/Los_Angeles,2005-08-21,EMP34191,FULL_SERVICE,ACTIVE,2025-10-08 18:48:34,branch_master
+BR000854,NC00854,Cary Center Branch,Southeast,Cary,NC,US,69890,America/New_York,1998-09-11,EMP89932,FULL_SERVICE,ACTIVE,2026-01-11 22:47:09,branch_master
+BR000855,CA00855,San Jose Madison Branch,West,San Jose,CA,US,19989,America/Los_Angeles,2010-03-04,EMP55633,FULL_SERVICE,ACTIVE,2025-02-06 15:06:41,branch_master
+BR000856,IL00856,Peoria Washington Branch,Midwest,Peoria,IL,US,74106,America/Chicago,2020-06-14,EMP99514,FULL_SERVICE,ACTIVE,2025-03-30 21:25:06,branch_master
+BR000857,FL00857,St. Petersburg Highland Branch,Southeast,St. Petersburg,FL,US,49654,America/New_York,2020-09-15,EMP18128,FULL_SERVICE,ACTIVE,2026-03-21 04:54:46,branch_master
+BR000858,MA00858,Newton Sunset Branch,Northeast,Newton,MA,US,85590,America/New_York,2010-12-04,EMP82865,PRIVATE_BANKING,TEMP_CLOSED,2025-03-06 16:21:11,branch_master
+BR000859,CO00859,Boulder Riverside Branch,Mountain,Boulder,CO,US,31030,America/Denver,1995-03-26,EMP22198,FULL_SERVICE,ACTIVE,2025-10-29 05:45:54,branch_master
+BR000860,MA00860,Lowell Lake Branch,Northeast,Lowell,MA,US,49770,America/New_York,2000-08-01,EMP54453,FULL_SERVICE,ACTIVE,2025-07-23 14:47:08,branch_master
+BR000861,NY00861,Rochester Park Branch,Northeast,Rochester,NY,US,84841,America/New_York,1996-03-28,EMP81071,ATM_KIOSK,ACTIVE,2026-04-18 03:57:01,branch_master
+BR000862,GA00862,Augusta Main Branch,Southeast,Augusta,GA,US,79807,America/New_York,2017-04-25,EMP20586,FULL_SERVICE,ACTIVE,2025-05-09 07:07:33,branch_master
+BR000863,TX00863,Arlington Highland Branch,South,Arlington,TX,US,54352,America/Chicago,1986-04-16,EMP36522,FULL_SERVICE,ACTIVE,2025-08-31 01:55:57,branch_master
+BR000864,WA00864,Redmond Mission Branch,West,Redmond,WA,US,24621,America/Los_Angeles,2018-02-21,EMP23789,FULL_SERVICE,TEMP_CLOSED,2026-01-03 17:41:15,branch_master
+BR000865,MA00865,Newton Market Branch,Northeast,Newton,MA,US,63179,America/New_York,2023-04-11,EMP92826,ATM_KIOSK,ACTIVE,2025-11-29 06:31:23,branch_master
+BR000866,NC00866,Chapel Hill Main Branch,Southeast,Chapel Hill,NC,US,19453,America/New_York,2008-01-31,EMP20501,FULL_SERVICE,ACTIVE,2025-04-17 12:09:18,branch_master
+BR000867,IL00867,Naperville Hill Branch,Midwest,Naperville,IL,US,39333,America/Chicago,2001-05-25,EMP61163,FULL_SERVICE,ACTIVE,2025-08-21 12:31:40,branch_master
+BR000868,CO00868,Pueblo Center Branch,Mountain,Pueblo,CO,US,50220,America/Denver,1987-10-25,EMP49738,FULL_SERVICE,ACTIVE,2026-04-03 01:23:33,branch_master
+BR000869,OR00869,Beaverton Madison Branch,West,Beaverton,OR,US,72518,America/Los_Angeles,2022-01-25,EMP15288,FULL_SERVICE,CLOSED,2026-02-03 15:55:18,branch_master
+BR000870,NY00870,Albany Cedar Branch,Northeast,Albany,NY,US,67701,America/New_York,1995-07-29,EMP38582,FULL_SERVICE,ACTIVE,2026-01-04 12:52:01,branch_master
+BR000871,GA00871,Columbus Mission Branch,Southeast,Columbus,GA,US,51442,America/New_York,2014-01-17,EMP28268,FULL_SERVICE,ACTIVE,2025-09-05 17:05:43,branch_master
+BR000872,CA00872,Oakland Broadway Branch,West,Oakland,CA,US,46117,America/Los_Angeles,2025-03-13,EMP91989,ATM_KIOSK,ACTIVE,2025-12-28 05:13:52,branch_master
+BR000873,AZ00873,Glendale Franklin Branch,Southwest,Glendale,AZ,US,16474,America/Phoenix,2019-06-01,EMP42094,PRIVATE_BANKING,ACTIVE,2025-02-20 16:51:57,branch_master
+BR000874,NC00874,Wilmington Pine Branch,Southeast,Wilmington,NC,US,74893,America/New_York,2022-02-14,EMP32638,FULL_SERVICE,active,2026-04-19 15:01:56,branch_master
+BR000875,MA00875,Lowell Park Branch,Northeast,Lowell,MA,US,88328,America/New_York,2015-03-11,EMP86026,FULL_SERVICE,ACTIVE,2025-11-01 01:37:36,branch_master
+BR000876,IL00876,Naperville Cedar Branch,Midwest,Naperville,IL,US,48175,America/Chicago,1997-01-18,EMP23842,FULL_SERVICE,ACTIVE,2026-03-18 04:15:52,branch_master
+BR000877,NC00877,Asheville Hill Branch,Southeast,Asheville,NC,US,30900,America/New_York,2016-12-23,EMP52554,FULL_SERVICE,TEMP_CLOSED,2025-05-22 05:39:07,branch_master
+BR000878,NY00878,Yonkers Lincoln Branch,Northeast,Yonkers,NY,US,39731,America/New_York,1997-10-20,EMP41363,FULL_SERVICE,ACTIVE,2026-01-17 10:43:32,branch_master
+BR000879,TX00879,Plano Elm Branch,South,Plano,TX,US,11438,America/Chicago,2007-02-22,EMP28163,FULL_SERVICE,ACTIVE,2025-05-11 05:43:23,branch_master
+BR000880,CA00880,Sacramento Center Branch,West,Sacramento,CA,US,15291,America/Los_Angeles,2008-07-17,EMP10488,FULL_SERVICE,ACTIVE,2025-06-15 13:01:10,branch_master
+BR000881,GA00881,Marietta Oak Branch,Southeast,Marietta,GA,US,20362,America/New_York,1989-11-04,EMP91457,FULL_SERVICE,ACTIVE,2025-05-06 03:07:42,branch_master
+BR000882,NC00882,Raleigh Elm Branch,Southeast,Raleigh,NC,US,46515,America/New_York,1987-09-21,EMP34843,FULL_SERVICE,CLOSED,2025-11-04 07:48:50,branch_master
+BR000883,WA00883,Spokane Oak Branch,West,Spokane,WA,US,54246,America/Los_Angeles,2006-12-10,EMP52514,OPERATIONS_CENTER,closed,2025-10-18 02:12:42,branch_master
+BR000884,TX00884,Fort Worth Franklin Branch,South,Fort Worth,TX,US,86626,America/Chicago,2003-08-03,EMP20837,ATM_KIOSK,ACTIVE,2025-01-26 22:43:53,branch_master
+BR000885,IL00885,Chicago Main Branch,Midwest,Chicago,IL,US,99167,America/Chicago,1997-09-26,EMP25906,FULL_SERVICE,TEMP_CLOSED,2025-07-11 19:48:34,branch_master
+BR000886,FL00886,Fort Lauderdale Elm Branch,Southeast,Fort Lauderdale,FL,US,47593,America/New_York,2007-03-28,EMP56002,ATM_KIOSK,ACTIVE,2025-11-22 01:11:35,branch_master
+BR000887,TX00887,Arlington Highland Branch,South,Arlington,TX,US,78929,America/Chicago,2003-01-27,EMP32464,ATM_KIOSK,ACTIVE,2026-03-16 20:38:35,branch_master
+BR000888,GA00888,Columbus Park Branch,Southeast,Columbus,GA,US,76901,America/New_York,2007-09-16,EMP96102,ATM_KIOSK,ACTIVE,2025-02-15 07:45:32,branch_master
+BR000889,FL00889,Miami Elm Branch,Southeast,Miami,FL,US,17367,America/New_York,1987-01-31,EMP92275,FULL_SERVICE,ACTIVE,2025-05-10 08:25:51,branch_master
+BR000890,GA00890,Marietta Lake Branch,Southeast,Marietta,GA,US,12101,America/New_York,2020-10-03,EMP41744,FULL_SERVICE,ACTIVE,2025-10-13 05:39:01,branch_master
+BR000891,CA00891,Los Angeles Center Branch,West,Los Angeles,CA,US,40548,America/Los_Angeles,2013-08-25,EMP93976,FULL_SERVICE,ACTIVE,2025-10-21 18:50:24,branch_master
+BR000892,NY00892,Albany Hill Branch,Northeast,Albany,NY,US,54502,America/New_York,2023-02-27,EMP74523,ATM_KIOSK,ACTIVE,2026-03-08 13:11:08,branch_master
+BR000893,OR00893,Portland Maple Branch,West,Portland,OR,US,55299,America/Los_Angeles,2019-04-28,EMP50397,FULL_SERVICE,ACTIVE,2026-05-05 12:01:55,branch_master
+BR000894,AZ00894,Scottsdale Franklin Branch,Southwest,Scottsdale,AZ,US,85659,America/Phoenix,2025-08-24,EMP91703,FULL_SERVICE,ACTIVE,2025-09-21 02:10:32,branch_master
+BR000895,MA00895,Somerville Maple Branch,Northeast,Somerville,MA,US,56633,America/New_York,1993-09-28,EMP27508,FULL_SERVICE,CLOSED,2025-07-01 04:46:18,branch_master
+BR000896,MA00896,Salem Washington Branch,Northeast,Salem,MA,US,66824,America/New_York,2011-10-06,EMP90277,ATM_KIOSK,ACTIVE,2026-03-24 18:17:06,branch_master
+BR000897,CO00897,Colorado Springs Elm Branch,Mountain,Colorado Springs,CO,US,56033,America/Denver,1988-09-07,EMP84829,ATM_KIOSK,ACTIVE,2025-01-09 13:07:06,branch_master
+BR000898,GA00898,Atlanta Washington Branch,Southeast,Atlanta,GA,US,83238,America/New_York,2021-06-25,EMP57468,FULL_SERVICE,ACTIVE,2026-05-02 09:17:16,branch_master
+BR000899,GA00899,Columbus Main Branch,Southeast,Columbus,GA,US,20859,America/New_York,2008-01-05,EMP37860,FULL_SERVICE,ACTIVE,2025-04-15 00:51:03,branch_master
+BR000900,CO00900,Denver Sunset Branch,Mountain,Denver,CO,US,36270,America/Denver,2025-09-02,EMP59390,ATM_KIOSK,ACTIVE,2025-12-28 10:57:12,branch_master
+BR000901,NY00901,Ithaca Franklin Branch,Northeast,Ithaca,NY,US,94852,America/New_York,1994-02-07,EMP18752,FULL_SERVICE,ACTIVE,2026-04-30 17:09:15,branch_master
+BR000902,MA00902,Lowell Hill Branch,Northeast,Lowell,MA,US,71251,America/New_York,1999-12-07,EMP89199,FULL_SERVICE,active,2025-12-22 15:10:12,branch_master
+BR000903,NC00903,Wilmington Sunset Branch,Southeast,Wilmington,NC,USA,80010,America/New_York,2008-08-14,EMP81635,FULL_SERVICE,ACTIVE,2025-05-31 04:34:29,branch_master
+BR000904,WA00904,Spokane Market Branch,West,Spokane,WA,US,38730,America/Los_Angeles,1986-03-14,EMP33725,FULL_SERVICE,ACTIVE,2025-12-29 16:09:48,branch_master
+BR000905,MA00905,Boston Oak Branch,Northeast,Boston,MA,US,66020,America/New_York,1986-07-30,EMP99528,FULL_SERVICE,ACTIVE,2026-01-27 02:40:15,branch_master
+BR000906,WA00906,Bellevue Park Branch,West,Bellevue,WA,USA,70860,America/Los_Angeles,2009-11-28,EMP28046,FULL_SERVICE,ACTIVE,2025-01-06 16:58:36,branch_master
+BR000907,CO00907,Aspen Madison Branch,Mountain,Aspen,CO,US,66933,America/Denver,2008-06-10,EMP43191,FULL_SERVICE,ACTIVE,2025-06-05 04:04:16,branch_master
+BR000908,WA00908,Spokane Broadway Branch,West,Spokane,WA,US,79223,America/Los_Angeles,2018-08-09,EMP79371,FULL_SERVICE,ACTIVE,2025-04-16 01:50:59,branch_master
+BR000909,NY00909,Buffalo Lake Branch,Northeast,Buffalo,NY,US,87297,America/New_York,2014-12-29,EMP74981,ATM_KIOSK,ACTIVE,2025-04-04 17:53:46,branch_master
+BR000910,IL00910,Chicago Riverside Branch,Midwest,Chicago,IL,US,67653,America/Chicago,2004-08-17,EMP41093,FULL_SERVICE,ACTIVE,2026-03-18 18:15:20,branch_master
+BR000911,CO00911,Aspen Main Branch,Mountain,Aspen,CO,US,60610,America/Denver,2008-04-17,EMP58719,FULL_SERVICE,ACTIVE,2025-08-20 00:21:49,branch_master
+BR000912,CA00912,Oakland Washington Branch,West,Oakland,CA,US,15185,America/Los_Angeles,1988-11-07,EMP91357,FULL_SERVICE,ACTIVE,2026-03-08 21:48:11,branch_master
+BR000913,TX00913,Dallas Maple Branch,South,Dallas,TX,US,90869,America/Chicago,2006-06-16,EMP48940,FULL_SERVICE,ACTIVE,2025-02-08 15:03:52,branch_master
+BR000914,NC00914,Asheville Lincoln Branch,Southeast,Asheville,NC,US,49598,America/New_York,2016-12-28,EMP59839,FULL_SERVICE,ACTIVE,2025-11-12 08:49:04,branch_master
+BR000915,IL00915,Rockford Highland Branch,Midwest,Rockford,IL,US,70699,America/Chicago,2019-06-08,EMP43287,FULL_SERVICE,ACTIVE,2026-04-08 18:23:18,branch_master
+BR000916,TX00916,Plano Washington Branch,South,Plano,TX,US,12796,America/Chicago,2014-12-20,EMP11076,FULL_SERVICE,ACTIVE,2025-01-13 14:57:26,branch_master
+BR000917,WA00917,Spokane Mission Branch,West,Spokane,WA,US,30014,America/Los_Angeles,2016-10-12,EMP18567,FULL_SERVICE,ACTIVE,2025-01-19 04:18:13,branch_master
+BR000918,OR00918,Corvallis Main Branch,West,Corvallis,OR,US,14542,America/Los_Angeles,2005-02-13,EMP27365,ATM_KIOSK,ACTIVE,2026-01-30 17:58:52,branch_master
+BR000919,FL00919,Orlando Sunset Branch,Southeast,Orlando,FL,US,56558,America/New_York,2004-04-20,EMP54095,FULL_SERVICE,ACTIVE,2026-04-14 10:31:35,branch_master
+BR000920,AZ00920,Phoenix Franklin Branch,Southwest,Phoenix,AZ,US,69591,America/Phoenix,1993-08-26,EMP43584,FULL_SERVICE,CLOSED,2026-01-02 03:28:34,branch_master
+BR000921,NY00921,Syracuse Mission Branch,Northeast,Syracuse,NY,US,33875,America/New_York,2024-10-07,EMP72302,ATM_KIOSK,ACTIVE,2025-07-04 14:41:45,branch_master
+BR000922,TX00922,Arlington Lincoln Branch,South,Arlington,TX,US,42942,America/Chicago,2010-12-03,EMP88409,FULL_SERVICE,ACTIVE,2025-01-23 16:16:13,branch_master
+BR000923,GA00923,Atlanta Market Branch,Southeast,Atlanta,GA,US,51350,America/New_York,2016-07-06,EMP67654,PRIVATE_BANKING,ACTIVE,2025-11-10 15:40:58,branch_master
+BR000924,NY00924,White Plains Lake Branch,Northeast,White Plains,NY,US,80305,America/New_York,2025-08-05,EMP99699,FULL_SERVICE,ACTIVE,2025-07-10 01:17:59,branch_master
+BR000925,IL00925,Aurora Cedar Branch,Midwest,Aurora,IL,US,47146,America/Chicago,2023-11-26,EMP19371,FULL_SERVICE,TEMP_CLOSED,2026-05-09 13:39:53,branch_master
+BR000926,AZ00926,Chandler Franklin Branch,Southwest,Chandler,AZ,US,88925,America/Phoenix,2008-11-21,EMP60125,FULL_SERVICE,ACTIVE,2025-08-09 08:46:04,branch_master
+BR000927,OR00927,Bend Pine Branch,West,Bend,OR,US,60668,America/Los_Angeles,2015-06-08,EMP70001,FULL_SERVICE,ACTIVE,2025-07-22 23:54:02,branch_master
+BR000928,CO00928,Aurora Oak Branch,Mountain,Aurora,CO,US,29565,America/Denver,2014-11-30,EMP82995,FULL_SERVICE,ACTIVE,2026-01-30 10:24:14,branch_master
+BR000929,MA00929,Worcester Oak Branch,Northeast,Worcester,MA,US,89411,America/New_York,1987-08-11,EMP79918,FULL_SERVICE,ACTIVE,2025-06-11 03:07:00,branch_master
+BR000930,GA00930,Savannah Pine Branch,Southeast,Savannah,GA,US,12359,America/New_York,2013-04-28,EMP23996,FULL_SERVICE,ACTIVE,2026-04-14 17:48:49,branch_master
+BR000931,CA00931,Irvine Market Branch,West,Irvine,CA,US,47965,America/Los_Angeles,2000-01-26,EMP78846,FULL_SERVICE,ACTIVE,2025-12-24 02:23:48,branch_master
+BR000932,CO00932,Vail Center Branch,Mountain,Vail,CO,US,52108,America/Denver,2024-11-11,EMP57840,OPERATIONS_CENTER,TEMP_CLOSED,2025-10-12 15:43:45,branch_master
+BR000933,WA00933,Redmond Riverside Branch,West,Redmond,WA,US,83936,America/Los_Angeles,1986-05-24,EMP32222,PRIVATE_BANKING,ACTIVE,2025-09-16 05:38:59,branch_master
+BR000934,CA00934,Irvine Pine Branch,West,,CA,US,18354,America/Los_Angeles,2020-11-25,EMP76886,PRIVATE_BANKING,ACTIVE,2025-12-19 07:00:55,branch_master
+BR000935,OR00935,Salem Elm Branch,West,Salem,OR,US,52977,America/Los_Angeles,1988-12-30,EMP76752,FULL_SERVICE,ACTIVE,2025-10-08 08:10:31,branch_master
+BR000936,CA00936,Oakland Cedar Branch,West,Oakland,CA,US,81975,America/Los_Angeles,2007-01-27,EMP79600,FULL_SERVICE,ACTIVE,2025-10-01 04:47:16,branch_master
+BR000937,NY00937,Buffalo Riverside Branch,Northeast,Buffalo,NY,US,26969,America/New_York,2008-10-29,EMP75219,FULL_SERVICE,ACTIVE,2026-01-23 18:25:49,branch_master
+BR000938,NY00938,Buffalo Lincoln Branch,Northeast,Buffalo,NY,US,27881,America/New_York,2023-01-17,EMP27567,FULL_SERVICE,ACTIVE,2025-06-13 13:28:45,branch_master
+BR000939,NY00939,Ithaca Elm Branch,Northeast,Ithaca,NY,US,90551,America/New_York,2025-09-01,EMP36432,FULL_SERVICE,ACTIVE,2025-04-23 08:01:55,branch_master
+BR000940,TX00940,Arlington Main Branch,South,Arlington,TX,US,78334,America/Chicago,2021-11-03,EMP44569,FULL_SERVICE,CLOSED,2025-11-28 16:10:58,branch_master
+BR000941,NY00941,Syracuse Lincoln Branch,Northeast,Syracuse,NY,US,12932,America/New_York,2019-02-09,EMP16819,FULL_SERVICE,ACTIVE,2025-10-05 21:22:51,branch_master
+BR000942,GA00942,Macon Maple Branch,Southeast,Macon,GA,US,26071,America/New_York,2023-02-25,EMP74712,FULL_SERVICE,ACTIVE,2025-08-15 12:23:45,branch_master
+BR000943,GA00943,Savannah Franklin Branch,Southeast,Savannah,GA,US,14894,America/New_York,1998-03-24,EMP81384,FULL_SERVICE,ACTIVE,2025-08-18 11:39:23,branch_master
+BR000944,CO00944,Aspen Sunset Branch,Mountain,Aspen,CO,US,76384,America/Denver,2022-09-25,EMP67184,FULL_SERVICE,ACTIVE,2025-01-18 00:43:06,branch_master
+BR000945,AZ00945,Phoenix Park Branch,Southwest,Phoenix,AZ,US,75184,America/Phoenix,2009-12-22,EMP66896,FULL_SERVICE,ACTIVE,2025-06-15 15:15:49,branch_master
+BR000946,GA00946,Athens Washington Branch,Southeast,Athens,GA,US,98425,America/New_York,2017-07-07,EMP13353,FULL_SERVICE,ACTIVE,2025-12-12 16:19:43,branch_master
+BR000947,IL00947,Springfield Highland Branch,Midwest,Springfield,IL,US,73090,America/Chicago,1992-05-18,EMP85552,ATM_KIOSK,ACTIVE,2025-05-29 17:58:49,branch_master
+BR000948,WA00948,Spokane Pine Branch,West,Spokane,WA,US,92767,America/Los_Angeles,2016-08-16,EMP79231,FULL_SERVICE,ACTIVE,2025-03-08 23:37:44,branch_master
+BR000949,CA00949,San Diego Main Branch,West,San Diego,CA,US,57776,America/Los_Angeles,1996-11-09,EMP47580,FULL_SERVICE,ACTIVE,2026-04-13 19:56:51,branch_master
+BR000950,CA00950,Los Angeles Pine Branch,West,Los Angeles,CA,US,46419,America/Los_Angeles,2021-12-02,EMP43872,FULL_SERVICE,ACTIVE,2025-05-01 23:15:28,branch_master
+BR000951,CO00951,Denver Main Branch,Mountain,Denver,CO,US,83196,America/Denver,2018-07-24,EMP29271,FULL_SERVICE,CLOSED,2025-03-15 14:09:27,branch_master
+BR000952,OR00952,Eugene Sunset Branch,West,Eugene,OR,US,82401,America/Los_Angeles,1990-03-18,EMP99583,FULL_SERVICE,ACTIVE,2025-11-27 06:30:36,branch_master
+BR000953,CA00953,San Diego Center Branch,West,San Diego,CA,US,72730,America/Los_Angeles,2014-03-27,EMP11286,ATM_KIOSK,ACTIVE,2025-01-02 21:55:41,branch_master
+BR000954,CO00954,Colorado Springs Highland Branch,Mountain,Colorado Springs,CO,US,88329,America/Denver,2008-08-15,EMP19006,ATM_KIOSK,ACTIVE,2025-02-05 08:16:41,branch_master
+BR000955,IL00955,Chicago Broadway Branch,Midwest,Chicago,IL,US,48182,America/Chicago,1988-01-12,EMP45817,FULL_SERVICE,ACTIVE,2026-02-06 01:02:45,branch_master
+BR000956,WA00956,Vancouver Hill Branch,West,Vancouver,WA,US,27627,America/Los_Angeles,1987-02-11,EMP74727,PRIVATE_BANKING,ACTIVE,2025-08-22 12:51:11,branch_master
+BR000957,CA00957,San Diego Broadway Branch,West,San Diego,CA,US,33926,America/Los_Angeles,1994-09-04,EMP55998,OPERATIONS_CENTER,ACTIVE,2026-05-11 21:39:42,branch_master
+BR000958,GA00958,Macon Lake Branch,Southeast,Macon,GA,US,19924,America/New_York,2022-11-16,EMP79166,FULL_SERVICE,ACTIVE,2026-02-14 03:54:20,branch_master
+BR000959,FL00959,Tampa Riverside Branch,Southeast,Tampa,FL,US,11194,America/New_York,2002-04-11,EMP21615,FULL_SERVICE,ACTIVE,2025-12-10 07:17:22,branch_master
+BR000960,CA00960,San Diego Franklin Branch,West,San Diego,CA,US,47722,America/Los_Angeles,1990-02-22,EMP77320,FULL_SERVICE,TEMP_CLOSED,2025-12-09 08:16:08,branch_master
+BR000961,NC00961,Chapel Hill Madison Branch,Southeast,Chapel Hill,NC,US,76097,America/New_York,2013-11-29,EMP15434,FULL_SERVICE,ACTIVE,2025-01-31 15:05:11,branch_master
+BR000962,GA00962,Savannah Highland Branch,Southeast,Savannah,GA,US,78599,America/New_York,2023-08-12,EMP44048,PRIVATE_BANKING,ACTIVE,2025-01-27 08:35:28,branch_master
+BR000963,WA00963,Bellevue Washington Branch,West,Bellevue,WA,US,14555,America/Los_Angeles,2001-01-14,EMP53160,FULL_SERVICE,ACTIVE,2025-01-26 03:53:28,branch_master
+BR000964,AZ00964,Flagstaff Oak Branch,Southwest,Flagstaff,AZ,US,51408,America/Phoenix,1985-07-22,EMP45494,FULL_SERVICE,ACTIVE,2025-01-28 19:25:14,branch_master
+BR000965,AZ00965,Tucson Elm Branch,Southwest,Tucson,AZ,US,66779,America/Phoenix,2012-09-30,EMP72891,FULL_SERVICE,CLOSED,2025-01-14 02:08:30,branch_master
+BR000966,WA00966,Vancouver Pine Branch,West,Vancouver,WA,US,80426,America/Los_Angeles,2003-03-27,EMP55635,FULL_SERVICE,ACTIVE,2025-04-09 21:14:57,branch_master
+BR000967,NC00967,Chapel Hill Riverside Branch,Southeast,Chapel Hill,NC,US,92081,America/New_York,1986-03-04,EMP63225,FULL_SERVICE,ACTIVE,2025-09-09 16:26:13,branch_master
+BR000968,GA00968,Marietta Park Branch,Southeast,Marietta,GA,US,50728,America/New_York,1994-12-16,EMP98212,FULL_SERVICE,ACTIVE,2025-09-01 14:17:05,branch_master
+BR000969,CA00969,Irvine Elm Branch,West,,CA,US,27043,America/Los_Angeles,1997-08-31,EMP25130,FULL_SERVICE,ACTIVE,2025-02-27 07:48:06,branch_master
+BR000970,NC00970,Raleigh Madison Branch,Southeast,Raleigh,NC,US,19740,America/New_York,2024-07-18,EMP89950,FULL_SERVICE,ACTIVE,2025-12-25 22:26:37,branch_master
+BR000971,AZ00971,Phoenix Park Branch,Southwest,Phoenix,AZ,US,87196,America/Phoenix,2014-11-28,EMP88363,FULL_SERVICE,ACTIVE,2026-03-14 11:19:08,branch_master
+BR000972,GA00972,Marietta Riverside Branch,Southeast,Marietta,GA,US,89552,America/New_York,2024-10-31,EMP35210,FULL_SERVICE,ACTIVE,2026-03-26 05:30:52,branch_master
+BR000973,NC00973,Chapel Hill Franklin Branch,Southeast,Chapel Hill,NC,US,67967,America/New_York,2015-06-06,EMP39368,FULL_SERVICE,ACTIVE,2025-11-28 05:56:48,branch_master
+BR000974,OR00974,Salem Maple Branch,West,Salem,OR,US,75567,America/Los_Angeles,2000-06-29,EMP93837,FULL_SERVICE,ACTIVE,2025-06-24 20:38:49,branch_master
+BR000975,CO00975,Aspen Park Branch,Mountain,Aspen,CO,US,94166,America/Denver,2017-04-12,EMP48287,FULL_SERVICE,ACTIVE,2025-04-22 08:44:29,branch_master
+BR000976,GA00976,Augusta Main Branch,Southeast,Augusta,GA,US,35654,America/New_York,1997-01-26,EMP22761,FULL_SERVICE,ACTIVE,2026-02-28 18:18:33,branch_master
+BR000977,NY00977,Syracuse Elm Branch,Northeast,Syracuse,NY,US,78101,America/New_York,1987-09-17,EMP14792,FULL_SERVICE,ACTIVE,2025-06-02 20:19:09,branch_master
+BR000978,CA00978,Fresno Maple Branch,West,Fresno,CA,US,78144,America/Los_Angeles,2013-04-24,EMP18565,FULL_SERVICE,ACTIVE,2025-02-02 15:27:13,branch_master
+BR000979,GA00979,Savannah Franklin Branch,Southeast,Savannah,GA,US,69884,America/New_York,1989-08-25,EMP75875,FULL_SERVICE,ACTIVE,2025-11-03 03:19:36,branch_master
+BR000980,IL00980,Aurora Mission Branch,Midwest,Aurora,IL,US,89183,America/Chicago,2008-10-10,EMP59599,FULL_SERVICE,CLOSED,2026-02-07 19:58:36,branch_master
+BR000981,AZ00981,Scottsdale Lincoln Branch,Southwest,Scottsdale,AZ,US,20035,America/Phoenix,2002-09-17,EMP96277,FULL_SERVICE,ACTIVE,2025-10-15 03:41:29,branch_master
+BR000982,AZ00982,Chandler Madison Branch,Southwest,Chandler,AZ,US,85923,America/Phoenix,2013-05-29,EMP37803,FULL_SERVICE,ACTIVE,2026-05-11 09:56:39,branch_master
+BR000983,IL00983,Aurora Center Branch,Midwest,Aurora,IL,US,75006,America/Chicago,2003-01-24,EMP88336,FULL_SERVICE,ACTIVE,2025-01-11 03:06:34,branch_master
+BR000984,AZ00984,Glendale Lincoln Branch,Southwest,Glendale,AZ,US,15838,America/Phoenix,2018-05-23,EMP70027,FULL_SERVICE,ACTIVE,2025-01-31 20:10:16,branch_master
+BR000985,CA00985,San Diego Washington Branch,West,San Diego,CA,US,33507,America/Los_Angeles,1989-07-22,EMP80678,OPERATIONS_CENTER,ACTIVE,2026-01-19 00:16:10,branch_master
+BR000986,NC00986,Charlotte Center Branch,Southeast,Charlotte,NC,US,70531,America/New_York,2006-03-27,EMP58883,FULL_SERVICE,ACTIVE,2025-08-08 19:29:28,branch_master
+BR000987,GA00987,Atlanta Market Branch,Southeast,Atlanta,GA,US,20157,America/New_York,2018-09-12,EMP17809,FULL_SERVICE,ACTIVE,2026-03-07 05:53:37,branch_master
+BR000988,OR00988,Corvallis Washington Branch,West,Corvallis,OR,US,42452,America/Los_Angeles,1994-11-04,EMP57437,FULL_SERVICE,ACTIVE,2025-03-04 08:09:25,branch_master
+BR000989,OR00989,Corvallis Highland Branch,West,Corvallis,OR,US,31239,America/Los_Angeles,1993-12-31,EMP37474,FULL_SERVICE,ACTIVE,2025-08-30 08:40:56,branch_master
+BR000990,CO00990,Denver Highland Branch,Mountain,Denver,CO,US,45812,America/Denver,1989-09-27,EMP38665,FULL_SERVICE,active,2025-10-17 09:56:59,branch_master
+BR000991,OR00991,Corvallis Mission Branch,West,,OR,US,38976,America/Los_Angeles,2002-11-05,EMP55666,PRIVATE_BANKING,ACTIVE,2026-04-27 09:27:32,branch_master
+BR000992,MA00992,Newton Hill Branch,Northeast,Newton,MA,US,59357,America/New_York,1993-01-09,EMP27119,FULL_SERVICE,ACTIVE,2025-10-23 19:18:20,branch_master
+BR000993,NC00993,Charlotte Park Branch,Southeast,Charlotte,NC,US,68687,America/New_York,1995-06-24,EMP14657,ATM_KIOSK,ACTIVE,2025-12-02 03:12:43,branch_master
+BR000994,CA00994,Oakland Lake Branch,West,Oakland,CA,US,72627,America/Los_Angeles,1989-07-30,EMP94091,OPERATIONS_CENTER,ACTIVE,2025-12-24 01:55:23,branch_master
+BR000995,FL00995,Tallahassee Franklin Branch,Southeast,Tallahassee,FL,US,23747,America/New_York,1986-03-01,EMP91409,FULL_SERVICE,ACTIVE,2025-07-19 02:12:40,branch_master
+BR000996,OR00996,Medford Franklin Branch,West,Medford,OR,US,71747,America/Los_Angeles,2017-04-13,EMP85060,FULL_SERVICE,CLOSED,2026-04-09 13:04:55,branch_master
+BR000997,FL00997,Miami Pine Branch,Southeast,Miami,FL,US,69586,America/New_York,2020-05-03,EMP15245,FULL_SERVICE,ACTIVE,2025-10-03 20:39:06,branch_master
+BR000998,NC00998,Raleigh Pine Branch,Southeast,Raleigh,NC,US,96536,America/New_York,2014-01-11,EMP81523,ATM_KIOSK,ACTIVE,2025-02-26 07:58:23,branch_master
+BR000999,GA00999,Savannah Park Branch,Southeast,Savannah,GA,,77957,America/New_York,2001-05-01,EMP43918,FULL_SERVICE,ACTIVE,2025-08-08 21:59:10,branch_master
+BR001000,CO01000,Denver Sunset Branch,Mountain,Denver,CO,US,97655,America/Denver,2015-04-23,EMP51718,FULL_SERVICE,TEMP_CLOSED,2025-12-25 08:21:29,branch_master
+BR001001,NY01001,Ithaca Cedar Branch,Northeast,Ithaca,NY,US,53908,America/New_York,1989-12-19,EMP31323,FULL_SERVICE,ACTIVE,2025-11-29 13:31:49,branch_master
+BR001002,WA01002,Redmond Oak Branch,West,Redmond,WA,US,94548,America/Los_Angeles,2013-04-11,EMP45918,FULL_SERVICE,ACTIVE,2025-11-17 14:15:24,branch_master
+BR001003,MA01003,Lowell Riverside Branch,Northeast,Lowell,MA,US,25260,America/New_York,1995-06-23,EMP29134,FULL_SERVICE,ACTIVE,2025-06-21 02:40:33,branch_master
+BR001004,CO01004,Colorado Springs Broadway Branch,Mountain,Colorado Springs,CO,US,97114,America/Denver,2013-09-24,EMP48255,FULL_SERVICE,ACTIVE,2025-02-15 22:44:22,branch_master
+BR001005,CO01005,Vail Main Branch,Mountain,Vail,CO,US,59262,America/Denver,2016-05-12,EMP90000,FULL_SERVICE,CLOSED,2025-08-16 03:58:27,branch_master
+BR001006,IL01006,Springfield Hill Branch,Midwest,Springfield,IL,US,58092,America/Chicago,1992-03-12,EMP33883,ATM_KIOSK,ACTIVE,2025-05-17 18:56:52,branch_master
+BR001007,OR01007,Eugene Franklin Branch,West,Eugene,OR,US,30318,America/Los_Angeles,2021-05-07,EMP43225,PRIVATE_BANKING,ACTIVE,2025-12-01 04:45:01,branch_master
+BR001008,NC01008,Durham Mission Branch,Southeast,Durham,NC,US,53066,America/New_York,2011-06-18,EMP73701,FULL_SERVICE,ACTIVE,2026-02-26 20:00:29,branch_master
+BR001009,TX01009,Arlington Park Branch,South,Arlington,TX,US,58875,America/Chicago,1994-02-01,EMP47396,FULL_SERVICE,ACTIVE,2026-02-18 17:48:00,branch_master
+BR001010,CO01010,Vail Washington Branch,Mountain,Vail,CO,US,69804,America/Denver,2017-11-18,EMP19658,FULL_SERVICE,ACTIVE,2025-03-22 20:10:54,branch_master
+BR001011,NY01011,Syracuse Mission Branch,Northeast,Syracuse,NY,US,97898,America/New_York,1996-04-05,EMP97152,FULL_SERVICE,ACTIVE,2025-04-28 14:05:19,branch_master
+BR001012,NC01012,Charlotte Maple Branch,Southeast,Charlotte,NC,US,24220,America/New_York,2010-05-20,EMP53803,FULL_SERVICE,ACTIVE,2026-04-03 04:20:23,branch_master
+BR001013,GA01013,Savannah Center Branch,Southeast,Savannah,GA,US,31308,America/New_York,2004-02-29,EMP29565,FULL_SERVICE,ACTIVE,2025-10-27 09:45:52,branch_master
+BR001014,TX01014,Houston Market Branch,South,Houston,TX,US,65333,America/Chicago,1990-12-23,EMP98729,ATM_KIOSK,ACTIVE,2026-04-25 13:36:36,branch_master
+BR001015,CO01015,Fort Collins Madison Branch,Mountain,Fort Collins,CO,US,89801,America/Denver,2014-03-04,EMP56482,ATM_KIOSK,ACTIVE,2025-07-11 12:10:17,branch_master
+BR001016,AZ01016,Glendale Sunset Branch,Southwest,Glendale,AZ,US,76217,America/Phoenix,2025-03-22,EMP62945,FULL_SERVICE,ACTIVE,2025-07-29 10:22:41,branch_master
+BR001017,IL01017,Chicago Oak Branch,Midwest,,IL,US,68044,America/Chicago,2018-11-08,EMP76833,PRIVATE_BANKING,ACTIVE,2025-06-17 08:06:06,branch_master
+BR001018,NY01018,Ithaca Cedar Branch,Northeast,Ithaca,NY,US,65399,America/New_York,2024-01-25,EMP90023,FULL_SERVICE,ACTIVE,2025-10-20 23:31:38,branch_master
+BR001019,NC01019,Raleigh Riverside Branch,Southeast,Raleigh,NC,US,49770,America/New_York,1994-05-06,EMP57796,FULL_SERVICE,ACTIVE,2025-09-08 07:45:14,branch_master
+BR001020,OR01020,Hillsboro Franklin Branch,West,Hillsboro,OR,US,78140,America/Los_Angeles,1986-04-22,EMP45162,FULL_SERVICE,ACTIVE,2026-02-05 06:25:32,branch_master
+BR001021,AZ01021,Chandler Franklin Branch,Southwest,Chandler,AZ,US,80409,America/Phoenix,1993-09-21,EMP99863,FULL_SERVICE,ACTIVE,2025-07-27 00:19:24,branch_master
+BR001022,TX01022,Dallas Market Branch,South,Dallas,TX,US,41645,America/Chicago,2018-09-20,EMP24502,ATM_KIOSK,ACTIVE,2025-07-26 08:48:29,branch_master
+BR001023,WA01023,Tacoma Broadway Branch,West,Tacoma,WA,US,32042,America/Los_Angeles,2012-02-28,EMP26430,PRIVATE_BANKING,ACTIVE,2025-02-18 08:06:56,branch_master
+BR001024,NY01024,Syracuse Franklin Branch,Northeast,Syracuse,NY,US,47831,America/New_York,1990-12-27,EMP98373,ATM_KIOSK,ACTIVE,2025-04-30 17:19:16,branch_master
+BR001025,OR01025,Portland Pine Branch,West,Portland,OR,US,12832,America/Los_Angeles,2020-01-25,EMP19598,FULL_SERVICE,ACTIVE,2025-01-17 03:33:30,branch_master
+BR001026,AZ01026,Glendale Lake Branch,Southwest,Glendale,AZ,US,75298,America/Phoenix,2003-07-26,EMP72881,ATM_KIOSK,ACTIVE,2025-03-15 11:16:53,branch_master
+BR001027,GA01027,Marietta Sunset Branch,Southeast,Marietta,GA,US,49130,America/New_York,2024-09-21,EMP37656,FULL_SERVICE,CLOSED,2025-10-09 07:43:36,branch_master
+BR001028,FL01028,St. Petersburg Hill Branch,Southeast,St. Petersburg,FL,US,43697,America/New_York,2021-08-26,EMP71440,FULL_SERVICE,ACTIVE,2025-10-08 20:50:25,branch_master
+BR001029,CO01029,Pueblo Main Branch,Mountain,Pueblo,CO,US,14436,America/Denver,1994-09-17,EMP96470,FULL_SERVICE,TEMP_CLOSED,2025-11-06 21:20:39,branch_master
+BR001030,IL01030,Evanston Park Branch,Midwest,Evanston,IL,US,11672,America/Chicago,2013-12-25,EMP59163,FULL_SERVICE,ACTIVE,2025-08-13 20:46:22,branch_master
+BR001031,GA01031,Marietta Lake Branch,Southeast,Marietta,GA,US,25720,America/New_York,1985-04-19,EMP96709,FULL_SERVICE,CLOSED,2025-03-11 05:36:16,branch_master
+BR001032,MA01032,Cambridge Sunset Branch,Northeast,Cambridge,MA,US,75242,America/New_York,2009-06-06,EMP39538,FULL_SERVICE,ACTIVE,2025-06-28 11:57:35,branch_master
+BR001033,GA01033,Columbus Cedar Branch,Southeast,Columbus,GA,US,92566,America/New_York,1988-11-30,EMP47528,FULL_SERVICE,ACTIVE,2025-04-18 23:14:17,branch_master
+BR001034,NC01034,Raleigh Lake Branch,Southeast,Raleigh,NC,US,75591,America/New_York,2012-10-19,EMP64984,FULL_SERVICE,ACTIVE,2025-05-04 23:38:51,branch_master
+BR001035,OR01035,Portland Broadway Branch,West,Portland,OR,US,24498,America/Los_Angeles,2003-10-13,EMP41829,OPERATIONS_CENTER,ACTIVE,2025-03-15 18:21:58,branch_master
+BR001036,OR01036,Corvallis Cedar Branch,West,Corvallis,OR,US,44840,America/Los_Angeles,2014-06-20,EMP20520,FULL_SERVICE,ACTIVE,2025-11-06 10:03:03,branch_master
+BR001037,NC01037,Durham Riverside Branch,Southeast,Durham,NC,US,22811,America/New_York,1996-02-28,EMP48398,PRIVATE_BANKING,ACTIVE,2025-11-22 23:05:58,branch_master
+BR001038,IL01038,Springfield Oak Branch,Midwest,Springfield,IL,US,66619,America/Chicago,2012-07-15,EMP99825,FULL_SERVICE,ACTIVE,2025-08-09 21:27:28,branch_master
+BR001039,NC01039,Asheville Lincoln Branch,Southeast,Asheville,NC,US,29036,America/New_York,1999-02-03,EMP17624,FULL_SERVICE,ACTIVE,2025-01-31 13:54:22,branch_master
+BR001040,MA01040,Worcester Elm Branch,Northeast,Worcester,MA,US,15528,America/New_York,2014-08-07,EMP45240,FULL_SERVICE,TEMP_CLOSED,2025-03-29 01:18:52,branch_master
+BR001041,OR01041,Hillsboro Mission Branch,West,Hillsboro,OR,US,48928,America/Los_Angeles,1995-11-10,EMP10905,FULL_SERVICE,ACTIVE,2025-06-14 22:50:09,branch_master
+BR001042,NC01042,Durham Main Branch,Southeast,Durham,NC,US,63265,America/New_York,1985-10-22,EMP82066,PRIVATE_BANKING,ACTIVE,2025-05-18 17:40:52,branch_master
+BR001043,MA01043,Newton Highland Branch,Northeast,Newton,MA,US,57491,America/New_York,2001-08-11,EMP23118,ATM_KIOSK,ACTIVE,2025-09-12 20:33:42,branch_master
+BR001044,CO01044,Aurora Elm Branch,Mountain,Aurora,CO,US,88490,America/Denver,2021-06-14,EMP60252,FULL_SERVICE,ACTIVE,2025-02-27 16:17:48,branch_master
+BR001045,IL01045,Naperville Highland Branch,Midwest,Naperville,IL,US,24876,America/Chicago,2019-02-12,EMP52712,FULL_SERVICE,ACTIVE,2025-03-31 17:19:38,branch_master
+BR001046,FL01046,Fort Lauderdale Hill Branch,Southeast,Fort Lauderdale,FL,US,32666,America/New_York,2019-04-25,EMP29701,FULL_SERVICE,ACTIVE,2026-04-09 03:42:33,branch_master
+BR001047,WA01047,Spokane Lincoln Branch,West,Spokane,WA,US,84291,America/Los_Angeles,1993-08-04,EMP64268,FULL_SERVICE,ACTIVE,2025-07-10 07:14:47,branch_master
+BR001048,CA01048,Oakland Washington Branch,West,Oakland,CA,US,54298,America/Los_Angeles,2018-04-30,EMP37376,FULL_SERVICE,ACTIVE,2026-05-03 16:56:15,branch_master
+BR001049,AZ01049,Phoenix Lake Branch,Southwest,Phoenix,AZ,US,25662,America/Phoenix,2016-12-22,EMP88592,FULL_SERVICE,ACTIVE,2025-09-16 04:06:53,branch_master
+BR001050,MA01050,Newton Main Branch,Northeast,Newton,MA,US,81292,America/New_York,1986-09-03,EMP47399,FULL_SERVICE,ACTIVE,2025-12-07 20:48:47,branch_master
+BR001051,NY01051,Buffalo Pine Branch,Northeast,Buffalo,NY,US,91584,America/New_York,2023-07-04,EMP49423,PRIVATE_BANKING,ACTIVE,2025-03-02 17:30:45,branch_master
+BR001052,NY01052,Syracuse Park Branch,Northeast,Syracuse,NY,US,88275,America/New_York,1988-05-04,EMP65073,FULL_SERVICE,ACTIVE,2025-06-02 13:43:14,branch_master
+BR001053,CO01053,Pueblo Mission Branch,Mountain,Pueblo,CO,US,65567,America/Denver,2007-06-27,EMP69992,FULL_SERVICE,ACTIVE,2026-04-10 07:42:52,branch_master
+BR001054,OR01054,Portland Oak Branch,West,Portland,OR,US,21956,America/Los_Angeles,2023-10-20,EMP36970,ATM_KIOSK,ACTIVE,2025-07-26 03:44:18,branch_master
+BR001055,CO01055,Aspen Main Branch,Mountain,Aspen,CO,US,73312,America/Denver,2004-04-19,EMP83583,FULL_SERVICE,ACTIVE,2026-05-11 00:00:22,branch_master
+BR001056,MA01056,Lowell Sunset Branch,Northeast,Lowell,MA,US,79863,America/New_York,1990-05-24,EMP42527,FULL_SERVICE,ACTIVE,2025-09-25 11:23:51,branch_master
+BR001057,CO01057,Pueblo Market Branch,Mountain,Pueblo,CO,US,77093,America/Denver,2020-05-03,EMP72328,FULL_SERVICE,ACTIVE,2025-02-20 12:20:55,branch_master
+BR001058,IL01058,Rockford Main Branch,Midwest,Rockford,IL,US,35987,America/Chicago,2000-06-25,EMP56258,ATM_KIOSK,ACTIVE,2025-04-05 16:06:59,branch_master
+BR001059,NC01059,Raleigh Hill Branch,Southeast,Raleigh,NC,US,57863,America/New_York,1997-07-30,EMP30678,FULL_SERVICE,ACTIVE,2025-09-10 17:14:01,branch_master
+BR001060,AZ01060,Chandler Sunset Branch,Southwest,Chandler,AZ,US,45090,America/Phoenix,2001-05-07,EMP68652,FULL_SERVICE,ACTIVE,2025-01-25 11:15:18,branch_master
+BR001061,FL01061,Miami Elm Branch,Southeast,Miami,FL,US,45183,America/New_York,2012-09-30,EMP99694,FULL_SERVICE,ACTIVE,2025-10-01 22:33:10,branch_master
+BR001062,GA01062,Savannah Market Branch,Southeast,Savannah,GA,US,50877,America/New_York,1986-11-06,EMP77653,FULL_SERVICE,ACTIVE,2025-05-01 22:52:13,branch_master
+BR001063,TX01063,Fort Worth Market Branch,South,Fort Worth,TX,US,36566,America/Chicago,2012-02-25,EMP56484,FULL_SERVICE,ACTIVE,2025-11-01 21:21:59,branch_master
+BR001064,MA01064,Worcester Park Branch,Northeast,Worcester,MA,US,31424,America/New_York,1991-11-10,EMP53943,FULL_SERVICE,ACTIVE,2026-04-09 15:51:44,branch_master
+BR001065,FL01065,Tallahassee Main Branch,Southeast,Tallahassee,FL,US,94971,America/New_York,2018-03-27,EMP80925,FULL_SERVICE,ACTIVE,2025-12-06 00:51:21,branch_master
+BR001066,OR01066,Salem Center Branch,West,Salem,OR,US,81527,America/Los_Angeles,2013-06-03,EMP89381,FULL_SERVICE,CLOSED,2025-09-06 02:47:51,branch_master
+BR001067,WA01067,Seattle Cedar Branch,West,Seattle,WA,US,14721,America/Los_Angeles,2022-08-09,EMP81212,FULL_SERVICE,ACTIVE,2026-03-09 12:55:43,branch_master
+BR001068,FL01068,Naples Elm Branch,Southeast,Naples,FL,US,22435,America/New_York,2006-01-09,EMP17089,FULL_SERVICE,ACTIVE,2025-04-29 04:37:13,branch_master
+BR001069,TX01069,Dallas Washington Branch,South,Dallas,TX,US,83154,America/Chicago,2020-03-05,EMP68691,FULL_SERVICE,ACTIVE,2025-08-15 17:08:33,branch_master
+BR001070,MA01070,Somerville Riverside Branch,Northeast,Somerville,MA,United States,23885,America/New_York,1994-03-01,EMP71852,PRIVATE_BANKING,ACTIVE,2026-02-03 10:44:27,branch_master
+BR001071,OR01071,Corvallis Broadway Branch,West,Corvallis,OR,US,82899,America/Los_Angeles,2001-01-24,EMP17530,FULL_SERVICE,ACTIVE,2025-01-07 00:51:15,branch_master
+BR001072,CA01072,San Jose Broadway Branch,West,San Jose,CA,US,47407,America/Los_Angeles,2000-12-02,EMP34467,FULL_SERVICE,ACTIVE,2025-12-13 15:07:06,branch_master
+BR001073,GA01073,Athens Sunset Branch,Southeast,Athens,GA,US,29337,America/New_York,1999-07-18,EMP13893,FULL_SERVICE,ACTIVE,2025-10-26 22:04:19,branch_master
+BR001074,OR01074,Medford Madison Branch,West,Medford,OR,US,69323,America/Los_Angeles,1998-04-03,EMP46194,FULL_SERVICE,ACTIVE,2025-10-24 12:24:51,branch_master
+BR001075,TX01075,Houston Broadway Branch,South,Houston,TX,US,68614,America/Chicago,1985-10-11,EMP26308,FULL_SERVICE,ACTIVE,2025-07-10 20:27:32,branch_master
+BR001076,OR01076,Salem Washington Branch,West,Salem,OR,US,35805,America/Los_Angeles,2021-10-14,EMP46555,FULL_SERVICE,ACTIVE,2025-05-19 16:23:20,branch_master
+BR001077,NY01077,White Plains Pine Branch,Northeast,White Plains,NY,US,49300,America/New_York,1992-11-24,EMP78760,FULL_SERVICE,ACTIVE,2026-03-19 13:19:27,branch_master
+BR001078,TX01078,San Antonio Riverside Branch,South,San Antonio,TX,US,35766,America/Chicago,2001-02-14,EMP86032,FULL_SERVICE,ACTIVE,2025-04-27 05:10:18,branch_master
+BR001079,CO01079,Colorado Springs Hill Branch,Mountain,Colorado Springs,CO,US,54523,America/Denver,2015-05-28,EMP70103,FULL_SERVICE,ACTIVE,2025-09-27 09:40:40,branch_master
+BR001080,FL01080,St. Petersburg Market Branch,Southeast,St. Petersburg,FL,US,84850,America/New_York,1990-05-06,EMP12085,FULL_SERVICE,ACTIVE,2025-04-08 19:46:01,branch_master
+BR001081,NY01081,Albany Madison Branch,Northeast,Albany,NY,US,17292,America/New_York,2016-07-30,EMP12430,FULL_SERVICE,ACTIVE,2025-02-13 19:24:23,branch_master
+BR001082,NC01082,Raleigh Highland Branch,Southeast,Raleigh,NC,US,74881,America/New_York,1999-09-22,EMP27313,FULL_SERVICE,ACTIVE,2025-08-22 03:34:53,branch_master
+BR001083,NC01083,Greensboro Highland Branch,Southeast,Greensboro,NC,US,26044,America/New_York,1990-11-08,EMP71807,PRIVATE_BANKING,ACTIVE,2026-02-15 19:22:12,branch_master
+BR001084,CO01084,Pueblo Park Branch,Mountain,Pueblo,CO,US,83121,America/Denver,2005-10-12,EMP95813,FULL_SERVICE,ACTIVE,2025-07-12 16:17:38,branch_master
+BR001085,NY01085,Rochester Pine Branch,Northeast,Rochester,NY,US,55987,America/New_York,2021-01-14,EMP16853,FULL_SERVICE,ACTIVE,2025-02-24 23:40:08,branch_master
+BR001086,GA01086,Macon Hill Branch,Southeast,Macon,GA,US,30257,America/New_York,1987-08-16,EMP99285,FULL_SERVICE,ACTIVE,2025-07-02 09:43:05,branch_master
+BR001087,MA01087,Salem Broadway Branch,Northeast,Salem,MA,US,52982,America/New_York,2011-11-22,EMP49273,FULL_SERVICE,ACTIVE,2026-03-07 17:57:30,branch_master
+BR001088,CO01088,Fort Collins Highland Branch,Mountain,Fort Collins,CO,US,57506,America/Denver,1990-04-28,EMP23865,PRIVATE_BANKING,active,2026-02-14 09:07:56,branch_master
+BR001089,AZ01089,Phoenix Main Branch,Southwest,Phoenix,AZ,US,55168,America/Phoenix,2019-06-12,EMP19228,ATM_KIOSK,ACTIVE,2025-09-04 12:11:29,branch_master
+BR001090,WA01090,Seattle Washington Branch,West,Seattle,WA,US,29931,America/Los_Angeles,2011-10-20,EMP96243,FULL_SERVICE,ACTIVE,2025-10-04 08:19:04,branch_master
+BR001091,OR01091,Eugene Hill Branch,West,Eugene,OR,US,93812,America/Los_Angeles,2009-03-26,EMP19552,FULL_SERVICE,ACTIVE,2025-11-24 15:39:39,branch_master
+BR001092,WA01092,Redmond Main Branch,West,Redmond,WA,US,98517,America/Los_Angeles,1989-11-14,EMP32001,ATM_KIOSK,ACTIVE,2026-01-28 05:05:42,branch_master
+BR001093,FL01093,Miami Pine Branch,Southeast,Miami,FL,US,47575,America/New_York,1999-09-10,EMP49308,FULL_SERVICE,ACTIVE,2025-12-16 18:49:45,branch_master
+BR001094,OR01094,Hillsboro Franklin Branch,West,Hillsboro,OR,US,73419,America/Los_Angeles,1995-04-13,EMP40171,FULL_SERVICE,ACTIVE,2025-02-06 18:14:54,branch_master
+BR001095,WA01095,Seattle Maple Branch,West,Seattle,WA,US,74007,America/Los_Angeles,2018-03-06,EMP78297,FULL_SERVICE,ACTIVE,2025-11-11 07:54:07,branch_master
+BR001096,NC01096,Asheville Sunset Branch,Southeast,Asheville,NC,US,15659,America/New_York,2023-01-26,EMP10460,ATM_KIOSK,ACTIVE,2025-04-29 17:41:07,branch_master
+BR001097,IL01097,Rockford Lincoln Branch,Midwest,Rockford,IL,US,80283,America/Chicago,1989-06-18,EMP34476,FULL_SERVICE,ACTIVE,2025-07-05 02:24:28,branch_master
+BR001098,IL01098,Springfield Center Branch,Midwest,Springfield,IL,US,46354,America/Chicago,1992-10-08,EMP15108,FULL_SERVICE,ACTIVE,2025-05-17 12:03:48,branch_master
+BR001099,TX01099,Austin Elm Branch,South,Austin,TX,US,89305,America/Chicago,1988-01-30,EMP62633,ATM_KIOSK,ACTIVE,2025-11-03 23:20:49,branch_master
+BR001100,OR01100,Corvallis Elm Branch,West,Corvallis,OR,US,96037,America/Los_Angeles,2015-07-26,EMP62354,FULL_SERVICE,CLOSED,2026-02-16 13:49:03,branch_master
+BR001101,MA01101,Cambridge Center Branch,Northeast,Cambridge,MA,US,53231,America/New_York,1995-11-05,EMP71010,FULL_SERVICE,CLOSED,2025-10-21 21:22:01,branch_master
+BR001102,FL01102,Tampa Mission Branch,Southeast,Tampa,FL,US,21852,America/New_York,2000-02-04,EMP44150,FULL_SERVICE,ACTIVE,2025-10-23 11:15:16,branch_master
+BR001103,TX01103,Arlington Madison Branch,South,Arlington,TX,US,17662,America/Chicago,2008-06-07,EMP42584,FULL_SERVICE,ACTIVE,2025-09-14 07:31:57,branch_master
+BR001104,AZ01104,Chandler Lincoln Branch,Southwest,Chandler,AZ,US,61582,America/Phoenix,2022-06-04,EMP14349,FULL_SERVICE,TEMP_CLOSED,2025-03-17 10:37:45,branch_master
+BR001105,NY01105,Rochester Pine Branch,Northeast,Rochester,NY,US,87673,America/New_York,2010-01-12,EMP58065,FULL_SERVICE,ACTIVE,2025-09-13 16:48:26,branch_master
+BR001106,OR01106,Corvallis Lake Branch,West,,OR,US,68147,America/Los_Angeles,2008-02-17,EMP45680,FULL_SERVICE,ACTIVE,2025-07-13 07:31:54,branch_master
+BR001107,NY01107,Ithaca Mission Branch,Northeast,Ithaca,NY,US,48547,America/New_York,1995-12-30,EMP48403,FULL_SERVICE,ACTIVE,2026-02-01 21:53:12,branch_master
+BR001108,MA01108,Newton Main Branch,Northeast,Newton,MA,US,50978,America/New_York,2007-12-21,EMP37257,PRIVATE_BANKING,ACTIVE,2026-01-18 22:25:18,branch_master
+BR001109,MA01109,Boston Pine Branch,Northeast,Boston,MA,US,71343,America/New_York,1992-02-02,EMP40118,FULL_SERVICE,ACTIVE,2025-09-18 16:28:10,branch_master
+BR001110,CA01110,San Jose Hill Branch,West,San Jose,CA,US,88982,America/Los_Angeles,2010-11-06,EMP90379,OPERATIONS_CENTER,ACTIVE,2025-10-25 10:57:43,branch_master
+BR001111,WA01111,Vancouver Mission Branch,West,Vancouver,WA,US,75068,America/Los_Angeles,2021-05-19,EMP79790,FULL_SERVICE,ACTIVE,2025-01-26 06:01:51,branch_master
+BR001112,WA01112,Tacoma Mission Branch,West,Tacoma,WA,US,34141,America/Los_Angeles,1991-04-03,EMP44803,ATM_KIOSK,ACTIVE,2026-03-16 09:30:19,branch_master
+BR001113,OR01113,Eugene Sunset Branch,West,Eugene,OR,US,67260,America/Los_Angeles,2006-06-27,EMP34100,FULL_SERVICE,ACTIVE,2026-03-05 19:20:08,branch_master
+BR001114,CO01114,Colorado Springs Oak Branch,Mountain,Colorado Springs,CO,US,42276,America/Denver,1996-04-26,EMP33437,ATM_KIOSK,ACTIVE,2025-05-03 20:18:42,branch_master
+BR001115,TX01115,Fort Worth Main Branch,South,Fort Worth,TX,US,56787,America/Chicago,2022-11-02,EMP75776,FULL_SERVICE,CLOSED,2026-04-22 11:43:52,branch_master
+BR001116,OR01116,Portland Main Branch,West,Portland,OR,US,96906,America/Los_Angeles,2008-12-06,EMP43905,FULL_SERVICE,ACTIVE,2025-06-14 06:58:28,branch_master
+BR001117,FL01117,Tampa Center Branch,Southeast,Tampa,FL,US,16656,America/New_York,2015-06-09,EMP15504,ATM_KIOSK,ACTIVE,2025-09-28 14:18:30,branch_master
+BR001118,CA01118,Los Angeles Market Branch,West,Los Angeles,CA,US,97754,America/Los_Angeles,2011-02-24,EMP97703,FULL_SERVICE,ACTIVE,2025-11-14 05:42:37,branch_master
+BR001119,OR01119,Medford Sunset Branch,West,Medford,OR,US,23074,America/Los_Angeles,1985-05-14,EMP97225,FULL_SERVICE,ACTIVE,2025-04-27 13:23:41,branch_master
+BR001120,GA01120,Athens Park Branch,Southeast,Athens,GA,United States,25754,America/New_York,2025-04-11,EMP60059,PRIVATE_BANKING,ACTIVE,2026-02-18 13:35:41,branch_master
+BR001121,AZ01121,Chandler Main Branch,Southwest,Chandler,AZ,US,94279,America/Phoenix,1988-08-11,EMP62400,FULL_SERVICE,ACTIVE,2026-01-16 16:53:14,branch_master
+BR001122,TX01122,Plano Washington Branch,South,Plano,TX,US,66706,America/Chicago,2021-10-13,EMP36160,FULL_SERVICE,ACTIVE,2025-04-15 05:41:26,branch_master
+BR001123,IL01123,Rockford Riverside Branch,Midwest,Rockford,IL,US,38118,America/Chicago,1990-03-23,EMP86077,PRIVATE_BANKING,ACTIVE,2026-02-08 16:54:09,branch_master
+BR001124,GA01124,Macon Madison Branch,Southeast,Macon,GA,US,18895,America/New_York,2008-04-14,EMP50517,FULL_SERVICE,ACTIVE,2025-08-24 16:57:53,branch_master
+BR001125,AZ01125,Scottsdale Mission Branch,Southwest,Scottsdale,AZ,US,69061,America/Phoenix,2005-12-05,EMP88966,FULL_SERVICE,CLOSED,2025-04-01 16:02:43,branch_master
+BR001126,IL01126,Champaign Sunset Branch,Midwest,Champaign,IL,US,26329,America/Chicago,2020-02-07,EMP34237,ATM_KIOSK,ACTIVE,2025-02-08 05:35:32,branch_master
+BR001127,CO01127,Denver Sunset Branch,Mountain,Denver,CO,US,29954,America/Denver,2009-09-29,EMP24501,FULL_SERVICE,ACTIVE,2025-08-16 22:07:19,branch_master
+BR001128,FL01128,Fort Lauderdale Madison Branch,Southeast,Fort Lauderdale,FL,US,32067,America/New_York,2017-04-23,EMP23939,FULL_SERVICE,ACTIVE,2025-11-26 01:02:13,branch_master
+BR001129,FL01129,St. Petersburg Mission Branch,Southeast,St. Petersburg,FL,US,24756,America/New_York,2017-05-12,EMP25908,FULL_SERVICE,ACTIVE,2025-10-10 20:10:28,branch_master
+BR001130,NC01130,Chapel Hill Elm Branch,Southeast,Chapel Hill,NC,US,69573,America/New_York,1987-10-10,EMP38814,FULL_SERVICE,ACTIVE,2025-08-02 05:56:18,branch_master
+BR001131,GA01131,Savannah Broadway Branch,Southeast,Savannah,GA,US,47851,America/New_York,1992-05-30,EMP69350,FULL_SERVICE,ACTIVE,2026-04-08 09:00:38,branch_master
+BR001132,MA01132,Salem Franklin Branch,Northeast,Salem,MA,US,20255,America/New_York,2003-11-11,EMP65119,FULL_SERVICE,ACTIVE,2025-10-01 20:21:47,branch_master
+BR001133,TX01133,Fort Worth Lincoln Branch,South,Fort Worth,TX,US,80399,America/Chicago,2014-01-08,EMP79376,ATM_KIOSK,ACTIVE,2025-01-04 18:49:00,branch_master
+BR001134,GA01134,Columbus Maple Branch,Southeast,Columbus,GA,US,77298,America/New_York,1991-10-09,EMP62222,ATM_KIOSK,CLOSED,2026-04-13 16:08:27,branch_master
+BR001135,GA01135,Marietta Hill Branch,Southeast,Marietta,GA,US,82179,America/New_York,2002-08-03,EMP72243,FULL_SERVICE,ACTIVE,2025-10-16 21:17:33,branch_master
+BR001136,AZ01136,Flagstaff Broadway Branch,Southwest,Flagstaff,AZ,US,79370,America/Phoenix,2013-01-01,EMP72957,FULL_SERVICE,ACTIVE,2025-05-27 05:32:22,branch_master
+BR001137,AZ01137,Tempe Madison Branch,Southwest,Tempe,AZ,US,64992,America/Phoenix,2009-05-06,EMP23092,ATM_KIOSK,ACTIVE,2026-03-20 16:49:25,branch_master
+BR001138,NY01138,Syracuse Pine Branch,Northeast,Syracuse,NY,US,48014,America/New_York,2013-06-21,EMP43312,FULL_SERVICE,CLOSED,2025-07-02 00:51:07,branch_master
+BR001139,CA01139,Fresno Mission Branch,West,Fresno,CA,US,90646,America/Los_Angeles,2005-03-31,EMP86800,FULL_SERVICE,CLOSED,2025-07-07 16:19:57,branch_master
+BR001140,MA01140,Somerville Lake Branch,Northeast,Somerville,MA,US,44853,America/New_York,1990-08-28,EMP29886,FULL_SERVICE,ACTIVE,2025-03-25 03:22:03,branch_master
+BR001141,OR01141,Bend Broadway Branch,West,Bend,OR,US,37981,America/Los_Angeles,2002-07-27,EMP60607,FULL_SERVICE,ACTIVE,2025-08-19 04:06:48,branch_master
+BR001142,AZ01142,Scottsdale Maple Branch,Southwest,Scottsdale,AZ,US,76990,America/Phoenix,1996-09-01,EMP94038,PRIVATE_BANKING,ACTIVE,2025-07-31 18:19:40,branch_master
+BR001143,IL01143,Chicago Madison Branch,Midwest,Chicago,IL,US,59087,America/Chicago,2022-03-27,EMP97779,PRIVATE_BANKING,ACTIVE,2025-06-23 17:10:31,branch_master
+BR001144,CA01144,Oakland Broadway Branch,West,Oakland,CA,US,89156,America/Los_Angeles,1992-04-27,EMP56212,FULL_SERVICE,ACTIVE,2026-01-30 11:58:42,branch_master
+BR001145,MA01145,Worcester Madison Branch,Northeast,Worcester,MA,US,22845,America/New_York,1998-03-15,EMP11468,FULL_SERVICE,ACTIVE,2025-12-08 22:10:52,branch_master
+BR001146,GA01146,Columbus Riverside Branch,Southeast,Columbus,GA,US,28111,America/New_York,2011-01-16,EMP28669,FULL_SERVICE,ACTIVE,2025-09-09 11:21:51,branch_master
+BR001147,FL01147,Tallahassee Riverside Branch,Southeast,Tallahassee,FL,US,71990,America/New_York,2022-07-25,EMP38852,FULL_SERVICE,CLOSED,2025-06-28 05:30:47,branch_master
+BR001148,CA01148,San Jose Elm Branch,West,San Jose,CA,US,29207,America/Los_Angeles,2020-05-04,EMP16473,FULL_SERVICE,ACTIVE,2025-09-16 18:15:42,branch_master
+BR001149,WA01149,Spokane Cedar Branch,West,Spokane,WA,US,46216,America/Los_Angeles,2005-03-25,EMP95185,FULL_SERVICE,ACTIVE,2025-04-18 14:38:44,branch_master
+BR001150,TX01150,Arlington Lake Branch,South,Arlington,TX,US,88698,America/Chicago,2018-01-05,EMP58882,FULL_SERVICE,ACTIVE,2025-09-21 23:54:25,branch_master
+BR001151,GA01151,Alpharetta Madison Branch,Southeast,Alpharetta,GA,US,59790,America/New_York,2002-04-10,EMP77835,FULL_SERVICE,ACTIVE,2025-06-12 13:02:32,branch_master
+BR001152,MA01152,Salem Main Branch,Northeast,Salem,MA,US,38237,America/New_York,1997-07-05,EMP94036,FULL_SERVICE,TEMP_CLOSED,2026-04-13 09:09:59,branch_master
+BR001153,NC01153,Raleigh Hill Branch,Southeast,Raleigh,NC,US,25627,America/New_York,2019-07-30,EMP69473,FULL_SERVICE,CLOSED,2025-07-21 05:53:54,branch_master
+BR001154,MA01154,Worcester Franklin Branch,Northeast,Worcester,MA,US,19927,America/New_York,2022-04-01,EMP24593,FULL_SERVICE,ACTIVE,2026-01-25 15:48:00,branch_master
+BR001155,MA01155,Quincy Franklin Branch,Northeast,Quincy,MA,US,12986,America/New_York,1998-05-31,EMP80604,FULL_SERVICE,ACTIVE,2025-09-11 20:56:47,branch_master
+BR001156,GA01156,Augusta Riverside Branch,Southeast,Augusta,GA,US,56537,America/New_York,2013-09-06,EMP19422,FULL_SERVICE,ACTIVE,2025-12-27 19:38:50,branch_master
+BR001157,MA01157,Boston Main Branch,Northeast,Boston,MA,US,84546,America/New_York,2021-04-16,EMP72134,ATM_KIOSK,ACTIVE,2025-07-02 21:22:37,branch_master
+BR001158,NC01158,Charlotte Main Branch,Southeast,Charlotte,NC,US,93663,America/New_York,1986-06-17,EMP88377,FULL_SERVICE,ACTIVE,2025-01-13 15:43:51,branch_master
+BR001159,NC01159,Wilmington Center Branch,Southeast,Wilmington,NC,US,22757,America/New_York,2005-11-26,EMP50680,FULL_SERVICE,ACTIVE,2025-12-12 12:05:50,branch_master
+BR001160,IL01160,Aurora Maple Branch,Midwest,Aurora,IL,US,69915,America/Chicago,2006-12-22,EMP50469,FULL_SERVICE,ACTIVE,2025-08-27 20:34:09,branch_master
+BR001161,WA01161,Everett Franklin Branch,West,Everett,WA,US,67449,America/Los_Angeles,1994-02-26,EMP47764,PRIVATE_BANKING,ACTIVE,2026-05-11 03:55:10,branch_master
+BR001162,NY01162,White Plains Lincoln Branch,Northeast,White Plains,NY,US,80438,America/New_York,2002-06-03,EMP54834,FULL_SERVICE,ACTIVE,2025-09-06 00:54:43,branch_master
+BR001163,TX01163,Austin Market Branch,South,Austin,TX,US,86891,America/Chicago,2010-05-23,EMP20064,FULL_SERVICE,ACTIVE,2025-04-07 21:26:55,branch_master
+BR001164,MA01164,Cambridge Highland Branch,Northeast,Cambridge,MA,US,61634,America/New_York,1987-09-09,EMP88248,FULL_SERVICE,ACTIVE,2026-04-11 04:07:09,branch_master
+BR001165,GA01165,Savannah Riverside Branch,Southeast,Savannah,GA,US,80037,America/New_York,1985-11-04,EMP28968,FULL_SERVICE,ACTIVE,2025-04-04 19:05:26,branch_master
+BR001166,GA01166,Alpharetta Oak Branch,Southeast,Alpharetta,GA,US,49748,America/New_York,1993-03-01,EMP83943,FULL_SERVICE,ACTIVE,2025-03-13 06:30:02,branch_master
+BR001167,CO01167,Aurora Cedar Branch,Mountain,Aurora,CO,US,65501,America/Denver,1992-12-12,EMP58920,FULL_SERVICE,ACTIVE,2025-02-18 17:15:21,branch_master
+BR001168,FL01168,Tallahassee Oak Branch,Southeast,Tallahassee,FL,US,65925,America/New_York,2015-10-22,EMP40479,FULL_SERVICE,ACTIVE,2026-04-10 14:22:26,branch_master
+BR001169,CO01169,Denver Main Branch,Mountain,Denver,CO,US,54535,America/Denver,1985-01-16,EMP73188,FULL_SERVICE,CLOSED,2025-06-26 04:31:02,branch_master
+BR001170,GA01170,Augusta Elm Branch,Southeast,Augusta,GA,US,58623,America/New_York,2004-07-14,EMP13100,PRIVATE_BANKING,ACTIVE,2025-11-05 01:04:32,branch_master
+BR001171,CA01171,Fresno Maple Branch,West,Fresno,CA,US,98707,America/Los_Angeles,2003-09-16,EMP64402,FULL_SERVICE,ACTIVE,2025-07-26 10:56:10,branch_master
+BR001172,AZ01172,Chandler Maple Branch,Southwest,Chandler,AZ,US,84648,America/Phoenix,1988-03-16,EMP20338,FULL_SERVICE,TEMP_CLOSED,2025-03-24 05:49:56,branch_master
+BR001173,WA01173,Everett Market Branch,West,Everett,WA,US,54364,America/Los_Angeles,2011-03-28,EMP55624,FULL_SERVICE,ACTIVE,2025-12-11 14:44:41,branch_master
+BR001174,CO01174,Fort Collins Sunset Branch,Mountain,Fort Collins,CO,US,54693,America/Denver,2005-05-05,EMP54400,FULL_SERVICE,ACTIVE,2025-03-07 08:26:46,branch_master
+BR001175,TX01175,Dallas Park Branch,South,Dallas,TX,US,96867,America/Chicago,1998-08-04,EMP78733,ATM_KIOSK,ACTIVE,2025-09-12 02:37:09,branch_master
+BR001176,TX01176,Dallas Lake Branch,South,Dallas,TX,US,98160,America/Chicago,2010-08-27,EMP81890,FULL_SERVICE,ACTIVE,2025-04-17 17:08:59,branch_master
+BR001177,WA01177,Spokane Riverside Branch,West,Spokane,WA,US,97483,America/Los_Angeles,1989-11-18,EMP97814,FULL_SERVICE,ACTIVE,2025-02-07 17:11:10,branch_master
+BR001178,WA01178,Olympia Riverside Branch,West,Olympia,WA,US,29109,America/Los_Angeles,1993-07-22,EMP35458,OPERATIONS_CENTER,ACTIVE,2026-04-20 05:16:48,branch_master
+BR001179,IL01179,Rockford Washington Branch,Midwest,Rockford,IL,US,30708,America/Chicago,1993-12-28,EMP71337,FULL_SERVICE,ACTIVE,2026-04-08 16:01:28,branch_master
+BR001180,CA01180,Sacramento Washington Branch,West,Sacramento,CA,US,19982,America/Los_Angeles,2007-03-13,EMP99512,FULL_SERVICE,ACTIVE,2025-07-16 18:30:09,branch_master
+BR001181,NC01181,Durham Lake Branch,Southeast,Durham,NC,US,12640,America/New_York,2007-06-23,EMP80248,FULL_SERVICE,ACTIVE,2025-07-16 13:44:50,branch_master
+BR001182,CA01182,Los Angeles Lake Branch,West,Los Angeles,CA,US,73653,America/Los_Angeles,1993-12-15,EMP45207,FULL_SERVICE,ACTIVE,2025-01-31 22:11:49,branch_master
+BR001183,WA01183,Redmond Highland Branch,West,Redmond,WA,US,48327,America/Los_Angeles,1988-06-16,EMP53676,FULL_SERVICE,ACTIVE,2025-12-20 05:49:09,branch_master
+BR001184,GA01184,Macon Hill Branch,Southeast,Macon,GA,US,69130,America/New_York,1989-06-26,EMP12430,FULL_SERVICE,ACTIVE,2026-02-28 13:35:17,branch_master
+BR001185,CA01185,Irvine Lake Branch,West,Irvine,CA,US,12997,America/Los_Angeles,1992-07-14,EMP36561,FULL_SERVICE,ACTIVE,2025-09-20 21:43:25,branch_master
+BR001186,CA01186,Los Angeles Lincoln Branch,West,Los Angeles,CA,US,52458,America/Los_Angeles,1997-01-09,EMP68735,ATM_KIOSK,ACTIVE,2025-10-02 15:28:54,branch_master
+BR001187,WA01187,Tacoma Maple Branch,West,Tacoma,WA,US,53888,America/Los_Angeles,2023-11-17,EMP74189,FULL_SERVICE,ACTIVE,2025-05-20 01:31:58,branch_master
+BR001188,GA01188,Atlanta Mission Branch,Southeast,Atlanta,GA,US,48069,America/New_York,2022-03-22,EMP56611,FULL_SERVICE,ACTIVE,2025-09-11 07:52:17,branch_master
+BR001189,MA01189,Quincy Market Branch,Northeast,Quincy,MA,US,98688,America/New_York,2024-11-09,EMP48912,FULL_SERVICE,ACTIVE,2026-02-02 06:21:32,branch_master
+BR001190,GA01190,Alpharetta Sunset Branch,Southeast,Alpharetta,GA,US,74024,America/New_York,1994-05-12,EMP81023,FULL_SERVICE,ACTIVE,2025-09-24 02:29:02,branch_master
+BR001191,WA01191,Seattle Hill Branch,West,Seattle,WA,US,54865,America/Los_Angeles,2022-03-14,EMP66524,PRIVATE_BANKING,ACTIVE,2026-03-07 21:23:10,branch_master
+BR001192,TX01192,Fort Worth Cedar Branch,South,Fort Worth,TX,US,29429,America/Chicago,2010-02-06,EMP13638,FULL_SERVICE,CLOSED,2025-05-03 19:03:55,branch_master
+BR001193,TX01193,Fort Worth Park Branch,South,Fort Worth,TX,US,58305,America/Chicago,2012-11-13,EMP83207,FULL_SERVICE,ACTIVE,2026-02-08 08:15:07,branch_master
+BR001194,TX01194,Arlington Broadway Branch,South,Arlington,TX,US,57447,America/Chicago,1989-01-18,EMP31755,PRIVATE_BANKING,ACTIVE,2025-03-27 11:38:02,branch_master
+BR001195,TX01195,Dallas Mission Branch,South,Dallas,TX,US,62563,America/Chicago,2007-03-19,EMP30332,FULL_SERVICE,ACTIVE,2026-03-23 23:22:09,branch_master
+BR001196,OR01196,Medford Market Branch,West,Medford,OR,US,74628,America/Los_Angeles,2005-06-09,EMP56145,FULL_SERVICE,ACTIVE,2025-02-05 22:34:23,branch_master
+BR001197,OR01197,Beaverton Main Branch,West,Beaverton,OR,US,13798,America/Los_Angeles,2022-03-27,EMP85074,FULL_SERVICE,ACTIVE,2026-04-08 09:34:59,branch_master
+BR001198,CA01198,Los Angeles Market Branch,West,Los Angeles,CA,US,39004,America/Los_Angeles,1989-03-28,EMP29969,FULL_SERVICE,ACTIVE,2025-05-23 04:12:53,branch_master
+BR001199,OR01199,Hillsboro Pine Branch,West,Hillsboro,OR,US,44606,America/Los_Angeles,2013-05-28,EMP84257,FULL_SERVICE,TEMP_CLOSED,2025-05-13 11:10:07,branch_master
+BR001200,OR01200,Hillsboro Cedar Branch,West,Hillsboro,OR,US,32138,America/Los_Angeles,2010-08-13,EMP61649,FULL_SERVICE,ACTIVE,2026-05-05 10:01:52,branch_master
+BR000053,GA00053,Marietta Sunset Financial Center,Southeast,Marietta,GA,US,26028,America/New_York,2005-06-01,EMP70417,FULL_SERVICE,ACTIVE,2026-05-08 18:22:04,branch_master
+BR000728,NC00728,Cary Market Financial Center,Southeast,Cary,NC,US,75886,America/New_York,1989-05-27,EMP89734,FULL_SERVICE,ACTIVE,2026-05-06 03:46:44,branch_master
+BR000127,CA00127,San Jose Lake Financial Center,West,San Jose,CA,US,58309,America/Los_Angeles,2008-08-03,EMP23919,FULL_SERVICE,ACTIVE,2026-05-17 22:27:05,branch_master
+BR001199,OR01199,Hillsboro Pine Financial Center,West,Hillsboro,OR,US,44606,America/Los_Angeles,2013-05-28,EMP84257,FULL_SERVICE,TEMP_CLOSED,2026-05-17 17:02:06,branch_master
+BR000936,CA00936,Oakland Cedar Financial Center,West,Oakland,CA,US,81975,America/Los_Angeles,2007-01-27,EMP79600,FULL_SERVICE,ACTIVE,2026-05-09 02:55:37,branch_master
+BR000713,TX00713,Houston Broadway Financial Center,South,Houston,TX,US,74808,America/Chicago,2011-12-03,EMP75378,FULL_SERVICE,ACTIVE,2026-05-12 23:17:47,branch_master
+BR001180,CA01180,Sacramento Washington Financial Center,West,Sacramento,CA,US,19982,America/Los_Angeles,2007-03-13,EMP99512,FULL_SERVICE,ACTIVE,2026-05-14 16:36:32,branch_master
+BR000539,CA00539,Sacramento Main Financial Center,West,Sacramento,CA,US,50714,America/Los_Angeles,2011-09-14,EMP63920,FULL_SERVICE,ACTIVE,2026-05-14 17:47:48,branch_master
+BR000718,NY00718,Buffalo Washington Financial Center,Northeast,Buffalo,NY,US,75245,America/New_York,2023-02-15,EMP66879,FULL_SERVICE,ACTIVE,2026-05-03 05:01:58,branch_master
+BR000545,WA00545,Tacoma Madison Financial Center,West,Tacoma,WA,US,31184,America/Los_Angeles,2006-07-28,EMP53735,ATM_KIOSK,ACTIVE,2026-05-19 10:01:53,branch_master
+BR000640,OR00640,Salem Franklin Financial Center,West,Salem,OR,US,43265,America/Los_Angeles,2021-06-27,EMP82714,PRIVATE_BANKING,CLOSED,2026-05-09 04:41:26,branch_master
+BR000962,GA00962,Savannah Highland Financial Center,Southeast,Savannah,GA,US,78599,America/New_York,2023-08-12,EMP44048,PRIVATE_BANKING,ACTIVE,2026-05-16 08:39:23,branch_master
+BR000762,NC00762,Raleigh Cedar Financial Center,Southeast,Raleigh,NC,US,54667,America/New_York,2003-10-19,EMP28638,ATM_KIOSK,ACTIVE,2026-05-11 13:14:09,branch_master
+BR000750,WA00750,Spokane Franklin Financial Center,West,Spokane,WA,US,22815,America/Los_Angeles,1995-03-27,EMP41055,FULL_SERVICE,ACTIVE,2026-05-12 15:10:56,branch_master
+BR000774,GA00774,Columbus Market Financial Center,Southeast,Columbus,GA,US,27538,America/New_York,2023-04-07,EMP99421,FULL_SERVICE,ACTIVE,2026-05-19 13:28:05,branch_master
+BR001152,MA01152,Salem Main Financial Center,Northeast,Salem,MA,US,38237,America/New_York,1997-07-05,EMP94036,FULL_SERVICE,TEMP_CLOSED,2026-05-10 07:11:50,branch_master
+BR000163,NY00163,Syracuse Pine Financial Center,Northeast,Syracuse,NY,US,28272,America/New_York,2016-07-23,EMP90253,ATM_KIOSK,CLOSED,2026-05-09 22:44:12,branch_master
+BR000346,TX00346,Houston Elm Financial Center,South,Houston,TX,US,73910,America/Chicago,2025-07-25,EMP37022,FULL_SERVICE,ACTIVE,2026-05-13 06:13:44,branch_master
+BR000908,WA00908,Spokane Broadway Financial Center,West,Spokane,WA,US,79223,America/Los_Angeles,2018-08-09,EMP79371,FULL_SERVICE,ACTIVE,2026-05-09 03:04:24,branch_master
+BR000342,NY00342,White Plains Maple Financial Center,Northeast,White Plains,NY,US,59980,America/New_York,1994-01-01,EMP64508,FULL_SERVICE,ACTIVE,2026-05-06 12:20:00,branch_master
